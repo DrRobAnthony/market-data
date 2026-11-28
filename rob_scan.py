@@ -1,8 +1,8 @@
 """Rob's rule set (PAPER MODE) + 50/200 moving-average alerts.
 
 ENTRY ping (all must be true today, and not all true yesterday):
-  RSI(14) below 30 and rising (today > yesterday); ADX(14) above 25; 50-day average above 200-day average;
-  short-term momentum above long-term momentum (5-day change above 20-day change).
+  RSI(14) below 30 and rising (today > yesterday), with the 50-day average above the 200-day average.
+  (ADX > 25 and 5-day-over-20-day momentum were tested and removed: no measurable benefit, half the signals.)
   Logged as a paper trade, held 20 trading days, scored after 0.2% costs against the average of its group
   (stocks or crypto) over the same dates.
 50/200 ALERTS (for stocks and crypto you HOLD, plus every open paper position):
@@ -63,8 +63,8 @@ def entry_ok(ix, i):
     if i < 205 or ix["s200"][i] is None:
         return False
     c = ix["c"]
-    return (ix["rsi"][i] < 30 and ix["rsi"][i] > ix["rsi"][i-1] and ix["adx"][i] > 25
-            and ix["s50"][i] > ix["s200"][i] and (c[i] / c[i-5] - 1) > (c[i] / c[i-20] - 1))
+    # simplified 2026-11-28: ADX and the short-vs-long momentum test added nothing measurable and halved the signals
+    return ix["rsi"][i] < 30 and ix["rsi"][i] > ix["rsi"][i-1] and ix["s50"][i] > ix["s200"][i]
 
 
 def main():
