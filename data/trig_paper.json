@@ -208,6 +208,17 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "PENDLE",
+   "group": "crypto",
+   "date": "2026-11-28",
+   "trigger": "sweep_low",
+   "entry": 1.166,
+   "rvol": 0.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
