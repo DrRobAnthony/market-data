@@ -1,0 +1,17 @@
+name: PEARL source test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          python - <<'P'
+          import fetch_data as f
+          for n,fn in [("gate",f.pearl_gate),("mexc",f.pearl_mexc),("coingecko",f.pearl_coingecko)]:
+              try:
+                  r=fn("PEARL"); print(n,"OK",len(r),r[0][0],r[-1])
+              except Exception as e: print(n,"FAIL",str(e)[:200])
+          P

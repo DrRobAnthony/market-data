@@ -190,6 +190,36 @@ def crypto_coingecko(symbol):
     return [(d, p, p, p, p, vols.get(d, 0.0)) for d, p in sorted(byday.items())]
 
 
+def _sane_pearl(rows):
+    # guard against the look-alike "PRL" (Perle) tokens: real Pearl is ~$0.5-6
+    last = rows[-1][4]
+    if not (0.5 <= last <= 6):
+        raise RuntimeError(f"price {last} not in Pearl range - wrong asset?")
+    return rows
+
+
+def pearl_gate(symbol):
+    js = json.loads(http_get("https://api.gateio.ws/api/v4/spot/candlesticks"
+                             "?currency_pair=PRL_USDT&interval=1d&limit=300"))
+    rows = [(time.strftime("%Y-%m-%d", time.gmtime(int(c[0]))), float(c[5]),
+             float(c[3]), float(c[4]), float(c[2]), float(c[6])) for c in js]
+    return _sane_pearl(sorted(rows))
+
+
+def pearl_mexc(symbol):
+    js = json.loads(http_get("https://api.mexc.com/api/v3/klines"
+                             "?symbol=PRLUSDT&interval=1d&limit=500"))
+    rows = [(time.strftime("%Y-%m-%d", time.gmtime(int(c[0]) // 1000)),
+             float(c[1]), float(c[2]), float(c[3]), float(c[4]), float(c[5]))
+            for c in js]
+    return _sane_pearl(sorted(rows))
+
+
+def pearl_coingecko(symbol):
+    time.sleep(20)
+    return _sane_pearl(crypto_coingecko(symbol))
+
+
 def try_sources(symbol, sources, min_rows=100):
     errors = []
     for name, fn in sources:
@@ -460,7 +490,8 @@ def main():
         for sym in syms:
             print(f"[{group}] {sym}")
             if sym in COINGECKO_IDS:
-                ok, reason = try_sources(sym, [("coingecko", crypto_coingecko)], 100)
+                ok, reason = try_sources(sym, [("gate", pearl_gate), ("mexc", pearl_mexc),
+                                                ("coingecko", pearl_coingecko)], 100)
             else:
                 ok, reason = try_sources(sym, sources, min_rows)
             if not ok:
