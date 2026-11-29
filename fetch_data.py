@@ -172,6 +172,24 @@ def crypto_kraken(symbol):
     return rows
 
 
+COINGECKO_IDS = {"PEARL": "pearl-research"}   # Pearl Research (PRL), pearlresearch.ai
+
+
+def crypto_coingecko(symbol):
+    """Daily closes only (no intraday high/low), so open=high=low=close."""
+    cid = COINGECKO_IDS[symbol]
+    url = (f"https://api.coingecko.com/api/v3/coins/{cid}/market_chart"
+           "?vs_currency=usd&days=365&interval=daily")
+    js = json.loads(http_get(url))
+    vols = {time.strftime("%Y-%m-%d", time.gmtime(t / 1000)): v
+            for t, v in js.get("total_volumes", [])}
+    byday = {}
+    for t, p in js["prices"]:
+        if p and p > 0:
+            byday[time.strftime("%Y-%m-%d", time.gmtime(t / 1000))] = p
+    return [(d, p, p, p, p, vols.get(d, 0.0)) for d, p in sorted(byday.items())]
+
+
 def try_sources(symbol, sources, min_rows=100):
     errors = []
     for name, fn in sources:
@@ -441,7 +459,10 @@ def main():
     ]:
         for sym in syms:
             print(f"[{group}] {sym}")
-            ok, reason = try_sources(sym, sources, min_rows)
+            if sym in COINGECKO_IDS:
+                ok, reason = try_sources(sym, [("coingecko", crypto_coingecko)], 100)
+            else:
+                ok, reason = try_sources(sym, sources, min_rows)
             if not ok:
                 failures.append(sym)
                 fail_reasons[sym] = reason
