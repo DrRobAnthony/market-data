@@ -1,0 +1,30 @@
+name: Pre-market volume snapshot
+on:
+  schedule:
+    # 12:20 and 13:05 UTC = 7:20am and 8:05am Central = before the 8:30am Central open (GitHub may run late)
+    - cron: "20 12 * * 1-5"
+    - cron: "5 13 * * 1-5"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: premarket
+  cancel-in-progress: false
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python premarket.py
+      - name: Commit results
+        run: |
+          git config user.name "data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/premarket.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Pre-market snapshot $(date -u +%F-%H%M)"
+          git pull --rebase -q origin main
+          git push
