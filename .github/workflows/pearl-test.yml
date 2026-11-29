@@ -5,6 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
       - run: |
-          for u in "search?query=pearl" "simple/price?ids=pearl-research,pearl-2,pearl&vs_currencies=usd" "coins/pearl-2/market_chart?vs_currency=usd&days=3&interval=daily"; do
-            echo "== $u"; curl -s -m 30 "https://api.coingecko.com/api/v3/$u" | head -c 1500; echo; sleep 15; done
+          python - <<'P'
+          import fetch_data as f
+          r=f.pearl_coingecko("PEARL"); print("PEARL OK",len(r),r[0][0],r[-1])
+          P

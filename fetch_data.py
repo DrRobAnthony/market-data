@@ -172,7 +172,7 @@ def crypto_kraken(symbol):
     return rows
 
 
-COINGECKO_IDS = {"PEARL": "pearl-research"}   # Pearl Research (PRL), pearlresearch.ai
+COINGECKO_IDS = {"PEARL": "pearl-2"}   # Pearl Research (PRL), pearlresearch.ai
 
 
 def crypto_coingecko(symbol):
@@ -490,8 +490,7 @@ def main():
         for sym in syms:
             print(f"[{group}] {sym}")
             if sym in COINGECKO_IDS:
-                ok, reason = try_sources(sym, [("gate", pearl_gate), ("mexc", pearl_mexc),
-                                                ("coingecko", pearl_coingecko)], 100)
+                ok, reason = try_sources(sym, [("coingecko", pearl_coingecko)], 100)
             else:
                 ok, reason = try_sources(sym, sources, min_rows)
             if not ok:
