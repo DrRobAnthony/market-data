@@ -51,6 +51,10 @@ jobs:
         continue-on-error: true
         run: python vix_scan.py
 
+      - name: Trigger scan - MACD, StochRSI, volume, Fibonacci, sweeps, breadth, fear/greed (paper mode)
+        continue-on-error: true
+        run: python trig_scan.py
+
       - name: Score signal ledger (live record vs backtest)
         continue-on-error: true
         run: python ledger.py

@@ -1,0 +1,88 @@
+{
+ "date": "2026-11-28",
+ "paper_mode": true,
+ "max_position_pct": 10.0,
+ "context": {
+  "breadth_above_200d_pct": 52.8,
+  "breadth_above_50d_pct": 44.4,
+  "vix": null,
+  "crypto_fear_greed": {
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "fear_zone_notes": [],
+  "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
+ },
+ "pings": [
+  {
+   "symbol": "AMZN",
+   "group": "stock",
+   "date": "2026-11-27",
+   "trigger": "srsi_low_cross",
+   "entry": 254.12,
+   "rvol": 0.5,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "MDB",
+   "group": "stock",
+   "date": "2026-11-27",
+   "trigger": "macd_up_below0",
+   "entry": 320.12,
+   "rvol": 0.5,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "VIRTUAL",
+   "group": "crypto",
+   "date": "2026-11-28",
+   "trigger": "macd_up_below0",
+   "entry": 0.355,
+   "rvol": 0.5,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  },
+  {
+   "symbol": "ARB",
+   "group": "crypto",
+   "date": "2026-11-28",
+   "trigger": "macd_up_below0",
+   "entry": 0.1111,
+   "rvol": 0.3,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-11-28",
+   "trigger": "macd_up_below0",
+   "entry": 92.63,
+   "rvol": 0.2,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
+ "skipped_by_growth_screen": 14,
+ "total_new": 19,
+ "labels": {
+  "macd_up_below0": "MACD crossed up (below zero line)",
+  "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",
+  "rvol_up": "Relative volume 2x or more on an up day",
+  "vol_momentum": "Rising volume with rising price (5-day volume 1.5x the 20-day)",
+  "boll_lower": "Closed below the lower Bollinger Band",
+  "fib_zone": "Pulled back to the Fibonacci 50-61.8% zone in an uptrend",
+  "sweep_low": "Liquidity sweep: dipped under the 20-day low and closed back above it"
+ },
+ "history_vs_ordinary_day": {
+  "macd_up_below0": "+0.38% / +0.04%",
+  "srsi_low_cross": "0.00% / -0.37%",
+  "rvol_up": "-0.26% / +0.62%",
+  "vol_momentum": "-0.26% / +0.85%",
+  "boll_lower": "+0.30% / +0.55%",
+  "fib_zone": "+0.55% / +0.05%",
+  "sweep_low": "+0.24% / +0.24%"
+ },
+ "scoreboard": {}
+}
