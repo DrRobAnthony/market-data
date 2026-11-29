@@ -1,16 +1,16 @@
 """Pre-market volume snapshot (LIVE ONLY: Yahoo keeps intraday history for days, so this cannot be back-tested).
 
-Run before the US open. For each watchlist stock: pre-market volume so far (4:00-9:30 ET), as a percent of its
-20-day average DAILY volume, and the pre-market price change vs yesterday's close.
-A stock is flagged when pre-market volume is at least FLAG_PCT of a normal full day and price is moving.
-FLAG_PCT is a first guess, not a tested number; the log lets us tune it from what actually happens.
+Run before the US open. For each watchlist stock: the pre-market price change vs yesterday's close and
+yesterday's relative volume (volume / 20-day average).
+FINDING (2026-11-28 test): Yahoo's free feed returns pre-market prices but ZERO volume on pre-market bars, so true
+pre-market volume is not available from free data. The flag therefore uses the pre-market price GAP, and shows
+the prior day's relative volume next to it. Real pre-market volume needs a paid feed (e.g. Polygon, Databento).
 """
 import json, subprocess, sys, time
 from pathlib import Path
 
 DATA = Path("data")
-FLAG_PCT = 10.0       # pre-market volume >= 10% of a normal full day's volume
-MOVE_PCT = 1.0        # and price at least 1% away from yesterday's close
+MOVE_PCT = 2.0        # flag stocks trading at least 2% away from yesterday's close before the open (first guess)
 try:
     import yfinance as yf
 except ImportError:
@@ -36,19 +36,21 @@ def main():
             avgv = float(daily["Volume"].iloc[-21:-1].mean())
             prev_close = float(daily["Close"].iloc[-2] if daily.index[-1].date() == day else daily["Close"].iloc[-1])
             pv = float(pre["Volume"].sum()); last = float(pre["Close"].iloc[-1])
-            pct_vol = 100 * pv / avgv if avgv else 0
             move = 100 * (last / prev_close - 1)
-            out.append({"symbol": s, "premarket_volume": int(pv), "pct_of_avg_day": round(pct_vol, 1),
-                        "price": round(last, 2), "move_pct": round(move, 2),
-                        "flag": pct_vol >= FLAG_PCT and abs(move) >= MOVE_PCT})
+            yv = float(daily["Volume"].iloc[-2] if daily.index[-1].date() == day else daily["Volume"].iloc[-1])
+            out.append({"symbol": s, "price": round(last, 2), "move_pct": round(move, 2),
+                        "prev_day_rvol": round(yv / avgv, 1) if avgv else None,
+                        "premarket_volume_reported": int(pv),
+                        "flag": abs(move) >= MOVE_PCT})
         except Exception:
             errors += 1
         time.sleep(0.3)
-    out.sort(key=lambda x: -x["pct_of_avg_day"])
+    out.sort(key=lambda x: -abs(x["move_pct"]))
     Path(DATA / "premarket.json").write_text(json.dumps({
         "ok": bool(out), "updated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "checked": len(syms), "errors": errors, "flag_rule": f"pre-market volume >= {FLAG_PCT}% of 20-day average daily volume and price move >= {MOVE_PCT}%",
-        "flagged": [x for x in out if x["flag"]][:15], "top_by_volume": out[:10]}, indent=1))
+        "checked": len(syms), "errors": errors, "flag_rule": f"pre-market price at least {MOVE_PCT}% away from yesterday's close (volume not available from the free feed)",
+        "volume_available": any(x["premarket_volume_reported"] > 0 for x in out),
+        "flagged": [x for x in out if x["flag"]][:15], "top_movers": out[:10]}, indent=1))
     print(f"premarket: {len(out)} stocks with data, {sum(x['flag'] for x in out)} flagged, {errors} errors")
 
 
