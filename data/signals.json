@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-11-29 05:06:53",
+  "scanned_utc": "2026-11-29 08:36:25",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,

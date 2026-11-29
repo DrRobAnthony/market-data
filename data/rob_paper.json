@@ -1,9 +1,21 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ETH",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "entry": 1646.31,
+   "rsi": 27.2,
+   "adx": 44.6,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  }
+ ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 0,
+  "open_positions": 1,
   "updated": "2026-11-29"
  }
 }
