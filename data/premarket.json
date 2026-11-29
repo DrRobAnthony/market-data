@@ -1,0 +1,90 @@
+{
+ "ok": true,
+ "updated_utc": "2026-11-29T00:54:28Z",
+ "checked": 143,
+ "errors": 0,
+ "flag_rule": "pre-market volume >= 10.0% of 20-day average daily volume and price move >= 1.0%",
+ "flagged": [],
+ "top_by_volume": [
+  {
+   "symbol": "SPY",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 727.41,
+   "move_pct": 1.49,
+   "flag": false
+  },
+  {
+   "symbol": "QQQ",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 645.67,
+   "move_pct": 1.85,
+   "flag": false
+  },
+  {
+   "symbol": "IWM",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 272.29,
+   "move_pct": 1.27,
+   "flag": false
+  },
+  {
+   "symbol": "DIA",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 507.28,
+   "move_pct": 1.2,
+   "flag": false
+  },
+  {
+   "symbol": "XLF",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 57.03,
+   "move_pct": 0.92,
+   "flag": false
+  },
+  {
+   "symbol": "XLE",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 61.66,
+   "move_pct": 1.25,
+   "flag": false
+  },
+  {
+   "symbol": "XLK",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 159.64,
+   "move_pct": 2.47,
+   "flag": false
+  },
+  {
+   "symbol": "XLU",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 43.89,
+   "move_pct": 0.64,
+   "flag": false
+  },
+  {
+   "symbol": "GLD",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 332.9,
+   "move_pct": 1.66,
+   "flag": false
+  },
+  {
+   "symbol": "SLV",
+   "premarket_volume": 0,
+   "pct_of_avg_day": 0.0,
+   "price": 39.35,
+   "move_pct": 6.06,
+   "flag": false
+  }
+ ]
+}
