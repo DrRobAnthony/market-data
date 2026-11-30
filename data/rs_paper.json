@@ -39,6 +39,26 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "LOW",
+   "date": "2026-11-30",
+   "entry": 238.015,
+   "mom126_pct": 16.0,
+   "rank_pct": 80.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "AAPL",
+   "date": "2026-11-30",
+   "entry": 355.05,
+   "mom126_pct": 16.1,
+   "rank_pct": 80.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -49,7 +69,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 4,
-  "updated": "2026-11-27"
+  "open_positions": 6,
+  "updated": "2026-11-30"
  }
 }
