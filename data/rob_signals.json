@@ -1,26 +1,15 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [
-  {
-   "symbol": "BTC",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "entry": 59572.6,
-   "rsi": 27.3,
-   "adx": 49.5,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
+ "pings": [],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "ETH",
    "type": "approaching",
-   "gap_pct": 0.81,
-   "close": 1652.39
+   "gap_pct": 0.12,
+   "close": 1653.16
   }
  ],
  "holdings_tracked": [
@@ -45,6 +34,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 2,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  }
 }
