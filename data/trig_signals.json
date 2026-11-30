@@ -5,7 +5,7 @@
  "context": {
   "breadth_above_200d_pct": 52.8,
   "breadth_above_50d_pct": 44.4,
-  "vix": 23.68,
+  "vix": 23.58,
   "crypto_fear_greed": {
    "value": 19,
    "label": "Extreme Fear",
@@ -16,110 +16,9 @@
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [
-  {
-   "symbol": "ETHFI",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "rvol_up",
-   "entry": 0.4222,
-   "rvol": 2.3,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "ETHFI",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.4222,
-   "rvol": 2.3,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "SYRUP",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "macd_up_below0",
-   "entry": 0.06877,
-   "rvol": 1.1,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "SYRUP",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.06877,
-   "rvol": 1.1,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.3455,
-   "rvol": 0.8,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "DOT",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.6308,
-   "rvol": 0.7,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "PENDLE",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "macd_up_below0",
-   "entry": 1.175,
-   "rvol": 0.7,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "macd_up_below0",
-   "entry": 91.6,
-   "rvol": 0.6,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 91.6,
-   "rvol": 0.6,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "AERO",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.3795,
-   "rvol": 0.5,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
+ "pings": [],
  "skipped_by_growth_screen": 0,
- "total_new": 10,
+ "total_new": 0,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",
