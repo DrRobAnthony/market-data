@@ -835,6 +835,28 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "CRM",
+   "group": "stock",
+   "date": "2026-12-01",
+   "trigger": "macd_up_below0",
+   "entry": 194.105,
+   "rvol": 0.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "KO",
+   "group": "stock",
+   "date": "2026-12-01",
+   "trigger": "boll_lower",
+   "entry": 94.035,
+   "rvol": 0.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],

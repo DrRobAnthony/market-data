@@ -4,7 +4,7 @@
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 4,
+ "skipped_by_growth_screen": 1,
  "scoreboard": {
   "all": {
    "n": 0
@@ -12,7 +12,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 10,
+  "open_positions": 11,
   "updated": "2026-12-01"
  }
 }

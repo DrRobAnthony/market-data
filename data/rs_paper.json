@@ -99,6 +99,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "SNOW",
+   "date": "2026-12-01",
+   "entry": 304.985,
+   "mom126_pct": 16.8,
+   "rank_pct": 82.3,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -109,7 +119,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 10,
+  "open_positions": 11,
   "updated": "2026-12-01"
  }
 }
