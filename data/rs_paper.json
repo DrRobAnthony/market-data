@@ -59,6 +59,46 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "BLK",
+   "date": "2026-12-01",
+   "entry": 1172.4825,
+   "mom126_pct": 16.3,
+   "rank_pct": 80.1,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "LOW",
+   "date": "2026-12-01",
+   "entry": 237.58,
+   "mom126_pct": 16.4,
+   "rank_pct": 81.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "PLTR",
+   "date": "2026-12-01",
+   "entry": 178.91,
+   "mom126_pct": 17.6,
+   "rank_pct": 83.0,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "SHOP",
+   "date": "2026-12-01",
+   "entry": 140.595,
+   "mom126_pct": 20.2,
+   "rank_pct": 84.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -69,7 +109,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 6,
-  "updated": "2026-11-30"
+  "open_positions": 10,
+  "updated": "2026-12-01"
  }
 }

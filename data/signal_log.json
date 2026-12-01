@@ -3353,5 +3353,33 @@
   "first_seen_utc": "2026-11-28 09:08:59",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-11-30",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 128.59,
+  "sl": 124.010462,
+  "tp": 140.038846,
+  "atr": 3.053026,
+  "rsi": 72.5,
+  "first_seen_utc": "2026-12-01 17:19:55",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "UPS",
+  "date": "2026-11-30",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 113.57,
+  "sl": 109.767157,
+  "tp": 123.077107,
+  "atr": 2.535229,
+  "rsi": 64.3,
+  "first_seen_utc": "2026-12-01 17:19:55",
+  "fundamentals": "fail",
+  "eligible": false
  }
 ]

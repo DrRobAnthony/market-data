@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
@@ -7,9 +7,9 @@
  "ma_alerts": [
   {
    "symbol": "ETH",
-   "type": "approaching",
-   "gap_pct": 0.11,
-   "close": 1638.23
+   "type": "crossed",
+   "gap_pct": -0.46,
+   "close": 1687.58
   }
  ],
  "holdings_tracked": [
@@ -34,6 +34,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 2,
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
  }
 }
