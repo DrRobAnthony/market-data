@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_utc": "2026-12-01T02:41:14Z",
+ "updated_utc": "2026-12-01T03:48:58Z",
  "checked": 144,
  "errors": 0,
  "flag_rule": "pre-market price at least 2.0% away from yesterday's close (volume not available from the free feed)",
@@ -120,8 +120,8 @@
   },
   {
    "symbol": "ZS",
-   "price": 244.97,
-   "move_pct": 2.29,
+   "price": 244.99,
+   "move_pct": 2.3,
    "prev_day_rvol": 0.7,
    "premarket_volume_reported": 0,
    "flag": true
