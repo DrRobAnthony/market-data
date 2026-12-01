@@ -109,6 +109,16 @@
    "fundamentals": "fail",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "SBUX",
+   "date": "2026-12-01",
+   "entry": 109.47,
+   "mom126_pct": 16.0,
+   "rank_pct": 81.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -119,7 +129,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 11,
+  "open_positions": 12,
   "updated": "2026-12-01"
  }
 }

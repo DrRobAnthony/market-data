@@ -2,14 +2,25 @@
  "date": "2026-12-01",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [],
+ "pings": [
+  {
+   "symbol": "BTC",
+   "group": "crypto",
+   "date": "2026-12-01",
+   "entry": 59612.3,
+   "rsi": 28.6,
+   "adx": 48.0,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "ETH",
    "type": "crossed",
-   "gap_pct": -0.46,
-   "close": 1686.79
+   "gap_pct": -0.48,
+   "close": 1659.61
   }
  ],
  "holdings_tracked": [
@@ -33,7 +44,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 2,
+  "open_positions": 3,
   "updated": "2026-12-01"
  }
 }

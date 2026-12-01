@@ -21,12 +21,23 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "BTC",
+   "group": "crypto",
+   "date": "2026-12-01",
+   "entry": 59612.3,
+   "rsi": 28.6,
+   "adx": 48.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 2,
+  "open_positions": 3,
   "updated": "2026-12-01"
  }
 }

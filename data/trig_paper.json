@@ -857,6 +857,17 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "MDB",
+   "group": "stock",
+   "date": "2026-12-01",
+   "trigger": "rvol_up",
+   "entry": 336.0,
+   "rvol": 2.1,
+   "fundamentals": "pass",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
