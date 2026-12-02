@@ -3381,5 +3381,47 @@
   "first_seen_utc": "2026-12-01 17:19:55",
   "fundamentals": "fail",
   "eligible": false
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-12-01",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 424.46,
+  "sl": 395.967635,
+  "tp": 495.690912,
+  "atr": 18.99491,
+  "rsi": 62.6,
+  "first_seen_utc": "2026-12-02 22:45:10",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-12-01",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 130.98,
+  "sl": 126.346143,
+  "tp": 142.564643,
+  "atr": 3.089238,
+  "rsi": 75.1,
+  "first_seen_utc": "2026-12-02 22:45:10",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "UPS",
+  "date": "2026-12-01",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 115.3,
+  "sl": 111.485932,
+  "tp": 124.835171,
+  "atr": 2.542712,
+  "rsi": 67.0,
+  "first_seen_utc": "2026-12-02 22:45:10",
+  "fundamentals": "fail",
+  "eligible": false
  }
 ]
