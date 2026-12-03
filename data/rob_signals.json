@@ -2,25 +2,14 @@
  "date": "2026-12-03",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [
-  {
-   "symbol": "BTC",
-   "group": "crypto",
-   "date": "2026-12-03",
-   "entry": 59319.2,
-   "rsi": 29.7,
-   "adx": 47.0,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
+ "pings": [],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "BTC",
    "type": "approaching",
    "gap_pct": 0.35,
-   "close": 59319.2
+   "close": 59105.3
   }
  ],
  "holdings_tracked": [
