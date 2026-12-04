@@ -149,6 +149,26 @@
    "fundamentals": "fail",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "LMT",
+   "date": "2026-12-03",
+   "entry": 618.28,
+   "mom126_pct": 20.6,
+   "rank_pct": 81.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "KO",
+   "date": "2026-12-03",
+   "entry": 94.85,
+   "mom126_pct": 25.7,
+   "rank_pct": 85.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -159,7 +179,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 15,
-  "updated": "2026-12-02"
+  "open_positions": 17,
+  "updated": "2026-12-03"
  }
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
@@ -7,9 +7,9 @@
  "ma_alerts": [
   {
    "symbol": "BTC",
-   "type": "approaching",
-   "gap_pct": 0.35,
-   "close": 59105.3
+   "type": "crossed",
+   "gap_pct": -0.46,
+   "close": 51795.6
   }
  ],
  "holdings_tracked": [
@@ -34,6 +34,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 4,
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
  }
 }
