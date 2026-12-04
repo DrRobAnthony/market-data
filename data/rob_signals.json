@@ -2,14 +2,25 @@
  "date": "2026-12-04",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [],
+ "pings": [
+  {
+   "symbol": "AERO",
+   "group": "crypto",
+   "date": "2026-12-04",
+   "entry": 0.3677,
+   "rsi": 28.3,
+   "adx": 16.3,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "BTC",
    "type": "crossed",
-   "gap_pct": -0.46,
-   "close": 51795.6
+   "gap_pct": -0.45,
+   "close": 52402.2
   }
  ],
  "holdings_tracked": [
@@ -33,7 +44,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 4,
+  "open_positions": 5,
   "updated": "2026-12-04"
  }
 }

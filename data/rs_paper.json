@@ -169,6 +169,46 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "COST",
+   "date": "2026-12-03",
+   "entry": 1095.26,
+   "mom126_pct": 16.2,
+   "rank_pct": 80.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "LOW",
+   "date": "2026-12-03",
+   "entry": 238.08,
+   "mom126_pct": 16.2,
+   "rank_pct": 81.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CL",
+   "date": "2026-12-03",
+   "entry": 98.46,
+   "mom126_pct": 17.0,
+   "rank_pct": 83.3,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "SBUX",
+   "date": "2026-12-03",
+   "entry": 109.4,
+   "mom126_pct": 17.6,
+   "rank_pct": 84.0,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -179,7 +219,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 17,
+  "open_positions": 21,
   "updated": "2026-12-03"
  }
 }

@@ -1,5 +1,5 @@
 {
- "as_of_utc": "2026-12-04 03:22:05",
+ "as_of_utc": "2026-12-04 04:13:29",
  "how_to_read": "avg_R_incl_open: 1R = distance to the stop; open positions marked to last completed close. Compare with backtest_ref.expectancy_R. Gross of costs.",
  "summary": {
   "all_signals": {
@@ -208,24 +208,24 @@
       "avg_R_incl_open": -0.32
      },
      "uptrend_no_breakout": {
-      "n": 4292,
+      "n": 4303,
       "tp": 818,
-      "sl": 2722,
-      "open": 752,
+      "sl": 2724,
+      "open": 761,
       "win_pct_of_resolved": 23.1,
       "avg_R_resolved": -0.19,
-      "avg_R_incl_open": -0.07
+      "avg_R_incl_open": -0.08
      },
      "any_day": {
-      "n": 8313,
-      "tp": 1624,
-      "sl": 5054,
-      "open": 1635,
-      "win_pct_of_resolved": 24.3,
-      "avg_R_resolved": -0.15,
-      "avg_R_incl_open": -0.02
+      "n": 8346,
+      "tp": 1641,
+      "sl": 5068,
+      "open": 1637,
+      "win_pct_of_resolved": 24.5,
+      "avg_R_resolved": -0.14,
+      "avg_R_incl_open": -0.01
      },
-     "breakout_minus_any_day_R": -0.3
+     "breakout_minus_any_day_R": -0.31
     }
    }
   }
@@ -4438,7 +4438,7 @@
    "side": "long",
    "result": "OPEN",
    "exit_date": null,
-   "R": 0.005,
+   "R": 0.011,
    "settings": "SL1.5xATR/TP3.75xATR",
    "age_days": 3,
    "legacy_partial_bar": false,
