@@ -3549,5 +3549,33 @@
   "first_seen_utc": "2026-12-04 03:21:46",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "PG",
+  "date": "2026-12-04",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 175.88,
+  "sl": 171.622583,
+  "tp": 186.523543,
+  "atr": 2.838278,
+  "rsi": 69.8,
+  "first_seen_utc": "2026-12-05 09:09:00",
+  "fundamentals": "pass",
+  "eligible": true
+ },
+ {
+  "symbol": "RTX",
+  "date": "2026-12-04",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 206.26,
+  "sl": 199.578162,
+  "tp": 222.964594,
+  "atr": 4.454558,
+  "rsi": 64.7,
+  "first_seen_utc": "2026-12-05 09:09:00",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]

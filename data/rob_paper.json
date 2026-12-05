@@ -54,12 +54,67 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "AVAX",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 5.512,
+   "rsi": 24.9,
+   "adx": 36.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "UNI",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 3.834,
+   "rsi": 28.5,
+   "adx": 40.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 77.63,
+   "rsi": 25.3,
+   "adx": 41.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ENA",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 0.0886,
+   "rsi": 29.4,
+   "adx": 38.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 0.2577,
+   "rsi": 28.2,
+   "adx": 25.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 5,
-  "updated": "2026-12-04"
+  "open_positions": 10,
+  "updated": "2026-12-05"
  }
 }
