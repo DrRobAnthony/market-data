@@ -2,14 +2,25 @@
  "date": "2026-12-05",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [],
+ "pings": [
+  {
+   "symbol": "ETHFI",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 0.3616,
+   "rsi": 29.8,
+   "adx": 25.3,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "AVAX",
    "type": "approaching",
-   "gap_pct": 0.54,
-   "close": 5.401
+   "gap_pct": 0.51,
+   "close": 5.218
   }
  ],
  "holdings_tracked": [
@@ -33,7 +44,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 10,
+  "open_positions": 11,
   "updated": "2026-12-05"
  }
 }

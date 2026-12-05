@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-12-05 11:50:30",
+  "scanned_utc": "2026-12-05 14:25:08",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,
@@ -24,8 +24,8 @@
       "risk_pct": 2.42,
       "reward_pct": 6.05,
       "mc30_p5": 157.6522,
-      "mc30_p50": 175.9186,
-      "mc30_p95": 197.3581,
+      "mc30_p50": 175.9185,
+      "mc30_p95": 197.3579,
       "symbol": "PG",
       "asset_class": "stock",
       "fundamentals": "pass",
@@ -49,7 +49,7 @@
       "reward_pct": 8.1,
       "mc30_p5": 184.3929,
       "mc30_p50": 214.4424,
-      "mc30_p95": 248.3787,
+      "mc30_p95": 248.3791,
       "symbol": "RTX",
       "asset_class": "stock",
       "fundamentals": "no_data",
