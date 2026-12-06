@@ -120,12 +120,34 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "LINK",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 7.35054,
+   "rsi": 25.8,
+   "adx": 35.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 78.54,
+   "rsi": 27.5,
+   "adx": 42.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 11,
-  "updated": "2026-12-05"
+  "open_positions": 13,
+  "updated": "2026-12-06"
  }
 }

@@ -1,15 +1,25 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [
   {
-   "symbol": "ETHFI",
+   "symbol": "LINK",
    "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 0.3616,
-   "rsi": 29.8,
-   "adx": 25.3,
+   "date": "2026-12-06",
+   "entry": 7.35054,
+   "rsi": 25.8,
+   "adx": 35.2,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 78.54,
+   "rsi": 27.5,
+   "adx": 42.5,
    "fundamentals": "not_applicable",
    "eligible": true
   }
@@ -18,9 +28,15 @@
  "ma_alerts": [
   {
    "symbol": "AVAX",
+   "type": "crossed",
+   "gap_pct": -0.33,
+   "close": 5.431
+  },
+  {
+   "symbol": "AERO",
    "type": "approaching",
-   "gap_pct": 0.51,
-   "close": 5.218
+   "gap_pct": 0.76,
+   "close": 0.3154
   }
  ],
  "holdings_tracked": [
@@ -44,7 +60,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 11,
-  "updated": "2026-12-05"
+  "open_positions": 13,
+  "updated": "2026-12-06"
  }
 }
