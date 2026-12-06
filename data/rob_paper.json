@@ -142,12 +142,23 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 0.2512,
+   "rsi": 26.8,
+   "adx": 27.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 13,
+  "open_positions": 14,
   "updated": "2026-12-06"
  }
 }

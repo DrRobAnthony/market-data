@@ -4,22 +4,12 @@
  "max_position_pct": 10.0,
  "pings": [
   {
-   "symbol": "LINK",
+   "symbol": "GRASS",
    "group": "crypto",
    "date": "2026-12-06",
-   "entry": 7.35054,
-   "rsi": 25.8,
-   "adx": 35.2,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-12-06",
-   "entry": 78.54,
-   "rsi": 27.5,
-   "adx": 42.5,
+   "entry": 0.2512,
+   "rsi": 26.8,
+   "adx": 27.3,
    "fundamentals": "not_applicable",
    "eligible": true
   }
@@ -29,14 +19,14 @@
   {
    "symbol": "AVAX",
    "type": "crossed",
-   "gap_pct": -0.33,
-   "close": 5.431
+   "gap_pct": -0.31,
+   "close": 5.531
   },
   {
    "symbol": "AERO",
    "type": "approaching",
-   "gap_pct": 0.76,
-   "close": 0.3154
+   "gap_pct": 0.78,
+   "close": 0.3237
   }
  ],
  "holdings_tracked": [
@@ -60,7 +50,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 13,
+  "open_positions": 14,
   "updated": "2026-12-06"
  }
 }
