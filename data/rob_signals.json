@@ -2,31 +2,20 @@
  "date": "2026-12-06",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-12-06",
-   "entry": 0.2512,
-   "rsi": 26.8,
-   "adx": 27.3,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
+ "pings": [],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "AVAX",
    "type": "crossed",
-   "gap_pct": -0.31,
-   "close": 5.531
+   "gap_pct": -0.3,
+   "close": 5.599
   },
   {
    "symbol": "AERO",
    "type": "approaching",
    "gap_pct": 0.78,
-   "close": 0.3237
+   "close": 0.3245
   }
  ],
  "holdings_tracked": [
