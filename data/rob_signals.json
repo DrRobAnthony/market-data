@@ -8,14 +8,14 @@
   {
    "symbol": "LINK",
    "type": "approaching",
-   "gap_pct": 0.38,
-   "close": 7.73859
+   "gap_pct": 0.35,
+   "close": 7.54751
   },
   {
    "symbol": "AERO",
    "type": "crossed",
-   "gap_pct": -0.84,
-   "close": 0.334
+   "gap_pct": -0.88,
+   "close": 0.32
   }
  ],
  "holdings_tracked": [
