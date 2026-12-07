@@ -1,21 +1,21 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
-   "symbol": "AVAX",
-   "type": "crossed",
-   "gap_pct": -0.3,
-   "close": 5.599
+   "symbol": "LINK",
+   "type": "approaching",
+   "gap_pct": 0.38,
+   "close": 7.73859
   },
   {
    "symbol": "AERO",
-   "type": "approaching",
-   "gap_pct": 0.78,
-   "close": 0.3245
+   "type": "crossed",
+   "gap_pct": -0.84,
+   "close": 0.334
   }
  ],
  "holdings_tracked": [
@@ -40,6 +40,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 14,
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
  }
 }

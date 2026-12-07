@@ -2254,6 +2254,94 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "SOL",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 61.14,
+   "rvol": 2.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "XRP",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "srsi_low_cross",
+   "entry": 0.76939,
+   "rvol": 1.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "DOGE",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 0.0490274,
+   "rvol": 2.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "LINK",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 7.55303,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "BCH",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 180.52,
+   "rvol": 2.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ARB",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 0.11,
+   "rvol": 2.4,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "OP",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 0.06583,
+   "rvol": 2.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "INJ",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "trigger": "rvol_up",
+   "entry": 5.321,
+   "rvol": 2.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
