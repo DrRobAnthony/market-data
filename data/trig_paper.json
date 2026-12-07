@@ -2342,6 +2342,72 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 453.525,
+   "rvol": 0.2,
+   "fundamentals": "pass",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ORCL",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "boll_lower",
+   "entry": 93.615,
+   "rvol": 0.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "NOW",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "sweep_low",
+   "entry": 84.21,
+   "rvol": 0.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "COIN",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "sweep_low",
+   "entry": 97.93,
+   "rvol": 0.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MSTR",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "sweep_low",
+   "entry": 64.865,
+   "rvol": 0.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CVX",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "fib_zone",
+   "entry": 213.315,
+   "rvol": 0.2,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],

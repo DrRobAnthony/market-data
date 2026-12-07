@@ -153,12 +153,23 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-07",
+   "entry": 453.525,
+   "rsi": 29.5,
+   "adx": 25.2,
+   "fundamentals": "pass",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 14,
+  "open_positions": 15,
   "updated": "2026-12-07"
  }
 }

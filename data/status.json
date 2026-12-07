@@ -1,8 +1,13 @@
 {
-  "updated_utc": "2026-12-07 12:44:47",
-  "ok": 180,
+  "updated_utc": "2026-12-07 17:00:55",
+  "ok": 175,
   "total": 185,
   "failed": [
+    "APH",
+    "005930.KS",
+    "000660.KS",
+    "LMT",
+    "DAL",
     "KLED",
     "NEST",
     "KNTQ",
@@ -10,6 +15,11 @@
     "SERV"
   ],
   "fail_reasons": {
+    "APH": "yfinance: bad OHLC on 2026-12-07: o=78.0 h=77.7932 l=75.66 c=76.72 | stooq: too few rows: 0",
+    "005930.KS": "yfinance: bad OHLC on 2026-12-07: o=nan h=nan l=nan c=nan | stooq: too few rows: 0",
+    "000660.KS": "yfinance: bad OHLC on 2026-12-07: o=nan h=nan l=nan c=nan | stooq: too few rows: 0",
+    "LMT": "yfinance: bad OHLC on 2026-12-07: o=627.0 h=626.92 l=616.53 c=617.16 | stooq: too few rows: 0",
+    "DAL": "yfinance: bad OHLC on 2026-12-07: o=83.57 h=83.5 l=81.3 c=81.48 | stooq: too few rows: 0",
     "KLED": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=KLED&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Unknown asset pair']",
     "NEST": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=NEST&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Invalid asset pair']",
     "KNTQ": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=KNTQ&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: too few rows: 195",

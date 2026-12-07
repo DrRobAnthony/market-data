@@ -1,11 +1,11 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "context": {
-  "breadth_above_200d_pct": 52.1,
-  "breadth_above_50d_pct": 44.4,
-  "vix": 22.67,
+  "breadth_above_200d_pct": 49.6,
+  "breadth_above_50d_pct": 42.6,
+  "vix": 24.0,
   "crypto_fear_greed": {
    "value": 6,
    "label": "Extreme Fear",
@@ -16,9 +16,20 @@
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [],
- "skipped_by_growth_screen": 0,
- "total_new": 0,
+ "pings": [
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 453.525,
+   "rvol": 0.2,
+   "fundamentals": "pass",
+   "eligible": true
+  }
+ ],
+ "skipped_by_growth_screen": 5,
+ "total_new": 6,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",

@@ -249,6 +249,36 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "SBUX",
+   "date": "2026-12-07",
+   "entry": 110.23,
+   "mom126_pct": 17.6,
+   "rank_pct": 80.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ABT",
+   "date": "2026-12-07",
+   "entry": 105.74,
+   "mom126_pct": 18.4,
+   "rank_pct": 80.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "BMY",
+   "date": "2026-12-07",
+   "entry": 64.66,
+   "mom126_pct": 18.9,
+   "rank_pct": 82.3,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -259,7 +289,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 25,
-  "updated": "2026-12-04"
+  "open_positions": 28,
+  "updated": "2026-12-07"
  }
 }
