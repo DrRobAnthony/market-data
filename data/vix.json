@@ -1,11 +1,11 @@
 {
  "ok": true,
  "source": "yahoo",
- "date": "2026-12-07",
- "close": 24.0,
+ "date": "2026-12-08",
+ "close": 22.19,
  "zone": "below_30",
- "days_in_zone": 11,
+ "days_in_zone": 12,
  "ping": false,
- "prev_close": 21.67,
- "updated_utc": "2026-12-07T17:01:10Z"
+ "prev_close": 23.26,
+ "updated_utc": "2026-12-08T11:57:44Z"
 }

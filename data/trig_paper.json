@@ -2408,6 +2408,83 @@
    "fundamentals": "fail",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "SHOP",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "rvol_up",
+   "entry": 147.02,
+   "rvol": 2.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CMCSA",
+   "group": "stock",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 25.16,
+   "rvol": 1.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "LINK",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 7.41762,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "DOT",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 0.5274,
+   "rvol": 0.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "macd_up_below0",
+   "entry": 84.98,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 0.2751,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "rvol_up",
+   "entry": 0.2751,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],

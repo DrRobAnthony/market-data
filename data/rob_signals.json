@@ -1,38 +1,21 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [
-  {
-   "symbol": "MSFT",
-   "group": "stock",
-   "date": "2026-12-07",
-   "entry": 453.525,
-   "rsi": 29.5,
-   "adx": 25.2,
-   "fundamentals": "pass",
-   "eligible": true
-  }
- ],
+ "pings": [],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "LINK",
-   "type": "approaching",
-   "gap_pct": 0.34,
-   "close": 7.47075
+   "type": "crossed",
+   "gap_pct": -0.48,
+   "close": 7.52099
   },
   {
    "symbol": "HYPE",
    "type": "approaching",
-   "gap_pct": 0.97,
-   "close": 58.76
-  },
-  {
-   "symbol": "AERO",
-   "type": "crossed",
-   "gap_pct": -0.89,
-   "close": 0.3141
+   "gap_pct": 0.37,
+   "close": 59.99
   }
  ],
  "holdings_tracked": [
@@ -57,6 +40,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 15,
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
  }
 }

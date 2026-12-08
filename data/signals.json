@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-12-07 17:00:55",
+  "scanned_utc": "2026-12-08 11:57:30",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,
@@ -14,43 +14,19 @@
   "signals": [
     {
       "side": "long",
-      "entry": 175.88,
-      "sl": 171.622583,
-      "tp": 186.523543,
+      "entry": 132.94,
+      "sl": 128.590407,
+      "tp": 143.813982,
       "thesis": "Confirmed uptrend (price above 200-day trend line, 50-day above 200-day) and today closed above the prior 55-day high \u2014 a momentum breakout in trend direction.",
-      "date": "2026-12-04",
-      "atr": 2.838278,
-      "rsi": 69.8,
-      "risk_pct": 2.42,
-      "reward_pct": 6.05,
-      "mc30_p5": 157.652,
-      "mc30_p50": 175.9186,
-      "mc30_p95": 197.3577,
-      "symbol": "PG",
-      "asset_class": "stock",
-      "fundamentals": "pass",
-      "eligible": true,
-      "skip_reason": null,
-      "max_position_pct": 10.0,
-      "position_pct": 10.0,
-      "loss_if_halved_pct": 5.0,
-      "loss_at_stop_pct": 0.24
-    },
-    {
-      "side": "long",
-      "entry": 206.26,
-      "sl": 199.578162,
-      "tp": 222.964594,
-      "thesis": "Confirmed uptrend (price above 200-day trend line, 50-day above 200-day) and today closed above the prior 55-day high \u2014 a momentum breakout in trend direction.",
-      "date": "2026-12-04",
-      "atr": 4.454558,
-      "rsi": 64.7,
-      "risk_pct": 3.24,
-      "reward_pct": 8.1,
-      "mc30_p5": 184.3929,
-      "mc30_p50": 214.4421,
-      "mc30_p95": 248.3786,
-      "symbol": "RTX",
+      "date": "2026-12-07",
+      "atr": 2.899728,
+      "rsi": 74.7,
+      "risk_pct": 3.27,
+      "reward_pct": 8.18,
+      "mc30_p5": 114.8091,
+      "mc30_p50": 134.2045,
+      "mc30_p95": 157.3069,
+      "symbol": "DIS",
       "asset_class": "stock",
       "fundamentals": "no_data",
       "eligible": false,
@@ -58,7 +34,7 @@
       "max_position_pct": 10.0,
       "position_pct": 10.0,
       "loss_if_halved_pct": 5.0,
-      "loss_at_stop_pct": 0.32
+      "loss_at_stop_pct": 0.33
     }
   ]
 }

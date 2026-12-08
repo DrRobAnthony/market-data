@@ -3577,5 +3577,19 @@
   "first_seen_utc": "2026-12-05 09:09:00",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-12-07",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 132.94,
+  "sl": 128.590407,
+  "tp": 143.813982,
+  "atr": 2.899728,
+  "rsi": 74.7,
+  "first_seen_utc": "2026-12-08 11:57:30",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]
