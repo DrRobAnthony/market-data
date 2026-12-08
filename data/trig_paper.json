@@ -2485,6 +2485,39 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "SCHW",
+   "group": "stock",
+   "date": "2026-12-08",
+   "trigger": "sweep_low",
+   "entry": 92.04,
+   "rvol": 0.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "BLK",
+   "group": "stock",
+   "date": "2026-12-08",
+   "trigger": "fib_zone",
+   "entry": 1116.4301,
+   "rvol": 0.1,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "GM",
+   "group": "stock",
+   "date": "2026-12-08",
+   "trigger": "fib_zone",
+   "entry": 83.16,
+   "rvol": 0.1,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],

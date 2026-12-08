@@ -3,19 +3,19 @@
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 0,
+ "skipped_by_growth_screen": 1,
  "ma_alerts": [
   {
    "symbol": "LINK",
    "type": "crossed",
-   "gap_pct": -0.48,
-   "close": 7.49558
+   "gap_pct": -0.51,
+   "close": 7.31358
   },
   {
    "symbol": "HYPE",
    "type": "approaching",
-   "gap_pct": 0.35,
-   "close": 59.18
+   "gap_pct": 0.33,
+   "close": 57.98
   }
  ],
  "holdings_tracked": [
@@ -39,7 +39,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 15,
+  "open_positions": 16,
   "updated": "2026-12-08"
  }
 }

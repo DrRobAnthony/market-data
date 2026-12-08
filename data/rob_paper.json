@@ -164,12 +164,23 @@
    "fundamentals": "pass",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "NOW",
+   "group": "stock",
+   "date": "2026-12-08",
+   "entry": 85.09,
+   "rsi": 28.2,
+   "adx": 50.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 15,
+  "open_positions": 16,
   "updated": "2026-12-08"
  }
 }

@@ -279,6 +279,26 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "COP",
+   "date": "2026-12-08",
+   "entry": 136.09,
+   "mom126_pct": 18.1,
+   "rank_pct": 81.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "AAPL",
+   "date": "2026-12-08",
+   "entry": 350.79,
+   "mom126_pct": 20.9,
+   "rank_pct": 84.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -289,7 +309,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 28,
-  "updated": "2026-12-07"
+  "open_positions": 30,
+  "updated": "2026-12-08"
  }
 }
