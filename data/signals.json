@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-12-08 11:57:30",
+  "scanned_utc": "2026-12-08 14:18:27",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,
@@ -23,9 +23,9 @@
       "rsi": 74.7,
       "risk_pct": 3.27,
       "reward_pct": 8.18,
-      "mc30_p5": 114.8091,
-      "mc30_p50": 134.2045,
-      "mc30_p95": 157.3069,
+      "mc30_p5": 114.8092,
+      "mc30_p50": 134.2044,
+      "mc30_p95": 157.307,
       "symbol": "DIS",
       "asset_class": "stock",
       "fundamentals": "no_data",

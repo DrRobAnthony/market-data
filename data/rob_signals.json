@@ -9,13 +9,13 @@
    "symbol": "LINK",
    "type": "crossed",
    "gap_pct": -0.48,
-   "close": 7.52099
+   "close": 7.49558
   },
   {
    "symbol": "HYPE",
    "type": "approaching",
-   "gap_pct": 0.37,
-   "close": 59.99
+   "gap_pct": 0.35,
+   "close": 59.18
   }
  ],
  "holdings_tracked": [
