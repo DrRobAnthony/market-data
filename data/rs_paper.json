@@ -309,6 +309,36 @@
    "fundamentals": "pass",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "DE",
+   "date": "2026-12-09",
+   "entry": 659.02,
+   "mom126_pct": 18.3,
+   "rank_pct": 80.9,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MDT",
+   "date": "2026-12-09",
+   "entry": 93.515,
+   "mom126_pct": 18.5,
+   "rank_pct": 81.6,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "NEM",
+   "date": "2026-12-09",
+   "entry": 113.43,
+   "mom126_pct": 22.8,
+   "rank_pct": 85.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -319,7 +349,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 31,
-  "updated": "2026-12-08"
+  "open_positions": 34,
+  "updated": "2026-12-09"
  }
 }

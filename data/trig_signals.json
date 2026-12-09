@@ -1,11 +1,11 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "context": {
-  "breadth_above_200d_pct": 50.0,
-  "breadth_above_50d_pct": 43.8,
-  "vix": 22.63,
+  "breadth_above_200d_pct": 49.6,
+  "breadth_above_50d_pct": 40.4,
+  "vix": 21.14,
   "crypto_fear_greed": {
    "value": 5,
    "label": "Extreme Fear",
@@ -16,70 +16,9 @@
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [
-  {
-   "symbol": "ENA",
-   "group": "crypto",
-   "date": "2026-12-08",
-   "trigger": "vol_momentum",
-   "entry": 0.1098,
-   "rvol": 1.7,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "ALGO",
-   "group": "crypto",
-   "date": "2026-12-08",
-   "trigger": "fib_zone",
-   "entry": 0.09738,
-   "rvol": 1.6,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "MDB",
-   "group": "stock",
-   "date": "2026-12-08",
-   "trigger": "srsi_low_cross",
-   "entry": 268.58,
-   "rvol": 0.8,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "SUI",
-   "group": "crypto",
-   "date": "2026-12-08",
-   "trigger": "macd_up_below0",
-   "entry": 0.5914,
-   "rvol": 0.4,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "VVV",
-   "group": "crypto",
-   "date": "2026-12-08",
-   "trigger": "fib_zone",
-   "entry": 23.019,
-   "rvol": 0.4,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "JTO",
-   "group": "crypto",
-   "date": "2026-12-08",
-   "trigger": "srsi_low_cross",
-   "entry": 0.15482,
-   "rvol": 0.3,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
- "skipped_by_growth_screen": 7,
- "total_new": 13,
+ "pings": [],
+ "skipped_by_growth_screen": 6,
+ "total_new": 6,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",

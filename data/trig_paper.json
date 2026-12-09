@@ -2661,6 +2661,72 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "TXN",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "fib_zone",
+   "entry": 282.06,
+   "rvol": 0.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "UBER",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "sweep_low",
+   "entry": 62.225,
+   "rvol": 0.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "SOFI",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "macd_up_below0",
+   "entry": 13.275,
+   "rvol": 0.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "TMUS",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "boll_lower",
+   "entry": 159.485,
+   "rvol": 0.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "TMUS",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "sweep_low",
+   "entry": 159.485,
+   "rvol": 0.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "DAL",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "fib_zone",
+   "entry": 81.63,
+   "rvol": 0.3,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
