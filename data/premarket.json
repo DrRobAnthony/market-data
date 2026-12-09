@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_utc": "2026-12-08T23:39:57Z",
+ "updated_utc": "2026-12-09T00:03:27Z",
  "checked": 144,
  "errors": 0,
  "flag_rule": "pre-market price at least 2.0% away from yesterday's close (volume not available from the free feed)",
