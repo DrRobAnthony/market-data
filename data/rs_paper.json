@@ -339,6 +339,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "RCL",
+   "date": "2026-12-09",
+   "entry": 332.04,
+   "mom126_pct": 24.3,
+   "rank_pct": 87.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -349,7 +359,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 34,
+  "open_positions": 35,
   "updated": "2026-12-09"
  }
 }

@@ -2727,6 +2727,17 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "AMD",
+   "group": "stock",
+   "date": "2026-12-09",
+   "trigger": "macd_up_below0",
+   "entry": 435.45,
+   "rvol": 0.3,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
