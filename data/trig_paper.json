@@ -2969,6 +2969,50 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "AAPL",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "boll_lower",
+   "entry": 342.265,
+   "rvol": 0.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CRM",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "sweep_low",
+   "entry": 169.715,
+   "rvol": 0.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "UBER",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "sweep_low",
+   "entry": 60.7887,
+   "rvol": 0.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ISRG",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "boll_lower",
+   "entry": 395.95,
+   "rvol": 0.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
