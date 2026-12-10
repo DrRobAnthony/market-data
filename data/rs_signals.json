@@ -3,18 +3,8 @@
  "rule": "enter top 20% of 126-day momentum; hold 20 trading days",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [
-  {
-   "symbol": "MSFT",
-   "date": "2026-12-10",
-   "entry": 458.71,
-   "mom126_pct": 18.0,
-   "rank_pct": 82.6,
-   "fundamentals": "pass",
-   "eligible": true
-  }
- ],
- "skipped_by_growth_screen": 3,
+ "pings": [],
+ "skipped_by_growth_screen": 1,
  "scoreboard": {
   "all": {
    "n": 0
@@ -22,7 +12,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 39,
+  "open_positions": 40,
   "updated": "2026-12-10"
  }
 }

@@ -389,6 +389,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "CVX",
+   "date": "2026-12-10",
+   "entry": 211.115,
+   "mom126_pct": 15.6,
+   "rank_pct": 81.0,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -399,7 +409,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 39,
+  "open_positions": 40,
   "updated": "2026-12-10"
  }
 }

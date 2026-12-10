@@ -2936,6 +2936,39 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "BLK",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "fib_zone",
+   "entry": 1117.51,
+   "rvol": 0.3,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ISRG",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "sweep_low",
+   "entry": 398.635,
+   "rvol": 0.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "LAC",
+   "group": "stock",
+   "date": "2026-12-10",
+   "trigger": "sweep_low",
+   "entry": 1.155,
+   "rvol": 0.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
