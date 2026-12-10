@@ -349,6 +349,46 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "KO",
+   "date": "2026-12-10",
+   "entry": 94.66,
+   "mom126_pct": 16.8,
+   "rank_pct": 80.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "META",
+   "date": "2026-12-10",
+   "entry": 668.57,
+   "mom126_pct": 17.8,
+   "rank_pct": 81.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "date": "2026-12-10",
+   "entry": 458.71,
+   "mom126_pct": 18.0,
+   "rank_pct": 82.6,
+   "fundamentals": "pass",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "COP",
+   "date": "2026-12-10",
+   "entry": 136.665,
+   "mom126_pct": 20.0,
+   "rank_pct": 86.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -359,7 +399,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 35,
-  "updated": "2026-12-09"
+  "open_positions": 39,
+  "updated": "2026-12-10"
  }
 }

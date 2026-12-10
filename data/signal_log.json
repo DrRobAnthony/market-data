@@ -3591,5 +3591,33 @@
   "first_seen_utc": "2026-12-08 11:57:30",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-09",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 120.57,
+  "sl": 113.925608,
+  "tp": 137.180981,
+  "atr": 4.429595,
+  "rsi": 72.5,
+  "first_seen_utc": "2026-12-10 15:30:01",
+  "fundamentals": "fail",
+  "eligible": false
+ },
+ {
+  "symbol": "GE",
+  "date": "2026-12-09",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 346.12,
+  "sl": 331.724844,
+  "tp": 382.107891,
+  "atr": 9.596771,
+  "rsi": 63.0,
+  "first_seen_utc": "2026-12-10 15:30:01",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]

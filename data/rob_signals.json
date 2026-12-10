@@ -1,15 +1,15 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
  "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
-   "symbol": "HYPE",
-   "type": "crossed",
-   "gap_pct": -0.16,
-   "close": 63.17
+   "symbol": "AAVE",
+   "type": "approaching",
+   "gap_pct": 0.99,
+   "close": 93.46
   }
  ],
  "holdings_tracked": [
@@ -34,6 +34,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 16,
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
  }
 }
