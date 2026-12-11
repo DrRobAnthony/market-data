@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-12-10 20:54:01",
+  "scanned_utc": "2026-12-11 17:33:38",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,
@@ -11,54 +11,5 @@
     "rsi_max_long": 80,
     "rsi_min_short": 999
   },
-  "signals": [
-    {
-      "side": "long",
-      "entry": 120.57,
-      "sl": 113.925608,
-      "tp": 137.180981,
-      "thesis": "Confirmed uptrend (price above 200-day trend line, 50-day above 200-day) and today closed above the prior 55-day high \u2014 a momentum breakout in trend direction.",
-      "date": "2026-12-09",
-      "atr": 4.429595,
-      "rsi": 72.5,
-      "risk_pct": 5.51,
-      "reward_pct": 13.78,
-      "mc30_p5": 104.0843,
-      "mc30_p50": 126.0784,
-      "mc30_p95": 150.679,
-      "symbol": "CSCO",
-      "asset_class": "stock",
-      "fundamentals": "fail",
-      "eligible": false,
-      "skip_reason": "revenue and/or profit did not rise every year",
-      "max_position_pct": 10.0,
-      "position_pct": 10.0,
-      "loss_if_halved_pct": 5.0,
-      "loss_at_stop_pct": 0.55
-    },
-    {
-      "side": "long",
-      "entry": 346.12,
-      "sl": 331.724844,
-      "tp": 382.107891,
-      "thesis": "Confirmed uptrend (price above 200-day trend line, 50-day above 200-day) and today closed above the prior 55-day high \u2014 a momentum breakout in trend direction.",
-      "date": "2026-12-09",
-      "atr": 9.596771,
-      "rsi": 63.0,
-      "risk_pct": 4.16,
-      "reward_pct": 10.4,
-      "mc30_p5": 297.2454,
-      "mc30_p50": 360.231,
-      "mc30_p95": 433.125,
-      "symbol": "GE",
-      "asset_class": "stock",
-      "fundamentals": "no_data",
-      "eligible": false,
-      "skip_reason": "no company financials available (ETF, fund, or Yahoo has none)",
-      "max_position_pct": 10.0,
-      "position_pct": 10.0,
-      "loss_if_halved_pct": 5.0,
-      "loss_at_stop_pct": 0.42
-    }
-  ]
+  "signals": []
 }

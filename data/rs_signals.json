@@ -1,10 +1,10 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "rule": "enter top 20% of 126-day momentum; hold 20 trading days",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 0,
+ "skipped_by_growth_screen": 2,
  "scoreboard": {
   "all": {
    "n": 0
@@ -12,7 +12,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 40,
-  "updated": "2026-12-10"
+  "open_positions": 42,
+  "updated": "2026-12-11"
  }
 }
