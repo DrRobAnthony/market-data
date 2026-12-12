@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12 15:46:31",
+  "updated_utc": "2026-12-12 17:59:38",
   "ok": 180,
   "total": 185,
   "failed": [
@@ -19,9 +19,9 @@
   "signals_found": 0,
   "signals_eligible": 0,
   "fundamentals": {
-    "pass": 4,
-    "fail": 13,
-    "no_data": 129,
+    "pass": 1,
+    "fail": 0,
+    "no_data": 145,
     "error": 0,
     "missing": 0
   }
