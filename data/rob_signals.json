@@ -8,20 +8,20 @@
   {
    "symbol": "ENA",
    "type": "approaching",
-   "gap_pct": 0.74,
-   "close": 0.0991
+   "gap_pct": 0.71,
+   "close": 0.097
   },
   {
    "symbol": "ETHFI",
    "type": "approaching",
-   "gap_pct": 0.75,
-   "close": 0.341
+   "gap_pct": 0.76,
+   "close": 0.3444
   },
   {
    "symbol": "GRASS",
    "type": "approaching",
-   "gap_pct": 0.87,
-   "close": 0.3367
+   "gap_pct": 0.84,
+   "close": 0.3281
   }
  ],
  "holdings_tracked": [
