@@ -3673,6 +3673,61 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "SLB",
+   "group": "stock",
+   "date": "2026-12-11",
+   "trigger": "boll_lower",
+   "entry": 44.11,
+   "rvol": 1.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "OXY",
+   "group": "stock",
+   "date": "2026-12-11",
+   "trigger": "boll_lower",
+   "entry": 50.11,
+   "rvol": 1.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "NEAR",
+   "group": "crypto",
+   "date": "2026-12-11",
+   "trigger": "sweep_low",
+   "entry": 2.5648,
+   "rvol": 0.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "PENDLE",
+   "group": "crypto",
+   "date": "2026-12-11",
+   "trigger": "macd_up_below0",
+   "entry": 0.947,
+   "rvol": 0.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "JTO",
+   "group": "crypto",
+   "date": "2026-12-11",
+   "trigger": "macd_up_below0",
+   "entry": 0.15561,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
