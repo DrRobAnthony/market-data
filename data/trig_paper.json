@@ -3728,6 +3728,50 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "BTC",
+   "group": "crypto",
+   "date": "2026-12-12",
+   "trigger": "macd_up_below0",
+   "entry": 47602.1,
+   "rvol": 0.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "DOGE",
+   "group": "crypto",
+   "date": "2026-12-12",
+   "trigger": "macd_up_below0",
+   "entry": 0.0475649,
+   "rvol": 0.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ATOM",
+   "group": "crypto",
+   "date": "2026-12-12",
+   "trigger": "macd_up_below0",
+   "entry": 0.9995,
+   "rvol": 0.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "VVV",
+   "group": "crypto",
+   "date": "2026-12-12",
+   "trigger": "fib_zone",
+   "entry": 22.262,
+   "rvol": 0.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],

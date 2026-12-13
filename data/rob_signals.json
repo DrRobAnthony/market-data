@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
@@ -7,21 +7,21 @@
  "ma_alerts": [
   {
    "symbol": "ENA",
-   "type": "approaching",
-   "gap_pct": 0.71,
-   "close": 0.097
+   "type": "crossed",
+   "gap_pct": -0.77,
+   "close": 0.0998
   },
   {
    "symbol": "ETHFI",
-   "type": "approaching",
-   "gap_pct": 0.76,
-   "close": 0.3444
+   "type": "crossed",
+   "gap_pct": -0.28,
+   "close": 0.3547
   },
   {
    "symbol": "GRASS",
-   "type": "approaching",
-   "gap_pct": 0.84,
-   "close": 0.3281
+   "type": "crossed",
+   "gap_pct": -0.64,
+   "close": 0.307
   }
  ],
  "holdings_tracked": [
@@ -46,6 +46,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 16,
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
  }
 }
