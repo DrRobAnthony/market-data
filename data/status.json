@@ -1,8 +1,11 @@
 {
-  "updated_utc": "2026-12-13 20:09:48",
-  "ok": 180,
+  "updated_utc": "2026-12-14 15:34:42",
+  "ok": 177,
   "total": 185,
   "failed": [
+    "SLB",
+    "ABT",
+    "DE",
     "KLED",
     "NEST",
     "KNTQ",
@@ -10,10 +13,13 @@
     "SERV"
   ],
   "fail_reasons": {
+    "SLB": "yfinance: bad OHLC on 2026-12-14: o=44.3 h=44.28 l=43.3 c=43.41 | stooq: too few rows: 0",
+    "ABT": "yfinance: bad OHLC on 2026-12-14: o=105.38 h=105.26 l=104.0 c=104.7551 | stooq: too few rows: 0",
+    "DE": "yfinance: bad OHLC on 2026-12-14: o=636.5 h=633.645 l=624.505 c=629.18 | stooq: too few rows: 0",
     "KLED": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=KLED&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Unknown asset pair']",
     "NEST": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=NEST&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Invalid asset pair']",
-    "KNTQ": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=KNTQ&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: too few rows: 201",
-    "BNKR": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=BNKR&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: too few rows: 138",
+    "KNTQ": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=KNTQ&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: too few rows: 202",
+    "BNKR": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=BNKR&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: too few rows: 139",
     "SERV": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=SERV&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Unknown asset pair']"
   },
   "signals_found": 0,

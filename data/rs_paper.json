@@ -429,6 +429,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "COP",
+   "date": "2026-12-14",
+   "entry": 127.79,
+   "mom126_pct": 15.3,
+   "rank_pct": 81.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -439,7 +449,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 43,
-  "updated": "2026-12-11"
+  "open_positions": 44,
+  "updated": "2026-12-14"
  }
 }

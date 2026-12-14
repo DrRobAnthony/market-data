@@ -175,12 +175,45 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "CRM",
+   "group": "stock",
+   "date": "2026-12-14",
+   "entry": 166.555,
+   "rsi": 26.8,
+   "adx": 35.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "NOW",
+   "group": "stock",
+   "date": "2026-12-14",
+   "entry": 77.07,
+   "rsi": 25.6,
+   "adx": 52.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "OXY",
+   "group": "stock",
+   "date": "2026-12-14",
+   "entry": 50.34,
+   "rsi": 28.2,
+   "adx": 35.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 16,
-  "updated": "2026-12-13"
+  "open_positions": 19,
+  "updated": "2026-12-14"
  }
 }
