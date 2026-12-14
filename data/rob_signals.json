@@ -3,13 +3,13 @@
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 3,
+ "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "NOW",
    "type": "approaching",
    "gap_pct": 0.78,
-   "close": 77.07
+   "close": 76.7701
   }
  ],
  "holdings_tracked": [

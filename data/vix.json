@@ -2,10 +2,10 @@
  "ok": true,
  "source": "yahoo",
  "date": "2026-12-14",
- "close": 22.43,
+ "close": 23.34,
  "zone": "below_30",
  "days_in_zone": 16,
  "ping": false,
  "prev_close": 23.25,
- "updated_utc": "2026-12-14T15:34:51Z"
+ "updated_utc": "2026-12-14T19:02:47Z"
 }
