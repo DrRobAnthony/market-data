@@ -4124,6 +4124,50 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-14",
+   "trigger": "boll_lower",
+   "entry": 428.19,
+   "rvol": 0.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "QCOM",
+   "group": "stock",
+   "date": "2026-12-14",
+   "trigger": "sweep_low",
+   "entry": 148.35,
+   "rvol": 0.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CRCL",
+   "group": "stock",
+   "date": "2026-12-14",
+   "trigger": "sweep_low",
+   "entry": 43.35,
+   "rvol": 0.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "BLK",
+   "group": "stock",
+   "date": "2026-12-14",
+   "trigger": "boll_lower",
+   "entry": 1072.26,
+   "rvol": 1.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
