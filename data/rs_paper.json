@@ -459,6 +459,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "CMCSA",
+   "date": "2026-12-15",
+   "entry": 25.88,
+   "mom126_pct": 12.6,
+   "rank_pct": 82.0,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -469,7 +479,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 46,
-  "updated": "2026-12-14"
+  "open_positions": 47,
+  "updated": "2026-12-15"
  }
 }

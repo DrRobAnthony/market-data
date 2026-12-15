@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "rule": "enter top 20% of 126-day momentum; hold 20 trading days",
  "paper_mode": true,
  "max_position_pct": 10.0,
@@ -12,7 +12,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 46,
-  "updated": "2026-12-14"
+  "open_positions": 47,
+  "updated": "2026-12-15"
  }
 }

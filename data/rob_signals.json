@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
@@ -7,9 +7,9 @@
  "ma_alerts": [
   {
    "symbol": "NOW",
-   "type": "approaching",
-   "gap_pct": 0.8,
-   "close": 77.99
+   "type": "crossed",
+   "gap_pct": -0.11,
+   "close": 77.31
   }
  ],
  "holdings_tracked": [
@@ -34,6 +34,6 @@
  "scoreboard": {
   "n": 0,
   "open_positions": 19,
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  }
 }
