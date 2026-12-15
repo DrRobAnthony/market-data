@@ -469,6 +469,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "JNJ",
+   "date": "2026-12-15",
+   "entry": 255.67,
+   "mom126_pct": 9.8,
+   "rank_pct": 80.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -479,7 +489,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 47,
+  "open_positions": 48,
   "updated": "2026-12-15"
  }
 }
