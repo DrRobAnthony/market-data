@@ -479,6 +479,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "META",
+   "date": "2026-12-16",
+   "entry": 666.7,
+   "mom126_pct": 17.6,
+   "rank_pct": 83.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -489,7 +499,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 48,
-  "updated": "2026-12-15"
+  "open_positions": 49,
+  "updated": "2026-12-16"
  }
 }

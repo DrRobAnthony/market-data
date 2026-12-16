@@ -208,12 +208,23 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "OXY",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 47.86,
+   "rsi": 21.9,
+   "adx": 39.0,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 19,
+  "open_positions": 20,
   "updated": "2026-12-16"
  }
 }

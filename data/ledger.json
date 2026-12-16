@@ -1,5 +1,5 @@
 {
- "as_of_utc": "2026-12-16 14:06:01",
+ "as_of_utc": "2026-12-16 16:18:00",
  "how_to_read": "avg_R_incl_open: 1R = distance to the stop; open positions marked to last completed close. Compare with backtest_ref.expectancy_R. Gross of costs.",
  "summary": {
   "all_signals": {
@@ -12,13 +12,13 @@
    "avg_R_incl_open": -0.58
   },
   "independent_entries": {
-   "n": 145,
+   "n": 146,
    "tp": 18,
-   "sl": 120,
+   "sl": 121,
    "open": 7,
-   "win_pct_of_resolved": 13.0,
-   "avg_R_resolved": -0.54,
-   "avg_R_incl_open": -0.52
+   "win_pct_of_resolved": 12.9,
+   "avg_R_resolved": -0.55,
+   "avg_R_incl_open": -0.53
   },
   "by_asset_class": {
    "crypto": {
@@ -219,10 +219,10 @@
      "any_day": {
       "n": 9498,
       "tp": 1715,
-      "sl": 6349,
-      "open": 1434,
+      "sl": 6336,
+      "open": 1447,
       "win_pct_of_resolved": 21.3,
-      "avg_R_resolved": -0.26,
+      "avg_R_resolved": -0.25,
       "avg_R_incl_open": -0.24
      },
      "breakout_minus_any_day_R": -0.23
@@ -477,7 +477,7 @@
    "asset_class": "stock",
    "side": "long",
    "result": "SL",
-   "exit_date": "2026-09-15",
+   "exit_date": "2026-09-01",
    "R": -1.0,
    "settings": "SL3.0xATR/TP7.5xATR",
    "age_days": 113,
@@ -867,14 +867,14 @@
    "asset_class": "stock",
    "side": "long",
    "result": "SL",
-   "exit_date": "2026-09-10",
+   "exit_date": "2026-09-09",
    "R": -1.0,
    "settings": "SL3.0xATR/TP7.5xATR",
    "age_days": 104,
    "legacy_partial_bar": false,
    "eligible": null,
    "fundamentals": null,
-   "independent": false
+   "independent": true
   },
   {
    "symbol": "HOOD",
@@ -927,7 +927,7 @@
    "asset_class": "stock",
    "side": "long",
    "result": "SL",
-   "exit_date": "2026-09-10",
+   "exit_date": "2026-09-09",
    "R": -1.0,
    "settings": "SL3.0xATR/TP7.5xATR",
    "age_days": 103,

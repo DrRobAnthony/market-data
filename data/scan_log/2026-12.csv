@@ -2270,6 +2270,8 @@ bar_date,scan_date_utc,symbol,asset_class,status,close,atr,rsi,ema50,ema200,don_
 2026-12-15,2026-12-16,XRP,crypto,ok,0.74043,0.050141,28.5,0.962757,1.211426,1.39797,0,0,not_applicable
 2026-12-15,2026-12-16,ZEC,crypto,ok,617.0,92.07272,34.5,886.675088,849.638522,1396.0,0,0,not_applicable
 2026-12-15,2026-12-16,ZS,stock,ok,258.48,17.375133,54.6,232.596159,200.951286,309.58,1,0,no_data
+,2026-12-16,000660.KS,stock,failed,,,,,,,,,no_data
+,2026-12-16,005930.KS,stock,failed,,,,,,,,,no_data
 ,2026-12-16,AAPL,stock,failed,,,,,,,,,no_data
 ,2026-12-16,ADBE,stock,failed,,,,,,,,,no_data
 ,2026-12-16,AMD,stock,failed,,,,,,,,,no_data
@@ -2305,6 +2307,7 @@ bar_date,scan_date_utc,symbol,asset_class,status,close,atr,rsi,ema50,ema200,don_
 ,2026-12-16,QQQ,stock,failed,,,,,,,,,no_data
 ,2026-12-16,SERV,crypto,failed,,,,,,,,,not_applicable
 ,2026-12-16,SLV,stock,failed,,,,,,,,,no_data
+,2026-12-16,SO,stock,failed,,,,,,,,,no_data
 ,2026-12-16,SPY,stock,failed,,,,,,,,,no_data
 ,2026-12-16,TSLA,stock,failed,,,,,,,,,no_data
 ,2026-12-16,TXN,stock,failed,,,,,,,,,no_data

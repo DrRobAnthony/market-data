@@ -3,13 +3,13 @@
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 0,
+ "skipped_by_growth_screen": 1,
  "ma_alerts": [
   {
-   "symbol": "NOW",
-   "type": "crossed",
-   "gap_pct": -0.11,
-   "close": 77.27
+   "symbol": "OXY",
+   "type": "approaching",
+   "gap_pct": 0.75,
+   "close": 47.86
   }
  ],
  "holdings_tracked": [
@@ -33,7 +33,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 19,
+  "open_positions": 20,
   "updated": "2026-12-16"
  }
 }
