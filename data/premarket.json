@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_utc": "2026-12-15T10:47:27Z",
+ "updated_utc": "2026-12-16T06:01:48Z",
  "checked": 144,
  "errors": 0,
  "flag_rule": "pre-market price at least 2.0% away from yesterday's close (volume not available from the free feed)",
@@ -8,57 +8,105 @@
  "flagged": [
   {
    "symbol": "EWY",
-   "price": 119.52,
-   "move_pct": -14.3,
+   "price": 119.98,
+   "move_pct": -13.97,
    "prev_day_rvol": 0.8,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
    "symbol": "NET",
-   "price": 325.4,
-   "move_pct": 4.45,
+   "price": 330.55,
+   "move_pct": 6.1,
    "prev_day_rvol": 1.4,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "EEM",
-   "price": 55.1,
-   "move_pct": -2.41,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "SLV",
-   "price": 38.59,
-   "move_pct": 2.24,
-   "prev_day_rvol": 0.8,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "CMCSA",
-   "price": 26.69,
-   "move_pct": 2.22,
-   "prev_day_rvol": 0.9,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "EWS",
-   "price": 26.73,
-   "move_pct": -2.16,
-   "prev_day_rvol": 1.0,
+   "symbol": "ORCL",
+   "price": 102.55,
+   "move_pct": 4.01,
+   "prev_day_rvol": 2.1,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
    "symbol": "TSLA",
-   "price": 370.38,
-   "move_pct": 2.15,
-   "prev_day_rvol": 1.3,
+   "price": 375.77,
+   "move_pct": 3.64,
+   "prev_day_rvol": 1.2,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "CMCSA",
+   "price": 26.78,
+   "move_pct": 2.57,
+   "prev_day_rvol": 0.9,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "EEM",
+   "price": 55.08,
+   "move_pct": -2.44,
+   "prev_day_rvol": 0.7,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "MU",
+   "price": 757.66,
+   "move_pct": 2.43,
+   "prev_day_rvol": 1.1,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "MU",
+   "price": 757.66,
+   "move_pct": 2.43,
+   "prev_day_rvol": 1.1,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "META",
+   "price": 674.9,
+   "move_pct": 2.39,
+   "prev_day_rvol": 1.1,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "UAL",
+   "price": 111.4,
+   "move_pct": 2.35,
+   "prev_day_rvol": 0.9,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "PLTR",
+   "price": 179.92,
+   "move_pct": 2.29,
+   "prev_day_rvol": 0.8,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "PFE",
+   "price": 27.39,
+   "move_pct": -2.04,
+   "prev_day_rvol": 1.4,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "BKNG",
+   "price": 154.48,
+   "move_pct": 2.03,
+   "prev_day_rvol": 0.9,
    "premarket_volume_reported": 0,
    "flag": true
   }
@@ -66,83 +114,83 @@
  "top_movers": [
   {
    "symbol": "EWY",
-   "price": 119.52,
-   "move_pct": -14.3,
+   "price": 119.98,
+   "move_pct": -13.97,
    "prev_day_rvol": 0.8,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
    "symbol": "NET",
-   "price": 325.4,
-   "move_pct": 4.45,
+   "price": 330.55,
+   "move_pct": 6.1,
    "prev_day_rvol": 1.4,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "EEM",
-   "price": 55.1,
-   "move_pct": -2.41,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "SLV",
-   "price": 38.59,
-   "move_pct": 2.24,
-   "prev_day_rvol": 0.8,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "CMCSA",
-   "price": 26.69,
-   "move_pct": 2.22,
-   "prev_day_rvol": 0.9,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "EWS",
-   "price": 26.73,
-   "move_pct": -2.16,
-   "prev_day_rvol": 1.0,
+   "symbol": "ORCL",
+   "price": 102.55,
+   "move_pct": 4.01,
+   "prev_day_rvol": 2.1,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
    "symbol": "TSLA",
-   "price": 370.38,
-   "move_pct": 2.15,
-   "prev_day_rvol": 1.3,
+   "price": 375.77,
+   "move_pct": 3.64,
+   "prev_day_rvol": 1.2,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "DDOG",
-   "price": 179.25,
-   "move_pct": 1.84,
-   "prev_day_rvol": 1.1,
+   "symbol": "CMCSA",
+   "price": 26.78,
+   "move_pct": 2.57,
+   "prev_day_rvol": 0.9,
    "premarket_volume_reported": 0,
-   "flag": false
+   "flag": true
   },
   {
-   "symbol": "NEM",
-   "price": 105.33,
-   "move_pct": 1.82,
+   "symbol": "EEM",
+   "price": 55.08,
+   "move_pct": -2.44,
    "prev_day_rvol": 0.7,
    "premarket_volume_reported": 0,
-   "flag": false
+   "flag": true
   },
   {
-   "symbol": "SO",
-   "price": 93.93,
-   "move_pct": 1.66,
-   "prev_day_rvol": 0.6,
+   "symbol": "MU",
+   "price": 757.66,
+   "move_pct": 2.43,
+   "prev_day_rvol": 1.1,
    "premarket_volume_reported": 0,
-   "flag": false
+   "flag": true
+  },
+  {
+   "symbol": "MU",
+   "price": 757.66,
+   "move_pct": 2.43,
+   "prev_day_rvol": 1.1,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "META",
+   "price": 674.9,
+   "move_pct": 2.39,
+   "prev_day_rvol": 1.1,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "UAL",
+   "price": 111.4,
+   "move_pct": 2.35,
+   "prev_day_rvol": 0.9,
+   "premarket_volume_reported": 0,
+   "flag": true
   }
  ]
 }
