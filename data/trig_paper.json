@@ -4597,6 +4597,61 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "NEAR",
+   "group": "crypto",
+   "date": "2026-12-15",
+   "trigger": "sweep_low",
+   "entry": 2.3316,
+   "rvol": 1.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ALGO",
+   "group": "crypto",
+   "date": "2026-12-15",
+   "trigger": "fib_zone",
+   "entry": 0.09915,
+   "rvol": 1.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ETHFI",
+   "group": "crypto",
+   "date": "2026-12-15",
+   "trigger": "macd_up_below0",
+   "entry": 0.3441,
+   "rvol": 0.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "VVV",
+   "group": "crypto",
+   "date": "2026-12-15",
+   "trigger": "fib_zone",
+   "entry": 22.973,
+   "rvol": 0.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ZEC",
+   "group": "crypto",
+   "date": "2026-12-15",
+   "trigger": "sweep_low",
+   "entry": 617.0,
+   "rvol": 0.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
