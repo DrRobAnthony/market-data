@@ -219,12 +219,78 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "XLE",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 57.19,
+   "rsi": 28.8,
+   "adx": 26.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 422.29,
+   "rsi": 27.8,
+   "adx": 30.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "JPM",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 292.01,
+   "rsi": 26.0,
+   "adx": 33.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "XOM",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 146.9,
+   "rsi": 25.8,
+   "adx": 25.5,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CVX",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 192.81,
+   "rsi": 27.7,
+   "adx": 22.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "COP",
+   "group": "stock",
+   "date": "2026-12-16",
+   "entry": 123.54,
+   "rsi": 29.3,
+   "adx": 17.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 20,
-  "updated": "2026-12-16"
+  "open_positions": 26,
+  "updated": "2026-12-17"
  }
 }

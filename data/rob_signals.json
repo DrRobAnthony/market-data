@@ -1,15 +1,15 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 1,
+ "skipped_by_growth_screen": 6,
  "ma_alerts": [
   {
    "symbol": "OXY",
    "type": "approaching",
-   "gap_pct": 0.75,
-   "close": 47.86
+   "gap_pct": 0.76,
+   "close": 48.34
   }
  ],
  "holdings_tracked": [
@@ -33,7 +33,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 20,
-  "updated": "2026-12-16"
+  "open_positions": 26,
+  "updated": "2026-12-17"
  }
 }
