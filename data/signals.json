@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-12-18 09:24:34",
+  "scanned_utc": "2026-12-18 11:27:19",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,
@@ -24,7 +24,7 @@
       "risk_pct": 5.79,
       "reward_pct": 14.49,
       "mc30_p5": 108.74,
-      "mc30_p50": 131.9971,
+      "mc30_p50": 131.9969,
       "mc30_p95": 156.6081,
       "symbol": "CSCO",
       "asset_class": "stock",
