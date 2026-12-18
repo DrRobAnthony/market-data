@@ -499,6 +499,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "date": "2026-12-17",
+   "entry": 439.2,
+   "mom126_pct": 16.2,
+   "rank_pct": 80.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -509,7 +519,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 50,
+  "open_positions": 51,
   "updated": "2026-12-17"
  }
 }

@@ -1,5 +1,5 @@
 {
- "as_of_utc": "2026-12-18 06:42:41",
+ "as_of_utc": "2026-12-18 09:24:46",
  "how_to_read": "avg_R_incl_open: 1R = distance to the stop; open positions marked to last completed close. Compare with backtest_ref.expectancy_R. Gross of costs.",
  "summary": {
   "all_signals": {
@@ -153,7 +153,7 @@
       "open": 3,
       "win_pct_of_resolved": 0.0,
       "avg_R_resolved": -1.0,
-      "avg_R_incl_open": -0.93
+      "avg_R_incl_open": -0.92
      },
      "breakout_rule": {
       "n": 50,
@@ -208,24 +208,24 @@
       "avg_R_incl_open": -0.48
      },
      "uptrend_no_breakout": {
-      "n": 4905,
+      "n": 4915,
       "tp": 850,
       "sl": 3530,
-      "open": 525,
+      "open": 535,
       "win_pct_of_resolved": 19.4,
       "avg_R_resolved": -0.32,
       "avg_R_incl_open": -0.25
      },
      "any_day": {
-      "n": 9761,
-      "tp": 1726,
+      "n": 9786,
+      "tp": 1728,
       "sl": 6571,
-      "open": 1464,
+      "open": 1487,
       "win_pct_of_resolved": 20.8,
       "avg_R_resolved": -0.27,
-      "avg_R_incl_open": -0.17
+      "avg_R_incl_open": -0.16
      },
-     "breakout_minus_any_day_R": -0.31
+     "breakout_minus_any_day_R": -0.32
     }
    }
   }
@@ -568,7 +568,7 @@
    "side": "long",
    "result": "OPEN",
    "exit_date": null,
-   "R": 0.206,
+   "R": 0.377,
    "settings": "SL3.0xATR/TP7.5xATR",
    "age_days": 113,
    "legacy_partial_bar": false,
@@ -658,7 +658,7 @@
    "side": "long",
    "result": "OPEN",
    "exit_date": null,
-   "R": 0.112,
+   "R": 0.273,
    "settings": "SL3.0xATR/TP7.5xATR",
    "age_days": 109,
    "legacy_partial_bar": false,
@@ -2488,7 +2488,7 @@
    "side": "long",
    "result": "OPEN",
    "exit_date": null,
-   "R": 0.105,
+   "R": 0.144,
    "settings": "SL1.5xATR/TP3.75xATR",
    "age_days": 65,
    "legacy_partial_bar": false,

@@ -296,12 +296,23 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "NEAR",
+   "group": "crypto",
+   "date": "2026-12-18",
+   "entry": 2.2428,
+   "rsi": 29.9,
+   "adx": 28.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 27,
+  "open_positions": 28,
   "updated": "2026-12-18"
  }
 }

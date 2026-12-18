@@ -2,8 +2,19 @@
  "date": "2026-12-18",
  "paper_mode": true,
  "max_position_pct": 10.0,
- "pings": [],
- "skipped_by_growth_screen": 1,
+ "pings": [
+  {
+   "symbol": "NEAR",
+   "group": "crypto",
+   "date": "2026-12-18",
+   "entry": 2.2428,
+   "rsi": 29.9,
+   "adx": 28.8,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
+ "skipped_by_growth_screen": 0,
  "ma_alerts": [
   {
    "symbol": "OXY",
@@ -15,7 +26,7 @@
    "symbol": "UNI",
    "type": "approaching",
    "gap_pct": 0.48,
-   "close": 4.0009
+   "close": 3.9988
   }
  ],
  "holdings_tracked": [
@@ -39,7 +50,7 @@
  ],
  "scoreboard": {
   "n": 0,
-  "open_positions": 27,
+  "open_positions": 28,
   "updated": "2026-12-18"
  }
 }

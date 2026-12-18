@@ -6060,6 +6060,72 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "PYPL",
+   "group": "stock",
+   "date": "2026-12-17",
+   "trigger": "srsi_low_cross",
+   "entry": 54.24,
+   "rvol": 0.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ARM",
+   "group": "stock",
+   "date": "2026-12-17",
+   "trigger": "rvol_up",
+   "entry": 192.6,
+   "rvol": 2.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MP",
+   "group": "stock",
+   "date": "2026-12-17",
+   "trigger": "srsi_low_cross",
+   "entry": 33.2,
+   "rvol": 1.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ZS",
+   "group": "stock",
+   "date": "2026-12-17",
+   "trigger": "srsi_low_cross",
+   "entry": 268.91,
+   "rvol": 0.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "NET",
+   "group": "stock",
+   "date": "2026-12-17",
+   "trigger": "vol_momentum",
+   "entry": 366.05,
+   "rvol": 0.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MDB",
+   "group": "stock",
+   "date": "2026-12-17",
+   "trigger": "macd_up_below0",
+   "entry": 269.76,
+   "rvol": 0.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
