@@ -1,5 +1,5 @@
 {
-  "scanned_utc": "2026-12-17 11:54:13",
+  "scanned_utc": "2026-12-18 06:42:21",
   "strategy": "daily trend-breakout v1",
   "params": {
     "ema_fast": 50,
@@ -11,5 +11,30 @@
     "rsi_max_long": 80,
     "rsi_min_short": 999
   },
-  "signals": []
+  "signals": [
+    {
+      "side": "long",
+      "entry": 125.22,
+      "sl": 117.964062,
+      "tp": 143.359845,
+      "thesis": "Confirmed uptrend (price above 200-day trend line, 50-day above 200-day) and today closed above the prior 55-day high \u2014 a momentum breakout in trend direction.",
+      "date": "2026-12-17",
+      "atr": 4.837292,
+      "rsi": 72.1,
+      "risk_pct": 5.79,
+      "reward_pct": 14.49,
+      "mc30_p5": 108.7404,
+      "mc30_p50": 131.9969,
+      "mc30_p95": 156.6081,
+      "symbol": "CSCO",
+      "asset_class": "stock",
+      "fundamentals": "no_data",
+      "eligible": false,
+      "skip_reason": "no company financials available (ETF, fund, or Yahoo has none)",
+      "max_position_pct": 10.0,
+      "position_pct": 10.0,
+      "loss_if_halved_pct": 5.0,
+      "loss_at_stop_pct": 0.58
+    }
+  ]
 }

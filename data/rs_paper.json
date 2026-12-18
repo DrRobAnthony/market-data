@@ -489,6 +489,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "XLE",
+   "date": "2026-12-17",
+   "entry": 58.69,
+   "mom126_pct": 10.6,
+   "rank_pct": 80.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -499,7 +509,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 49,
-  "updated": "2026-12-16"
+  "open_positions": 50,
+  "updated": "2026-12-17"
  }
 }

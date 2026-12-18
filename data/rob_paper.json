@@ -285,12 +285,23 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "CRM",
+   "group": "stock",
+   "date": "2026-12-17",
+   "entry": 159.24,
+   "rsi": 25.2,
+   "adx": 39.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
  "summary": {
   "n": 0,
-  "open_positions": 26,
-  "updated": "2026-12-17"
+  "open_positions": 27,
+  "updated": "2026-12-18"
  }
 }

@@ -3619,5 +3619,19 @@
   "first_seen_utc": "2026-12-10 15:30:01",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-17",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 125.22,
+  "sl": 117.964062,
+  "tp": 143.359845,
+  "atr": 4.837292,
+  "rsi": 72.1,
+  "first_seen_utc": "2026-12-18 06:42:21",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]
