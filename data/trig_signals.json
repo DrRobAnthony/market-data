@@ -16,90 +16,9 @@
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [
-  {
-   "symbol": "MA",
-   "group": "stock",
-   "date": "2026-12-18",
-   "trigger": "rvol_up",
-   "entry": 654.8,
-   "rvol": 2.7,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "MSFT",
-   "group": "stock",
-   "date": "2026-12-18",
-   "trigger": "rvol_up",
-   "entry": 452.15,
-   "rvol": 2.2,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "AMZN",
-   "group": "stock",
-   "date": "2026-12-18",
-   "trigger": "macd_up_below0",
-   "entry": 264.38,
-   "rvol": 2.1,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "AMZN",
-   "group": "stock",
-   "date": "2026-12-18",
-   "trigger": "rvol_up",
-   "entry": 264.38,
-   "rvol": 2.1,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "V",
-   "group": "stock",
-   "date": "2026-12-18",
-   "trigger": "rvol_up",
-   "entry": 428.21,
-   "rvol": 2.1,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "GOOGL",
-   "group": "stock",
-   "date": "2026-12-18",
-   "trigger": "macd_up_below0",
-   "entry": 282.49,
-   "rvol": 1.6,
-   "fundamentals": "pass",
-   "eligible": true
-  },
-  {
-   "symbol": "NEAR",
-   "group": "crypto",
-   "date": "2026-12-18",
-   "trigger": "srsi_low_cross",
-   "entry": 2.3527,
-   "rvol": 0.6,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "JUP",
-   "group": "crypto",
-   "date": "2026-12-18",
-   "trigger": "macd_up_below0",
-   "entry": 0.2,
-   "rvol": 0.6,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
- "skipped_by_growth_screen": 75,
- "total_new": 83,
+ "pings": [],
+ "skipped_by_growth_screen": 0,
+ "total_new": 0,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",
