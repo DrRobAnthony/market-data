@@ -1,24 +1,105 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "context": {
-  "breadth_above_200d_pct": 43.1,
-  "breadth_above_50d_pct": 27.8,
-  "vix": 20.84,
+  "breadth_above_200d_pct": 47.9,
+  "breadth_above_50d_pct": 37.5,
+  "vix": 17.39,
   "crypto_fear_greed": {
-   "value": 10,
+   "value": 12,
    "label": "Extreme Fear",
-   "prev": 8
+   "prev": 10
   },
   "fear_zone_notes": [
-   "crypto Fear & Greed is 10 (Extreme Fear)"
+   "crypto Fear & Greed is 12 (Extreme Fear)"
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [],
- "skipped_by_growth_screen": 0,
- "total_new": 0,
+ "pings": [
+  {
+   "symbol": "MA",
+   "group": "stock",
+   "date": "2026-12-18",
+   "trigger": "rvol_up",
+   "entry": 654.8,
+   "rvol": 2.7,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-18",
+   "trigger": "rvol_up",
+   "entry": 452.15,
+   "rvol": 2.2,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "AMZN",
+   "group": "stock",
+   "date": "2026-12-18",
+   "trigger": "macd_up_below0",
+   "entry": 264.38,
+   "rvol": 2.1,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "AMZN",
+   "group": "stock",
+   "date": "2026-12-18",
+   "trigger": "rvol_up",
+   "entry": 264.38,
+   "rvol": 2.1,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "V",
+   "group": "stock",
+   "date": "2026-12-18",
+   "trigger": "rvol_up",
+   "entry": 428.21,
+   "rvol": 2.1,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "GOOGL",
+   "group": "stock",
+   "date": "2026-12-18",
+   "trigger": "macd_up_below0",
+   "entry": 282.49,
+   "rvol": 1.6,
+   "fundamentals": "pass",
+   "eligible": true
+  },
+  {
+   "symbol": "NEAR",
+   "group": "crypto",
+   "date": "2026-12-18",
+   "trigger": "srsi_low_cross",
+   "entry": 2.3527,
+   "rvol": 0.6,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  },
+  {
+   "symbol": "JUP",
+   "group": "crypto",
+   "date": "2026-12-18",
+   "trigger": "macd_up_below0",
+   "entry": 0.2,
+   "rvol": 0.6,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
+ "skipped_by_growth_screen": 75,
+ "total_new": 83,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",
@@ -37,5 +118,18 @@
   "fib_zone": "+0.55% / +0.05%",
   "sweep_low": "+0.24% / +0.24%"
  },
- "scoreboard": {}
+ "scoreboard": {
+  "macd_up_below0": {
+   "n": 3,
+   "avg_ret_pct": -3.16,
+   "group_avg_pct": -8.88,
+   "excess_pct": 5.72
+  },
+  "sweep_low": {
+   "n": 1,
+   "avg_ret_pct": -22.58,
+   "group_avg_pct": -8.88,
+   "excess_pct": -13.7
+  }
+ }
 }

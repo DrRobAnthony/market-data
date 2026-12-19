@@ -509,6 +509,16 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "LMT",
+   "date": "2026-12-18",
+   "entry": 601.16,
+   "mom126_pct": 23.3,
+   "rank_pct": 84.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -519,7 +529,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 51,
-  "updated": "2026-12-17"
+  "open_positions": 52,
+  "updated": "2026-12-18"
  }
 }

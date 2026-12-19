@@ -1,28 +1,6 @@
 {
  "open": [
   {
-   "symbol": "ETH",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "entry": 1646.31,
-   "rsi": 27.2,
-   "adx": 44.6,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "BTC",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "entry": 59572.6,
-   "rsi": 27.3,
-   "adx": 49.5,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "BTC",
    "group": "crypto",
    "date": "2026-12-01",
@@ -309,10 +287,43 @@
    "status": "open"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "symbol": "ETH",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "entry": 1646.31,
+   "rsi": 27.2,
+   "adx": 44.6,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -4.96,
+   "group_avg_pct": -7.1
+  },
+  {
+   "symbol": "BTC",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "entry": 59572.6,
+   "rsi": 27.3,
+   "adx": 49.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -21.21,
+   "group_avg_pct": -7.1
+  }
+ ],
  "summary": {
-  "n": 0,
-  "open_positions": 28,
-  "updated": "2026-12-18"
+  "n": 2,
+  "avg_ret_pct": -13.09,
+  "win_pct": 0.0,
+  "group_avg_pct": -7.1,
+  "excess_pct": -5.99,
+  "open_positions": 26,
+  "updated": "2026-12-19"
  }
 }

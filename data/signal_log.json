@@ -3633,5 +3633,47 @@
   "first_seen_utc": "2026-12-18 06:42:21",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-18",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 130.97,
+  "sl": 123.471629,
+  "tp": 149.715928,
+  "atr": 4.998914,
+  "rsi": 76.1,
+  "first_seen_utc": "2026-12-19 06:25:07",
+  "fundamentals": "fail",
+  "eligible": false
+ },
+ {
+  "symbol": "VZ",
+  "date": "2026-12-18",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 50.11,
+  "sl": 48.474495,
+  "tp": 54.198763,
+  "atr": 1.090337,
+  "rsi": 68.0,
+  "first_seen_utc": "2026-12-19 06:25:07",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "PANW",
+  "date": "2026-12-18",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 487.45,
+  "sl": 449.585104,
+  "tp": 582.112241,
+  "atr": 25.243264,
+  "rsi": 70.0,
+  "first_seen_utc": "2026-12-19 06:25:07",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]
