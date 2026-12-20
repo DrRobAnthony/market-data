@@ -16,30 +16,9 @@
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [
-  {
-   "symbol": "VIRTUAL",
-   "group": "crypto",
-   "date": "2026-12-19",
-   "trigger": "rvol_up",
-   "entry": 0.3224,
-   "rvol": 2.4,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  },
-  {
-   "symbol": "ZEC",
-   "group": "crypto",
-   "date": "2026-12-19",
-   "trigger": "macd_up_below0",
-   "entry": 680.56,
-   "rvol": 0.4,
-   "fundamentals": "not_applicable",
-   "eligible": true
-  }
- ],
+ "pings": [],
  "skipped_by_growth_screen": 0,
- "total_new": 2,
+ "total_new": 0,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",
