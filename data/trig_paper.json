@@ -177,116 +177,6 @@
    "status": "open"
   },
   {
-   "symbol": "DOT",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.6308,
-   "rvol": 0.7,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "macd_up_below0",
-   "entry": 91.6,
-   "rvol": 0.6,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 91.6,
-   "rvol": 0.6,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "ETHFI",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "rvol_up",
-   "entry": 0.4222,
-   "rvol": 2.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "ETHFI",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.4222,
-   "rvol": 2.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "PENDLE",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "macd_up_below0",
-   "entry": 1.175,
-   "rvol": 0.7,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.3455,
-   "rvol": 0.8,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "AERO",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.3795,
-   "rvol": 0.5,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "SYRUP",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "macd_up_below0",
-   "entry": 0.06877,
-   "rvol": 1.1,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "SYRUP",
-   "group": "crypto",
-   "date": "2026-11-29",
-   "trigger": "sweep_low",
-   "entry": 0.06877,
-   "rvol": 1.1,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "QQQ",
    "group": "stock",
    "date": "2026-11-30",
@@ -6995,6 +6885,28 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "ZEC",
+   "group": "crypto",
+   "date": "2026-12-19",
+   "trigger": "macd_up_below0",
+   "entry": 680.56,
+   "rvol": 0.4,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "VIRTUAL",
+   "group": "crypto",
+   "date": "2026-12-19",
+   "trigger": "rvol_up",
+   "entry": 0.3224,
+   "rvol": 2.4,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [
@@ -7053,20 +6965,166 @@
    "exit_date": "2026-12-18",
    "ret_pct": -22.58,
    "group_avg_pct": -8.88
+  },
+  {
+   "symbol": "DOT",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "sweep_low",
+   "entry": 0.6308,
+   "rvol": 0.7,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -5.83,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "macd_up_below0",
+   "entry": 91.6,
+   "rvol": 0.6,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": 5.16,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "sweep_low",
+   "entry": 91.6,
+   "rvol": 0.6,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": 5.16,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "ETHFI",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "rvol_up",
+   "entry": 0.4222,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -7.5,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "ETHFI",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "sweep_low",
+   "entry": 0.4222,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -7.5,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "PENDLE",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "macd_up_below0",
+   "entry": 1.175,
+   "rvol": 0.7,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -18.75,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "sweep_low",
+   "entry": 0.3455,
+   "rvol": 0.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": -7.58,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "AERO",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "sweep_low",
+   "entry": 0.3795,
+   "rvol": 0.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": 8.94,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "SYRUP",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "macd_up_below0",
+   "entry": 0.06877,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": 0.25,
+   "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "SYRUP",
+   "group": "crypto",
+   "date": "2026-11-29",
+   "trigger": "sweep_low",
+   "entry": 0.06877,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-19",
+   "ret_pct": 0.25,
+   "group_avg_pct": -6.68
   }
  ],
  "summary": {
   "macd_up_below0": {
-   "n": 3,
-   "avg_ret_pct": -3.16,
-   "group_avg_pct": -8.88,
-   "excess_pct": 5.72
+   "n": 6,
+   "avg_ret_pct": -3.8,
+   "group_avg_pct": -7.78,
+   "excess_pct": 3.98
+  },
+  "rvol_up": {
+   "n": 1,
+   "avg_ret_pct": -7.5,
+   "group_avg_pct": -6.68,
+   "excess_pct": -0.82
   },
   "sweep_low": {
-   "n": 1,
-   "avg_ret_pct": -22.58,
-   "group_avg_pct": -8.88,
-   "excess_pct": -13.7
+   "n": 7,
+   "avg_ret_pct": -4.16,
+   "group_avg_pct": -6.99,
+   "excess_pct": 2.83
   }
  }
 }
