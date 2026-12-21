@@ -3,17 +3,6 @@
   {
    "symbol": "BTC",
    "group": "crypto",
-   "date": "2026-12-01",
-   "entry": 59612.3,
-   "rsi": 28.6,
-   "adx": 48.0,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "BTC",
-   "group": "crypto",
    "date": "2026-12-03",
    "entry": 59319.2,
    "rsi": 29.7,
@@ -315,15 +304,29 @@
    "exit_date": "2026-12-19",
    "ret_pct": -21.21,
    "group_avg_pct": -7.1
+  },
+  {
+   "symbol": "BTC",
+   "group": "crypto",
+   "date": "2026-12-01",
+   "entry": 59612.3,
+   "rsi": 28.6,
+   "adx": 48.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-21",
+   "ret_pct": -23.09,
+   "group_avg_pct": -12.17
   }
  ],
  "summary": {
-  "n": 2,
-  "avg_ret_pct": -13.09,
+  "n": 3,
+  "avg_ret_pct": -16.42,
   "win_pct": 0.0,
-  "group_avg_pct": -7.1,
-  "excess_pct": -5.99,
-  "open_positions": 26,
-  "updated": "2026-12-20"
+  "group_avg_pct": -8.79,
+  "excess_pct": -7.63,
+  "open_positions": 25,
+  "updated": "2026-12-21"
  }
 }

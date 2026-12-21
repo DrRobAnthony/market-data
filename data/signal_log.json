@@ -3675,5 +3675,19 @@
   "first_seen_utc": "2026-12-19 06:25:07",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "VVV",
+  "date": "2026-12-20",
+  "asset_class": "crypto",
+  "side": "long",
+  "entry": 31.2,
+  "sl": 27.132026,
+  "tp": 41.369934,
+  "atr": 2.711983,
+  "rsi": 68.5,
+  "first_seen_utc": "2026-12-21 07:03:38",
+  "fundamentals": "not_applicable",
+  "eligible": false
  }
 ]

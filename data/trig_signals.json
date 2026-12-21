@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "context": {
@@ -7,12 +7,12 @@
   "breadth_above_50d_pct": 37.5,
   "vix": 17.39,
   "crypto_fear_greed": {
-   "value": 13,
+   "value": 14,
    "label": "Extreme Fear",
-   "prev": 12
+   "prev": 13
   },
   "fear_zone_notes": [
-   "crypto Fear & Greed is 13 (Extreme Fear)"
+   "crypto Fear & Greed is 14 (Extreme Fear)"
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
@@ -39,10 +39,10 @@
  },
  "scoreboard": {
   "macd_up_below0": {
-   "n": 6,
-   "avg_ret_pct": -3.8,
-   "group_avg_pct": -7.78,
-   "excess_pct": 3.98
+   "n": 7,
+   "avg_ret_pct": -6.27,
+   "group_avg_pct": -8.28,
+   "excess_pct": 2.01
   },
   "rvol_up": {
    "n": 1,

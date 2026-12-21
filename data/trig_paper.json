@@ -672,17 +672,6 @@
    "status": "open"
   },
   {
-   "symbol": "ZEC",
-   "group": "crypto",
-   "date": "2026-11-30",
-   "trigger": "macd_up_below0",
-   "entry": 843.44,
-   "rvol": 0.8,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "CRM",
    "group": "stock",
    "date": "2026-12-01",
@@ -7105,14 +7094,28 @@
    "exit_date": "2026-12-19",
    "ret_pct": 0.25,
    "group_avg_pct": -6.68
+  },
+  {
+   "symbol": "ZEC",
+   "group": "crypto",
+   "date": "2026-11-30",
+   "trigger": "macd_up_below0",
+   "entry": 843.44,
+   "rvol": 0.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-20",
+   "ret_pct": -21.05,
+   "group_avg_pct": -11.28
   }
  ],
  "summary": {
   "macd_up_below0": {
-   "n": 6,
-   "avg_ret_pct": -3.8,
-   "group_avg_pct": -7.78,
-   "excess_pct": 3.98
+   "n": 7,
+   "avg_ret_pct": -6.27,
+   "group_avg_pct": -8.28,
+   "excess_pct": 2.01
   },
   "rvol_up": {
    "n": 1,
