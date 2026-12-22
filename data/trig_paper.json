@@ -870,17 +870,6 @@
    "status": "open"
   },
   {
-   "symbol": "ETHFI",
-   "group": "crypto",
-   "date": "2026-12-01",
-   "trigger": "macd_up_below0",
-   "entry": 0.452,
-   "rvol": 1.0,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "NOW",
    "group": "stock",
    "date": "2026-12-03",
@@ -6896,6 +6885,182 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "IWM",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 267.59,
+   "rvol": 0.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "EWS",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 26.8,
+   "rvol": 1.2,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MSFT",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 458.76,
+   "rvol": 0.9,
+   "fundamentals": "pass",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "TSLA",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 391.54,
+   "rvol": 0.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "HPQ",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 31.09,
+   "rvol": 0.6,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "WFC",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 78.25,
+   "rvol": 0.9,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "C",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 110.65,
+   "rvol": 0.8,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "BLK",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "fib_zone",
+   "entry": 1117.8,
+   "rvol": 1.1,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "PFE",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "sweep_low",
+   "entry": 26.11,
+   "rvol": 1.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ISRG",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "fib_zone",
+   "entry": 429.9,
+   "rvol": 0.8,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ABT",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "macd_up_below0",
+   "entry": 105.55,
+   "rvol": 1.3,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "TGT",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "fib_zone",
+   "entry": 159.19,
+   "rvol": 1.1,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "NKE",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "sweep_low",
+   "entry": 32.39,
+   "rvol": 1.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "MCD",
+   "group": "stock",
+   "date": "2026-12-21",
+   "trigger": "srsi_low_cross",
+   "entry": 281.54,
+   "rvol": 1.0,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "ALGO",
+   "group": "crypto",
+   "date": "2026-12-21",
+   "trigger": "fib_zone",
+   "entry": 0.09639,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
+  },
+  {
+   "symbol": "ONDO",
+   "group": "crypto",
+   "date": "2026-12-21",
+   "trigger": "boll_lower",
+   "entry": 0.14735,
+   "rvol": 6.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open"
   }
  ],
  "closed": [
@@ -7108,14 +7273,28 @@
    "exit_date": "2026-12-20",
    "ret_pct": -21.05,
    "group_avg_pct": -11.28
+  },
+  {
+   "symbol": "ETHFI",
+   "group": "crypto",
+   "date": "2026-12-01",
+   "trigger": "macd_up_below0",
+   "entry": 0.452,
+   "rvol": 1.0,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-21",
+   "ret_pct": -21.77,
+   "group_avg_pct": -15.52
   }
  ],
  "summary": {
   "macd_up_below0": {
-   "n": 7,
-   "avg_ret_pct": -6.27,
-   "group_avg_pct": -8.28,
-   "excess_pct": 2.01
+   "n": 8,
+   "avg_ret_pct": -8.21,
+   "group_avg_pct": -9.19,
+   "excess_pct": 0.98
   },
   "rvol_up": {
    "n": 1,

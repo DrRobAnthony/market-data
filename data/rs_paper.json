@@ -519,6 +519,26 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "KO",
+   "date": "2026-12-21",
+   "entry": 92.78,
+   "mom126_pct": 16.9,
+   "rank_pct": 80.0,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CVX",
+   "date": "2026-12-21",
+   "entry": 204.29,
+   "mom126_pct": 18.1,
+   "rank_pct": 81.4,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -529,7 +549,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 52,
-  "updated": "2026-12-18"
+  "open_positions": 54,
+  "updated": "2026-12-21"
  }
 }

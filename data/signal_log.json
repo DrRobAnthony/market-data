@@ -3689,5 +3689,61 @@
   "first_seen_utc": "2026-12-21 07:03:38",
   "fundamentals": "not_applicable",
   "eligible": false
+ },
+ {
+  "symbol": "DHR",
+  "date": "2026-12-21",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 238.5,
+  "sl": 229.785421,
+  "tp": 260.286449,
+  "atr": 5.80972,
+  "rsi": 60.6,
+  "first_seen_utc": "2026-12-22 07:42:41",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "GE",
+  "date": "2026-12-21",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 349.22,
+  "sl": 334.181718,
+  "tp": 386.815704,
+  "atr": 10.025521,
+  "rsi": 59.3,
+  "first_seen_utc": "2026-12-22 07:42:41",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "VZ",
+  "date": "2026-12-21",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 50.18,
+  "sl": 48.593817,
+  "tp": 54.145458,
+  "atr": 1.057455,
+  "rsi": 68.3,
+  "first_seen_utc": "2026-12-22 07:42:41",
+  "fundamentals": "fail",
+  "eligible": false
+ },
+ {
+  "symbol": "NET",
+  "date": "2026-12-21",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 398.0,
+  "sl": 360.008613,
+  "tp": 492.978468,
+  "atr": 25.327591,
+  "rsi": 65.1,
+  "first_seen_utc": "2026-12-22 07:42:41",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]
