@@ -539,6 +539,26 @@
    "fundamentals": "fail",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "CMCSA",
+   "date": "2026-12-23",
+   "entry": 26.965,
+   "mom126_pct": 22.6,
+   "rank_pct": 80.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "CVX",
+   "date": "2026-12-23",
+   "entry": 208.26,
+   "mom126_pct": 23.5,
+   "rank_pct": 81.7,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [],
@@ -549,7 +569,7 @@
   "eligible_only": {
    "n": 0
   },
-  "open_positions": 54,
-  "updated": "2026-12-21"
+  "open_positions": 56,
+  "updated": "2026-12-23"
  }
 }
