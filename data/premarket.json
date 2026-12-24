@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_utc": "2026-12-23T19:34:58Z",
+ "updated_utc": "2026-12-24T18:59:31Z",
  "checked": 144,
  "errors": 0,
  "flag_rule": "pre-market price at least 2.0% away from yesterday's close (volume not available from the free feed)",
@@ -8,121 +8,41 @@
  "flagged": [
   {
    "symbol": "MP",
-   "price": 43.82,
-   "move_pct": 22.3,
-   "prev_day_rvol": 1.0,
+   "price": 38.06,
+   "move_pct": -5.04,
+   "prev_day_rvol": 4.7,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "KLAC",
-   "price": 136.0,
-   "move_pct": -7.51,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "AMD",
-   "price": 469.44,
-   "move_pct": -7.03,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "LRCX",
-   "price": 178.0,
-   "move_pct": -6.87,
-   "prev_day_rvol": 0.9,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "AMAT",
-   "price": 296.29,
-   "move_pct": -6.75,
-   "prev_day_rvol": 0.9,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "ARM",
-   "price": 184.32,
-   "move_pct": -6.53,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "INTC",
-   "price": 55.95,
-   "move_pct": -5.49,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "GFS",
-   "price": 37.35,
-   "move_pct": -5.44,
-   "prev_day_rvol": 1.0,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "NVDA",
-   "price": 133.98,
-   "move_pct": -5.27,
-   "prev_day_rvol": 0.8,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "ON",
-   "price": 67.35,
-   "move_pct": -5.23,
-   "prev_day_rvol": 0.8,
+   "symbol": "HOOD",
+   "price": 79.14,
+   "move_pct": 4.46,
+   "prev_day_rvol": 0.6,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
    "symbol": "MSTR",
-   "price": 60.97,
-   "move_pct": 5.16,
+   "price": 63.8,
+   "move_pct": 3.89,
    "prev_day_rvol": 0.8,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "MU",
-   "price": 760.6,
-   "move_pct": -4.93,
-   "prev_day_rvol": 0.7,
+   "symbol": "CRCL",
+   "price": 48.51,
+   "move_pct": 3.61,
+   "prev_day_rvol": 0.6,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "MU",
-   "price": 760.6,
-   "move_pct": -4.93,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "RIVN",
-   "price": 13.18,
-   "move_pct": -4.91,
-   "prev_day_rvol": 1.4,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "ASML",
-   "price": 1340.23,
-   "move_pct": -4.85,
-   "prev_day_rvol": 0.8,
+   "symbol": "COIN",
+   "price": 101.25,
+   "move_pct": 3.07,
+   "prev_day_rvol": 0.5,
    "premarket_volume_reported": 0,
    "flag": true
   }
@@ -130,83 +50,83 @@
  "top_movers": [
   {
    "symbol": "MP",
-   "price": 43.82,
-   "move_pct": 22.3,
-   "prev_day_rvol": 1.0,
+   "price": 38.06,
+   "move_pct": -5.04,
+   "prev_day_rvol": 4.7,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "KLAC",
-   "price": 136.0,
-   "move_pct": -7.51,
-   "prev_day_rvol": 0.7,
+   "symbol": "HOOD",
+   "price": 79.14,
+   "move_pct": 4.46,
+   "prev_day_rvol": 0.6,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "AMD",
-   "price": 469.44,
-   "move_pct": -7.03,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "LRCX",
-   "price": 178.0,
-   "move_pct": -6.87,
-   "prev_day_rvol": 0.9,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "AMAT",
-   "price": 296.29,
-   "move_pct": -6.75,
-   "prev_day_rvol": 0.9,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "ARM",
-   "price": 184.32,
-   "move_pct": -6.53,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "INTC",
-   "price": 55.95,
-   "move_pct": -5.49,
-   "prev_day_rvol": 0.7,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "GFS",
-   "price": 37.35,
-   "move_pct": -5.44,
-   "prev_day_rvol": 1.0,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
-   "symbol": "NVDA",
-   "price": 133.98,
-   "move_pct": -5.27,
+   "symbol": "MSTR",
+   "price": 63.8,
+   "move_pct": 3.89,
    "prev_day_rvol": 0.8,
    "premarket_volume_reported": 0,
    "flag": true
+  },
+  {
+   "symbol": "CRCL",
+   "price": 48.51,
+   "move_pct": 3.61,
+   "prev_day_rvol": 0.6,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "COIN",
+   "price": 101.25,
+   "move_pct": 3.07,
+   "prev_day_rvol": 0.5,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "ORCL",
+   "price": 119.91,
+   "move_pct": 1.77,
+   "prev_day_rvol": 0.3,
+   "premarket_volume_reported": 0,
+   "flag": false
+  },
+  {
+   "symbol": "SLV",
+   "price": 38.35,
+   "move_pct": 1.29,
+   "prev_day_rvol": 0.7,
+   "premarket_volume_reported": 0,
+   "flag": false
+  },
+  {
+   "symbol": "TSLA",
+   "price": 399.07,
+   "move_pct": 1.28,
+   "prev_day_rvol": 0.6,
+   "premarket_volume_reported": 0,
+   "flag": false
+  },
+  {
+   "symbol": "MSFT",
+   "price": 465.31,
+   "move_pct": 1.11,
+   "prev_day_rvol": 0.4,
+   "premarket_volume_reported": 0,
+   "flag": false
   },
   {
    "symbol": "ON",
-   "price": 67.35,
-   "move_pct": -5.23,
-   "prev_day_rvol": 0.8,
+   "price": 68.55,
+   "move_pct": -1.11,
+   "prev_day_rvol": 0.7,
    "premarket_volume_reported": 0,
-   "flag": true
+   "flag": false
   }
  ]
 }
