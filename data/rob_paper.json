@@ -1,17 +1,6 @@
 {
  "open": [
   {
-   "symbol": "AERO",
-   "group": "crypto",
-   "date": "2026-12-04",
-   "entry": 0.3677,
-   "rsi": 28.3,
-   "adx": 16.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "AVAX",
    "group": "crypto",
    "date": "2026-12-05",
@@ -321,15 +310,29 @@
    "exit_date": "2026-12-23",
    "ret_pct": -22.22,
    "group_avg_pct": -11.88
+  },
+  {
+   "symbol": "AERO",
+   "group": "crypto",
+   "date": "2026-12-04",
+   "entry": 0.3677,
+   "rsi": 28.3,
+   "adx": 16.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-24",
+   "ret_pct": 3.28,
+   "group_avg_pct": 7.49
   }
  ],
  "summary": {
-  "n": 4,
-  "avg_ret_pct": -17.87,
-  "win_pct": 0.0,
-  "group_avg_pct": -9.56,
-  "excess_pct": -8.31,
-  "open_positions": 24,
-  "updated": "2026-12-23"
+  "n": 5,
+  "avg_ret_pct": -13.64,
+  "win_pct": 20.0,
+  "group_avg_pct": -6.15,
+  "excess_pct": -7.49,
+  "open_positions": 23,
+  "updated": "2026-12-24"
  }
 }

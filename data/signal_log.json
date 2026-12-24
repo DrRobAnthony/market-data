@@ -3745,5 +3745,61 @@
   "first_seen_utc": "2026-12-22 07:42:41",
   "fundamentals": "no_data",
   "eligible": false
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-12-23",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 134.94,
+  "sl": 130.737017,
+  "tp": 145.447457,
+  "atr": 2.801989,
+  "rsi": 70.3,
+  "first_seen_utc": "2026-12-24 07:24:39",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "GE",
+  "date": "2026-12-23",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 356.07,
+  "sl": 341.485767,
+  "tp": 392.530581,
+  "atr": 9.722822,
+  "rsi": 61.9,
+  "first_seen_utc": "2026-12-24 07:24:39",
+  "fundamentals": "no_data",
+  "eligible": false
+ },
+ {
+  "symbol": "VZ",
+  "date": "2026-12-23",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 50.86,
+  "sl": 49.385944,
+  "tp": 54.54514,
+  "atr": 0.982704,
+  "rsi": 71.4,
+  "first_seen_utc": "2026-12-24 07:24:39",
+  "fundamentals": "fail",
+  "eligible": false
+ },
+ {
+  "symbol": "FTNT",
+  "date": "2026-12-23",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 199.41,
+  "sl": 185.721729,
+  "tp": 233.630678,
+  "atr": 9.125514,
+  "rsi": 72.0,
+  "first_seen_utc": "2026-12-24 07:24:39",
+  "fundamentals": "no_data",
+  "eligible": false
  }
 ]
