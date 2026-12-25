@@ -1,18 +1,26 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "rule": "enter top 20% of 126-day momentum; hold 20 trading days",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 0,
+ "skipped_by_growth_screen": 3,
  "scoreboard": {
   "all": {
-   "n": 0
+   "n": 3,
+   "avg_ret_pct": -1.14,
+   "win_pct": 33.3,
+   "universe_avg_pct": 4.48,
+   "excess_pct": -5.62
   },
   "eligible_only": {
-   "n": 0
+   "n": 3,
+   "avg_ret_pct": -1.14,
+   "win_pct": 33.3,
+   "universe_avg_pct": 4.48,
+   "excess_pct": -5.62
   },
   "open_positions": 59,
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  }
 }

@@ -1,36 +1,6 @@
 {
  "open": [
   {
-   "symbol": "HD",
-   "date": "2026-11-25",
-   "entry": 361.26,
-   "mom126_pct": 14.1,
-   "rank_pct": 80.6,
-   "fundamentals": "unknown",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "CVX",
-   "date": "2026-11-25",
-   "entry": 210.95,
-   "mom126_pct": 17.2,
-   "rank_pct": 82.6,
-   "fundamentals": "unknown",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "HPQ",
-   "date": "2026-11-25",
-   "entry": 31.15,
-   "mom126_pct": 27.3,
-   "rank_pct": 91.7,
-   "fundamentals": "unknown",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "COST",
    "date": "2026-11-27",
    "entry": 1097.8101,
@@ -589,17 +559,98 @@
    "fundamentals": "no_data",
    "eligible": false,
    "status": "open"
+  },
+  {
+   "symbol": "CSCO",
+   "date": "2026-12-24",
+   "entry": 133.23,
+   "mom126_pct": 18.0,
+   "rank_pct": 80.0,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "XOM",
+   "date": "2026-12-24",
+   "entry": 160.16,
+   "mom126_pct": 18.8,
+   "rank_pct": 81.4,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
+  },
+  {
+   "symbol": "BLK",
+   "date": "2026-12-24",
+   "entry": 1142.03,
+   "mom126_pct": 19.6,
+   "rank_pct": 82.1,
+   "fundamentals": "fail",
+   "eligible": false,
+   "status": "open"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "symbol": "HD",
+   "date": "2026-11-25",
+   "entry": 361.26,
+   "mom126_pct": 14.1,
+   "rank_pct": 80.6,
+   "fundamentals": "unknown",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-24",
+   "exit": 332.4,
+   "ret_pct": -8.19,
+   "universe_avg_pct": 4.48
+  },
+  {
+   "symbol": "CVX",
+   "date": "2026-11-25",
+   "entry": 210.95,
+   "mom126_pct": 17.2,
+   "rank_pct": 82.6,
+   "fundamentals": "unknown",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-24",
+   "exit": 209.73,
+   "ret_pct": -0.78,
+   "universe_avg_pct": 4.48
+  },
+  {
+   "symbol": "HPQ",
+   "date": "2026-11-25",
+   "entry": 31.15,
+   "mom126_pct": 27.3,
+   "rank_pct": 91.7,
+   "fundamentals": "unknown",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-24",
+   "exit": 32.94,
+   "ret_pct": 5.55,
+   "universe_avg_pct": 4.48
+  }
+ ],
  "summary": {
   "all": {
-   "n": 0
+   "n": 3,
+   "avg_ret_pct": -1.14,
+   "win_pct": 33.3,
+   "universe_avg_pct": 4.48,
+   "excess_pct": -5.62
   },
   "eligible_only": {
-   "n": 0
+   "n": 3,
+   "avg_ret_pct": -1.14,
+   "win_pct": 33.3,
+   "universe_avg_pct": 4.48,
+   "excess_pct": -5.62
   },
   "open_positions": 59,
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  }
 }

@@ -1,15 +1,15 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
- "skipped_by_growth_screen": 0,
+ "skipped_by_growth_screen": 1,
  "ma_alerts": [
   {
    "symbol": "JPM",
    "type": "approaching",
-   "gap_pct": 0.25,
-   "close": 308.99
+   "gap_pct": 0.06,
+   "close": 311.5
   }
  ],
  "holdings_tracked": [
@@ -32,12 +32,12 @@
   "WMT"
  ],
  "scoreboard": {
-  "n": 5,
-  "avg_ret_pct": -13.64,
-  "win_pct": 20.0,
-  "group_avg_pct": -6.15,
-  "excess_pct": -7.49,
-  "open_positions": 23,
-  "updated": "2026-12-24"
+  "n": 11,
+  "avg_ret_pct": 4.75,
+  "win_pct": 54.5,
+  "group_avg_pct": 3.24,
+  "excess_pct": 1.51,
+  "open_positions": 18,
+  "updated": "2026-12-25"
  }
 }

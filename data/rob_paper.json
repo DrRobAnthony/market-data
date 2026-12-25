@@ -1,72 +1,6 @@
 {
  "open": [
   {
-   "symbol": "AVAX",
-   "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 5.512,
-   "rsi": 24.9,
-   "adx": 36.9,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "UNI",
-   "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 3.834,
-   "rsi": 28.5,
-   "adx": 40.9,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 77.63,
-   "rsi": 25.3,
-   "adx": 41.5,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "ENA",
-   "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 0.0886,
-   "rsi": 29.4,
-   "adx": 38.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 0.2577,
-   "rsi": 28.2,
-   "adx": 25.8,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "ETHFI",
-   "group": "crypto",
-   "date": "2026-12-05",
-   "entry": 0.3616,
-   "rsi": 29.8,
-   "adx": 25.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "LINK",
    "group": "crypto",
    "date": "2026-12-06",
@@ -252,6 +186,17 @@
    "fundamentals": "not_applicable",
    "eligible": true,
    "status": "open"
+  },
+  {
+   "symbol": "CRM",
+   "group": "stock",
+   "date": "2026-12-24",
+   "entry": 156.67,
+   "rsi": 27.4,
+   "adx": 44.7,
+   "fundamentals": "no_data",
+   "eligible": false,
+   "status": "open"
   }
  ],
  "closed": [
@@ -324,15 +269,99 @@
    "exit_date": "2026-12-24",
    "ret_pct": 3.28,
    "group_avg_pct": 7.49
+  },
+  {
+   "symbol": "AVAX",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 5.512,
+   "rsi": 24.9,
+   "adx": 36.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-25",
+   "ret_pct": 8.13,
+   "group_avg_pct": 11.07
+  },
+  {
+   "symbol": "UNI",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 3.834,
+   "rsi": 28.5,
+   "adx": 40.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-25",
+   "ret_pct": 18.2,
+   "group_avg_pct": 11.07
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 77.63,
+   "rsi": 25.3,
+   "adx": 41.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-25",
+   "ret_pct": 22.83,
+   "group_avg_pct": 11.07
+  },
+  {
+   "symbol": "ENA",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 0.0886,
+   "rsi": 29.4,
+   "adx": 38.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-25",
+   "ret_pct": 50.14,
+   "group_avg_pct": 11.07
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 0.2577,
+   "rsi": 28.2,
+   "adx": 25.8,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-25",
+   "ret_pct": 22.11,
+   "group_avg_pct": 11.07
+  },
+  {
+   "symbol": "ETHFI",
+   "group": "crypto",
+   "date": "2026-12-05",
+   "entry": 0.3616,
+   "rsi": 29.8,
+   "adx": 25.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-25",
+   "ret_pct": -0.97,
+   "group_avg_pct": 11.07
   }
  ],
  "summary": {
-  "n": 5,
-  "avg_ret_pct": -13.64,
-  "win_pct": 20.0,
-  "group_avg_pct": -6.15,
-  "excess_pct": -7.49,
-  "open_positions": 23,
-  "updated": "2026-12-24"
+  "n": 11,
+  "avg_ret_pct": 4.75,
+  "win_pct": 54.5,
+  "group_avg_pct": 3.24,
+  "excess_pct": 1.51,
+  "open_positions": 18,
+  "updated": "2026-12-25"
  }
 }
