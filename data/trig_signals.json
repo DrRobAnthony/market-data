@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "context": {
@@ -9,7 +9,7 @@
   "crypto_fear_greed": {
    "value": 15,
    "label": "Extreme Fear",
-   "prev": 13
+   "prev": 15
   },
   "fear_zone_notes": [
    "crypto Fear & Greed is 15 (Extreme Fear)"
@@ -44,11 +44,17 @@
    "group_avg_pct": -9.17,
    "excess_pct": -0.43
   },
+  "srsi_low_cross": {
+   "n": 1,
+   "avg_ret_pct": 37.08,
+   "group_avg_pct": 11.27,
+   "excess_pct": 25.81
+  },
   "rvol_up": {
-   "n": 7,
-   "avg_ret_pct": -11.54,
-   "group_avg_pct": -8.68,
-   "excess_pct": -2.87
+   "n": 15,
+   "avg_ret_pct": 5.05,
+   "group_avg_pct": 1.96,
+   "excess_pct": 3.09
   },
   "vol_momentum": {
    "n": 2,
@@ -69,10 +75,10 @@
    "excess_pct": 51.7
   },
   "sweep_low": {
-   "n": 19,
-   "avg_ret_pct": -9.06,
-   "group_avg_pct": -8.27,
-   "excess_pct": -0.79
+   "n": 36,
+   "avg_ret_pct": -0.3,
+   "group_avg_pct": 0.96,
+   "excess_pct": -1.26
   }
  }
 }

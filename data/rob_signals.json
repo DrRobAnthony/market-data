@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
@@ -10,6 +10,12 @@
    "type": "approaching",
    "gap_pct": 0.06,
    "close": 311.5
+  },
+  {
+   "symbol": "NEAR",
+   "type": "approaching",
+   "gap_pct": 0.46,
+   "close": 2.2579
   }
  ],
  "holdings_tracked": [
@@ -32,12 +38,12 @@
   "WMT"
  ],
  "scoreboard": {
-  "n": 11,
-  "avg_ret_pct": 4.75,
-  "win_pct": 54.5,
-  "group_avg_pct": 3.24,
-  "excess_pct": 1.51,
-  "open_positions": 18,
-  "updated": "2026-12-25"
+  "n": 14,
+  "avg_ret_pct": 7.17,
+  "win_pct": 64.3,
+  "group_avg_pct": 3.36,
+  "excess_pct": 3.81,
+  "open_positions": 15,
+  "updated": "2026-12-26"
  }
 }

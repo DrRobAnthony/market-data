@@ -1,39 +1,6 @@
 {
  "open": [
   {
-   "symbol": "LINK",
-   "group": "crypto",
-   "date": "2026-12-06",
-   "entry": 7.35054,
-   "rsi": 25.8,
-   "adx": 35.2,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-12-06",
-   "entry": 78.54,
-   "rsi": 27.5,
-   "adx": 42.5,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-12-06",
-   "entry": 0.2512,
-   "rsi": 26.8,
-   "adx": 27.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "MSFT",
    "group": "stock",
    "date": "2026-12-07",
@@ -353,15 +320,57 @@
    "exit_date": "2026-12-25",
    "ret_pct": -0.97,
    "group_avg_pct": 11.07
+  },
+  {
+   "symbol": "LINK",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 7.35054,
+   "rsi": 25.8,
+   "adx": 35.2,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-26",
+   "ret_pct": 5.79,
+   "group_avg_pct": 3.79
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 78.54,
+   "rsi": 27.5,
+   "adx": 42.5,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-26",
+   "ret_pct": 18.67,
+   "group_avg_pct": 3.79
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-06",
+   "entry": 0.2512,
+   "rsi": 26.8,
+   "adx": 27.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-26",
+   "ret_pct": 23.65,
+   "group_avg_pct": 3.79
   }
  ],
  "summary": {
-  "n": 11,
-  "avg_ret_pct": 4.75,
-  "win_pct": 54.5,
-  "group_avg_pct": 3.24,
-  "excess_pct": 1.51,
-  "open_positions": 18,
-  "updated": "2026-12-25"
+  "n": 14,
+  "avg_ret_pct": 7.17,
+  "win_pct": 64.3,
+  "group_avg_pct": 3.36,
+  "excess_pct": 3.81,
+  "open_positions": 15,
+  "updated": "2026-12-26"
  }
 }
