@@ -220,6 +220,59 @@ def pearl_coingecko(symbol):
     return _sane_pearl(crypto_coingecko(symbol))
 
 
+CCXT_EXCHANGES = ["binance", "okx", "bybit", "kucoin", "gate", "mexc", "bitget",
+                  "kraken", "coinbase"]
+_ccxt = None
+
+
+def crypto_ccxt(symbol):
+    """Backup source: first exchange (via ccxt) that lists SYMBOL/USDT or /USD.
+    If we already hold a CSV for the symbol, the new last close must be within
+    40% of it (guards against same-ticker look-alike tokens)."""
+    global _ccxt
+    if _ccxt is None:
+        try:
+            import ccxt as _c
+        except ImportError:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "ccxt"],
+                           check=True)
+            import ccxt as _c
+        _ccxt = _c
+    prev = None
+    p = DATA / f"{symbol}.csv"
+    if p.exists():
+        try:
+            prev = float(p.read_text().strip().splitlines()[-1].split(",")[4])
+        except Exception:
+            prev = None
+    tried = []
+    for ex_id in CCXT_EXCHANGES:
+        try:
+            ex = getattr(_ccxt, ex_id)({"enableRateLimit": True, "timeout": 30000})
+            ex.load_markets()
+            for quote in ("USDT", "USD", "USDC"):
+                pair = f"{symbol}/{quote}"
+                m = ex.markets.get(pair)
+                if not m or not m.get("spot", True):
+                    continue
+                raw = ex.fetch_ohlcv(pair, "1d", limit=1000)
+                rows = [(time.strftime("%Y-%m-%d", time.gmtime(c[0] / 1000)),
+                         float(c[1]), float(c[2]), float(c[3]), float(c[4]),
+                         float(c[5]) * float(c[4])) for c in raw if c[4]]
+                if len(rows) < 30:
+                    tried.append(f"{ex_id}:{pair} {len(rows)} rows")
+                    continue
+                last = rows[-1][4]
+                if prev and not (0.6 * prev <= last <= 1.4 * prev):
+                    tried.append(f"{ex_id}:{pair} price {last} vs held {prev}")
+                    continue
+                print(f"  ccxt exchange: {ex_id} pair {pair} last close {last}")
+                return rows
+        except Exception as e:
+            tried.append(f"{ex_id}: {str(e)[:60]}")
+    raise RuntimeError("ccxt found nothing usable: " + "; ".join(tried)[:200])
+
+
 def try_sources(symbol, sources, min_rows=100):
     errors = []
     for name, fn in sources:
@@ -485,7 +538,8 @@ def main():
          [("yfinance", stock_yfinance), ("stooq", stock_stooq)], 100),
         ("crypto", wl.get("cryptos", []),
          [("cryptocompare", crypto_cryptocompare),
-          ("kraken", crypto_kraken)], 300),
+          ("kraken", crypto_kraken),
+          ("ccxt", crypto_ccxt)], 100),
     ]:
         for sym in syms:
             print(f"[{group}] {sym}")
