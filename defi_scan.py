@@ -11,6 +11,9 @@ from pathlib import Path
 DATA = Path("data")
 UA = {"User-Agent": "Mozilla/5.0 (personal data pipeline)"}
 HOLDINGS_FILE = DATA / "holdings.json"
+# Symbol matching is unreliable for these (same ticker, different project, or TVL
+# that says nothing about the coin), so they get no DeFi data rather than wrong data.
+NO_MATCH = {"BTC", "DOT", "TAO", "PEARL", "NEST", "KNTQ", "KLED", "BNKR", "SERV", "VVV"}
 TVL_DROP_FLAG = -25.0      # % over 30 days
 HACK_DAYS = 30
 
@@ -73,6 +76,8 @@ def main():
     watch_names = {}
     for s in syms:
         s_up = s.upper()
+        if s_up in NO_MATCH:
+            continue
         rec = None
         # a chain's own coin (ETH, NEAR, SOL...) -> chain TVL; otherwise a protocol token
         if s_up in chain_by_sym:
@@ -106,7 +111,9 @@ def main():
         for h in hacks:
             if (h.get("date") or 0) >= cutoff:
                 nm = (h.get("name") or "")
-                hit = next((s for n, s in watch_names.items() if n and (n in nm.lower() or nm.lower() in n)), None)
+                nl = nm.lower().strip()
+                hit = next((s for n, s in watch_names.items()
+                            if n and (nl == n or nl.startswith(n + " ") or n.startswith(nl + " "))), None)
                 chs = h.get("chain") or []
                 if isinstance(chs, str):
                     chs = [chs]
