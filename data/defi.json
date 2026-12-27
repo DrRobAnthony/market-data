@@ -1,16 +1,8 @@
 {
  "ok": true,
- "updated_utc": "2026-12-27T19:57:05Z",
+ "updated_utc": "2026-12-27T19:58:48Z",
  "errors": [],
  "coins": {
-  "BTC": {
-   "kind": "chain",
-   "name": "Bitcoin",
-   "tvl_usd": 438212779,
-   "chg_7d_pct": -19.9,
-   "chg_30d_pct": -80.5,
-   "held": true
-  },
   "ETH": {
    "kind": "chain",
    "name": "Ethereum",
@@ -49,15 +41,6 @@
    "tvl_usd": 425919014,
    "chg_7d_pct": 1.4,
    "chg_30d_pct": -1.5,
-   "held": false
-  },
-  "DOT": {
-   "kind": "protocol",
-   "name": "Acala LCDOT",
-   "category": "Liquid Staking",
-   "tvl_usd": 1281835,
-   "chg_7d_pct": -8.1,
-   "chg_30d_pct": null,
    "held": false
   },
   "BCH": {
@@ -185,14 +168,6 @@
    "chg_30d_pct": null,
    "held": false
   },
-  "TAO": {
-   "kind": "chain",
-   "name": "Bittensor EVM",
-   "tvl_usd": 14786,
-   "chg_7d_pct": 2.7,
-   "chg_30d_pct": -34.2,
-   "held": false
-  },
   "ZEC": {
    "kind": "chain",
    "name": "Zcash",
@@ -236,32 +211,6 @@
    "chg_7d_pct": 14.4,
    "chg_30d_pct": null,
    "held": false
-  },
-  "NEST": {
-   "kind": "protocol",
-   "name": "nest CL",
-   "category": "Dexs",
-   "tvl_usd": 17003446,
-   "chg_7d_pct": -18.1,
-   "chg_30d_pct": null,
-   "held": false
-  },
-  "KNTQ": {
-   "kind": "chain",
-   "name": "Elysium",
-   "tvl_usd": 15074138,
-   "chg_7d_pct": -7.1,
-   "chg_30d_pct": 119.0,
-   "held": false
-  },
-  "PEARL": {
-   "kind": "protocol",
-   "name": "Pearl V1",
-   "category": "Dexs",
-   "tvl_usd": 85148,
-   "chg_7d_pct": -1.0,
-   "chg_30d_pct": null,
-   "held": true
   }
  },
  "hacks_recent": [
@@ -476,7 +425,7 @@
     "Dogecoin"
    ],
    "technique": "Unbacked Cross-Chain Mint",
-   "watchlist_coin": "DOGE"
+   "watchlist_coin": null
   },
   {
    "date": "2026-12-20",
@@ -963,8 +912,6 @@
   "chg_7d_pct": 0.0,
   "chg_30d_pct": -0.7
  },
- "alerts": [
-  "BTC: Bitcoin TVL down -80.5% in 30 days"
- ],
+ "alerts": [],
  "note": "context and risk flags only; not shown to predict price"
 }
