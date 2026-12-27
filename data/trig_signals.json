@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "context": {
@@ -7,18 +7,39 @@
   "breadth_above_50d_pct": 46.5,
   "vix": 14.82,
   "crypto_fear_greed": {
-   "value": 15,
+   "value": 16,
    "label": "Extreme Fear",
    "prev": 15
   },
   "fear_zone_notes": [
-   "crypto Fear & Greed is 15 (Extreme Fear)"
+   "crypto Fear & Greed is 16 (Extreme Fear)"
   ],
   "breadth_history_note": "Stocks, 2011-2026: when under 30% of stocks were above their 200-day, the average stock gained about +4.6% (2011-21) / +2.1% (2022-26) over the next 20 days, versus about +0.8-0.9% when over 70% were above. Few separate episodes, and today's watchlist is survivors."
  },
- "pings": [],
+ "pings": [
+  {
+   "symbol": "ONDO",
+   "group": "crypto",
+   "date": "2026-12-26",
+   "trigger": "vol_momentum",
+   "entry": 0.15382,
+   "rvol": 0.7,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  },
+  {
+   "symbol": "DOGE",
+   "group": "crypto",
+   "date": "2026-12-26",
+   "trigger": "vol_momentum",
+   "entry": 0.048882,
+   "rvol": 0.4,
+   "fundamentals": "not_applicable",
+   "eligible": true
+  }
+ ],
  "skipped_by_growth_screen": 0,
- "total_new": 0,
+ "total_new": 2,
  "labels": {
   "macd_up_below0": "MACD crossed up (below zero line)",
   "srsi_low_cross": "Stochastic RSI crossed up from oversold (<20)",
@@ -45,16 +66,16 @@
    "excess_pct": -0.43
   },
   "srsi_low_cross": {
-   "n": 1,
-   "avg_ret_pct": 37.08,
-   "group_avg_pct": 11.27,
-   "excess_pct": 25.81
+   "n": 2,
+   "avg_ret_pct": 20.69,
+   "group_avg_pct": 7.71,
+   "excess_pct": 12.98
   },
   "rvol_up": {
-   "n": 15,
-   "avg_ret_pct": 5.05,
-   "group_avg_pct": 1.96,
-   "excess_pct": 3.09
+   "n": 22,
+   "avg_ret_pct": 3.11,
+   "group_avg_pct": 2.66,
+   "excess_pct": 0.45
   },
   "vol_momentum": {
    "n": 2,

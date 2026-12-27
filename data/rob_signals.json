@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "paper_mode": true,
  "max_position_pct": 10.0,
  "pings": [],
@@ -13,9 +13,9 @@
   },
   {
    "symbol": "NEAR",
-   "type": "approaching",
-   "gap_pct": 0.44,
-   "close": 2.2279
+   "type": "crossed",
+   "gap_pct": -0.64,
+   "close": 2.2393
   }
  ],
  "holdings_tracked": [
@@ -44,6 +44,6 @@
   "group_avg_pct": 3.36,
   "excess_pct": 3.81,
   "open_positions": 15,
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  }
 }
