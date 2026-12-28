@@ -13,5 +13,5 @@ jobs:
                    "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d" \
                    "https://stablecoins.llama.fi/stablecoincharts/all" \
                    "https://stooq.com/q/d/l/?s=dx.f&i=d" ; do
-            echo "== $u"; curl -s -m 20 -o /tmp/o -w "http %{http_code} bytes %{size_download} time %{time_total}\n" -A "Mozilla/5.0" "$u"; head -c 150 /tmp/o; echo
+            echo "== $u"; curl -s -m 20 -o /tmp/o -w "http %{http_code} bytes %{size_download} time %{time_total}\n" -A "Mozilla/5.0" "$u" || echo "curl exit $?"; head -c 150 /tmp/o; echo
           done
