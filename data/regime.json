@@ -1,14 +1,14 @@
 {
  "date": "2026-12-28",
- "updated_utc": "2026-12-28T16:22:32Z",
- "bullish": 1,
+ "updated_utc": "2026-12-28T20:33:31Z",
+ "bullish": 2,
  "bearish": 6,
  "neutral": 3,
- "available": 10,
- "net": -0.5,
- "band": "Unfavorable",
+ "available": 11,
+ "net": -0.36,
+ "band": "Mixed",
  "prev_band": "Unfavorable",
- "band_changed": false,
+ "band_changed": true,
  "checks": [
   {
    "n": 1,
@@ -44,7 +44,7 @@
    "n": 6,
    "name": "High-yield credit spreads",
    "state": "bullish",
-   "value": "junk-bond/Treasury total-return ratio (HYG/IEF, dividend-adjusted proxy for credit spreads) 4-week change +0.9%, above its 20-week average"
+   "value": "3.53% (ICE BofA high-yield spread); 4-week change -0.07"
   },
   {
    "n": 7,
@@ -73,8 +73,8 @@
   {
    "n": 11,
    "name": "Net liquidity (Fed balance sheet - TGA - reverse repo)",
-   "state": "n/a",
-   "value": "n/a (needs a free FRED API key)"
+   "state": "bullish",
+   "value": "$5.89tn; 4-week change +1.0%"
   },
   {
    "n": 12,
@@ -90,7 +90,7 @@
   }
  ],
  "notes": [
-  "No FRED_API_KEY set: credit spreads use a dividend-adjusted HYG/IEF proxy and net liquidity (#11) is unavailable"
+  "FRED API key in use: true high-yield spread and net liquidity enabled"
  ],
  "thresholds_note": "Bullish/bearish levels are the report's judgment calls; see regime_backtest.json for what history says.",
  "history": [
@@ -109,6 +109,14 @@
    "bullish": 1,
    "bearish": 6,
    "available": 10
+  },
+  {
+   "date": "2026-12-28",
+   "band": "Mixed",
+   "net": -0.36,
+   "bullish": 2,
+   "bearish": 6,
+   "available": 11
   }
  ],
  "backtest_summary": {
