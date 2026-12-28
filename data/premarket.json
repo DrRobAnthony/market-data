@@ -1,19 +1,11 @@
 {
  "ok": true,
- "updated_utc": "2026-12-28T22:45:43Z",
- "checked": 144,
+ "updated_utc": "2026-12-28T23:20:43Z",
+ "checked": 143,
  "errors": 0,
  "flag_rule": "pre-market price at least 2.0% away from yesterday's close (volume not available from the free feed)",
  "volume_available": false,
  "flagged": [
-  {
-   "symbol": "MU",
-   "price": 725.4,
-   "move_pct": -4.58,
-   "prev_day_rvol": 0.4,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
   {
    "symbol": "MU",
    "price": 725.4,
@@ -137,14 +129,6 @@
    "flag": true
   },
   {
-   "symbol": "MU",
-   "price": 725.4,
-   "move_pct": -4.58,
-   "prev_day_rvol": 0.4,
-   "premarket_volume_reported": 0,
-   "flag": true
-  },
-  {
    "symbol": "MSTR",
    "price": 62.94,
    "move_pct": -4.49,
@@ -204,6 +188,14 @@
    "symbol": "ARM",
    "price": 179.96,
    "move_pct": -2.61,
+   "prev_day_rvol": 0.4,
+   "premarket_volume_reported": 0,
+   "flag": true
+  },
+  {
+   "symbol": "EWY",
+   "price": 123.45,
+   "move_pct": -2.56,
    "prev_day_rvol": 0.4,
    "premarket_volume_reported": 0,
    "flag": true
