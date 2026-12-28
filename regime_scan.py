@@ -7,7 +7,7 @@ report's own judgment calls and are UNTESTED unless regime_backtest.json says ot
   python regime_scan.py            live run  -> data/regime.json
   python regime_scan.py backtest   history test -> data/regime_backtest.json
 """
-import io, json, sys, time, urllib.request
+import io, json, signal, sys, time, urllib.request
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -25,12 +25,20 @@ NAMES = {1: "BTC price vs its 20-week trend", 2: "Spot ETF flows", 3: "Stablecoi
 
 def http(url, timeout=60, tries=2):
     last = None
+    def _alarm(*_): raise TimeoutError("hard 100s limit")
+    t0 = time.time()
     for i in range(tries):
         try:
+            signal.signal(signal.SIGALRM, _alarm); signal.alarm(100)
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-                return r.read()
+                b = r.read()
+            print(f"  fetched {url[:80]} in {time.time()-t0:.0f}s", flush=True)
+            return b
         except Exception as e:
             last = e; time.sleep(3)
+        finally:
+            signal.alarm(0)
+    print(f"  FAILED {url[:80]}: {last}", flush=True)
     raise RuntimeError(f"{url}: {last}")
 
 
