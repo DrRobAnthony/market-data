@@ -72,7 +72,7 @@ def yahoo(sym, rng="max"):
 
 
 def coinmetrics():
-    url = ("https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD,CapMVRVCur,CapRealUSD"
+    url = ("https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD,CapMVRVCur,CapMrktCurUSD"
            "&frequency=1d&start_time=2010-07-18&page_size=10000")
     rows = []
     while url:
@@ -81,7 +81,7 @@ def coinmetrics():
         url = js.get("next_page_url")
     df = pd.DataFrame(rows)
     df.index = pd.to_datetime(df["time"]).dt.tz_localize(None).dt.normalize()
-    return {k: pd.to_numeric(df[k], errors="coerce").dropna() for k in ("PriceUSD", "CapMVRVCur", "CapRealUSD") if k in df}
+    return {k: pd.to_numeric(df[k], errors="coerce").dropna() for k in ("PriceUSD", "CapMVRVCur", "CapMrktCurUSD") if k in df}
 
 
 def stables():
@@ -181,7 +181,7 @@ def build_series():
     else:
         d = pd.read_csv(DATA / "BTC.csv"); S["btc"] = pd.Series(d.close.values, index=pd.to_datetime(d.date))
     if "CapMVRVCur" in cm: S["mvrv"] = cm["CapMVRVCur"]
-    if "CapRealUSD" in cm: S["rcap"] = cm["CapRealUSD"]
+    if "CapMrktCurUSD" in cm and "CapMVRVCur" in cm: S["rcap"] = (cm["CapMrktCurUSD"] / cm["CapMVRVCur"]).dropna()   # realized cap = market cap / MVRV
     grab("stable", stables)
     try: S["dxy"], src = dxy(); S["dxy_proxy"] = False
     except Exception as e: notes.append(f"dxy: {e}")

@@ -32,7 +32,7 @@ jobs:
           git config user.name "data-bot"
           git config user.email "actions@users.noreply.github.com"
           git pull -q --rebase || true
-          git add data/regime.json data/regime_backtest.json 2>/dev/null || true
+          for f in data/regime.json data/regime_backtest.json; do [ -f "$f" ] && git add -f "$f"; done
           git diff --cached --quiet && echo "No changes." && exit 0
           git commit -m "Regime dashboard $(date -u +%F)"
           git push
