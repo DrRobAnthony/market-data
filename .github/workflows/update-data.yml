@@ -45,6 +45,10 @@ jobs:
         continue-on-error: true
         run: python pullback_scan.py
 
+      - name: Check earnings and unlock date coverage
+        continue-on-error: true
+        run: python event_dates.py
+
       - name: VIX fear alert (30-40 zone)
         continue-on-error: true
         run: python vix_scan.py
@@ -144,7 +148,12 @@ jobs:
           git add data/
           git diff --cached --quiet && echo "No changes." && exit 0
           git commit -m "Data update $(date -u +%F)"
-          git push
+          # this job runs ~40 minutes; another job may have saved in the meantime
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -q origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
 
       - name: Send fallback email (dormant until MAIL secrets are set)
         if: env.MAIL_USERNAME != '' && steps.mail_prep.outputs.has_new == 'true'

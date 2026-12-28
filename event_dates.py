@@ -77,3 +77,18 @@ def earnings(symbol):
             pass
         _cache[symbol] = sorted(dates) or None
     return _cache[symbol]
+
+
+if __name__ == "__main__":
+    # nightly coverage check, so a dead data source shows up instead of failing quietly
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    fund = json.load(open("data/fundamentals.json"))
+    out = {"checked_utc": today, "earnings": {}, "unlocks": {}}
+    for s in sorted(k for k, v in fund.items() if v.get("status") == "pass"):
+        d = earnings(s)
+        out["earnings"][s] = "unknown" if d is None else next((x for x in d if x >= today), "none scheduled")
+    for s in json.load(open("watchlist.json"))["cryptos"]:
+        d = unlocks(s)
+        out["unlocks"][s] = "unknown" if d is None else next((x for x in d if x >= today), "none scheduled")
+    json.dump(out, open("data/event_check.json", "w"), indent=1)
+    print(json.dumps(out))
