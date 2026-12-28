@@ -5,7 +5,7 @@ For every coin on the crypto watchlist it finds the matching DefiLlama protocol
 or chain (by token symbol) and reports total value locked (TVL) and its 7/30-day
 change. It also lists hacks from the last 30 days and the stablecoin supply trend.
 """
-import json, time, urllib.request, urllib.parse
+import json, signal, time, urllib.request, urllib.parse
 from pathlib import Path
 
 DATA = Path("data")
@@ -24,14 +24,20 @@ HACK_DAYS = 30
 
 def get(url, timeout=60):
     last = None
-    for i in range(3):
+    def _alarm(*_):
+        raise TimeoutError("hard 45s limit")
+    for i in range(2):
         try:
+            signal.signal(signal.SIGALRM, _alarm)
+            signal.alarm(45)
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 return json.loads(r.read())
         except Exception as e:
             last = e
-            time.sleep(5 * (i + 1))
+            time.sleep(3)
+        finally:
+            signal.alarm(0)
     raise RuntimeError(f"{url}: {last}")
 
 
@@ -96,7 +102,7 @@ def main():
                 rec = {"kind": "chain", "name": cn, "tvl_usd": round(now),
                        "chg_7d_pct": pct(now, d7), "chg_30d_pct": pct(now, d30),
                        "note": "chain-level DeFi TVL, not the coin's price"}
-                print("CHAIN", s_up, cn, "points", len(ser), "now", round(now), "7d", pct(now, d7), "30d", pct(now, d30),
+                print("CHAIN", flush=True) if False else print("CHAIN", s_up, cn, "points", len(ser), "now", round(now), "7d", pct(now, d7), "30d", pct(now, d30),
                       "listed" if cn in chain_names_avail else "NOT in /v2/chains")
             except Exception as e:
                 out["errors"].append(f"{s} chain series ({cn}): {e}")
