@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-28",
+ "updated_utc": "2026-12-28T16:10:55Z",
+ "bullish": 1,
+ "bearish": 6,
+ "neutral": 3,
+ "available": 10,
+ "net": -0.5,
+ "band": "Unfavorable",
+ "prev_band": null,
+ "band_changed": false,
+ "checks": [
+  {
+   "n": 1,
+   "name": "BTC price vs its 20-week trend",
+   "state": "bearish",
+   "value": "$49,161; 20-week average $70,383; 4-week change -17.6%"
+  },
+  {
+   "n": 2,
+   "name": "Spot ETF flows",
+   "state": "n/a",
+   "value": "n/a (no free data feed)"
+  },
+  {
+   "n": 3,
+   "name": "Stablecoin supply",
+   "state": "bearish",
+   "value": "$279.1B; 4-week change -0.46%"
+  },
+  {
+   "n": 4,
+   "name": "10-year real yield",
+   "state": "neutral",
+   "value": "2.87%; 4-week change +0.09"
+  },
+  {
+   "n": 5,
+   "name": "10-year and 30-year yields",
+   "state": "bearish",
+   "value": "10-year 5.04% (+0.11 in 4 weeks), 30-year 5.43% (+0.12)"
+  },
+  {
+   "n": 6,
+   "name": "High-yield credit spreads (price-ratio proxy)",
+   "state": "bullish",
+   "value": "junk-bond/Treasury price ratio (HYG/IEF, proxy for credit spreads) 4-week change +0.5%, above its 20-week average"
+  },
+  {
+   "n": 7,
+   "name": "Fed path pricing",
+   "state": "n/a",
+   "value": "n/a (no free data feed; #9 is the closest stand-in)"
+  },
+  {
+   "n": 8,
+   "name": "Dollar (DXY)",
+   "state": "bearish",
+   "value": "106.4; 4-week change +0.3%"
+  },
+  {
+   "n": 9,
+   "name": "2-year yield vs fed funds rate",
+   "state": "neutral",
+   "value": "2-year 4.85% vs fed funds 4.14%; 4-week change +0.11"
+  },
+  {
+   "n": 10,
+   "name": "Realized price / MVRV",
+   "state": "neutral",
+   "value": "MVRV 0.99; realized price $49,429"
+  },
+  {
+   "n": 11,
+   "name": "Net liquidity (Fed balance sheet - TGA - reverse repo)",
+   "state": "n/a",
+   "value": "n/a (Fed balance-sheet data not reachable from the bot's servers)"
+  },
+  {
+   "n": 12,
+   "name": "Fed funds rate",
+   "state": "bearish",
+   "value": "4.14%; 8-week change +0.26"
+  },
+  {
+   "n": 13,
+   "name": "Realized cap, 30-day change",
+   "state": "bearish",
+   "value": "30-day change -6.6%"
+  }
+ ],
+ "notes": [
+  "FRED is blocked from GitHub servers: yields/real yield from US Treasury, fed funds from NY Fed; #11 net liquidity and true credit spreads unavailable"
+ ],
+ "thresholds_note": "Bullish/bearish levels are the report's judgment calls; see regime_backtest.json for what history says.",
+ "history": [
+  {
+   "date": "2026-12-28",
+   "band": "Unfavorable",
+   "net": -0.5,
+   "bullish": 1,
+   "bearish": 6,
+   "available": 10
+  }
+ ]
+}
