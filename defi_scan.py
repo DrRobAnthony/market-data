@@ -25,13 +25,13 @@ HACK_DAYS = 30
 def get(url, timeout=60):
     last = None
     def _alarm(*_):
-        raise TimeoutError("hard 45s limit")
+        raise TimeoutError("hard 100s limit")
     for i in range(2):
         try:
             signal.signal(signal.SIGALRM, _alarm)
-            signal.alarm(45)
+            signal.alarm(100)
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 return json.loads(r.read())
         except Exception as e:
             last = e
@@ -192,6 +192,14 @@ def main():
     if not out["coins"] and not out["hacks_recent"]:
         out["ok"] = False
     DATA.mkdir(exist_ok=True)
+    if not out["ok"] and (DATA / "defi.json").exists():
+        # DefiLlama unreachable tonight: keep the last good file, just record the failure
+        old = json.loads((DATA / "defi.json").read_text())
+        old["errors"] = out["errors"]
+        old["stale_note"] = "DefiLlama unreachable on " + out["updated_utc"] + "; data below is from " + str(old.get("updated_utc"))
+        (DATA / "defi.json").write_text(json.dumps(old, indent=1))
+        print("DefiLlama unreachable; kept previous data", out["errors"])
+        return
     (DATA / "defi.json").write_text(json.dumps(out, indent=1))
     print(json.dumps({k: (len(v) if isinstance(v, (list, dict)) else v) for k, v in out.items()}))
     print("coins matched:", sorted(out["coins"]))
