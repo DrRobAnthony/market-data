@@ -1,13 +1,13 @@
 {
  "date": "2026-12-28",
- "updated_utc": "2026-12-28T16:10:55Z",
+ "updated_utc": "2026-12-28T16:22:32Z",
  "bullish": 1,
  "bearish": 6,
  "neutral": 3,
  "available": 10,
  "net": -0.5,
  "band": "Unfavorable",
- "prev_band": null,
+ "prev_band": "Unfavorable",
  "band_changed": false,
  "checks": [
   {
@@ -42,9 +42,9 @@
   },
   {
    "n": 6,
-   "name": "High-yield credit spreads (price-ratio proxy)",
+   "name": "High-yield credit spreads",
    "state": "bullish",
-   "value": "junk-bond/Treasury price ratio (HYG/IEF, proxy for credit spreads) 4-week change +0.5%, above its 20-week average"
+   "value": "junk-bond/Treasury total-return ratio (HYG/IEF, dividend-adjusted proxy for credit spreads) 4-week change +0.9%, above its 20-week average"
   },
   {
    "n": 7,
@@ -74,7 +74,7 @@
    "n": 11,
    "name": "Net liquidity (Fed balance sheet - TGA - reverse repo)",
    "state": "n/a",
-   "value": "n/a (Fed balance-sheet data not reachable from the bot's servers)"
+   "value": "n/a (needs a free FRED API key)"
   },
   {
    "n": 12,
@@ -90,7 +90,7 @@
   }
  ],
  "notes": [
-  "FRED is blocked from GitHub servers: yields/real yield from US Treasury, fed funds from NY Fed; #11 net liquidity and true credit spreads unavailable"
+  "No FRED_API_KEY set: credit spreads use a dividend-adjusted HYG/IEF proxy and net liquidity (#11) is unavailable"
  ],
  "thresholds_note": "Bullish/bearish levels are the report's judgment calls; see regime_backtest.json for what history says.",
  "history": [
@@ -101,6 +101,68 @@
    "bullish": 1,
    "bearish": 6,
    "available": 10
+  },
+  {
+   "date": "2026-12-28",
+   "band": "Unfavorable",
+   "net": -0.5,
+   "bullish": 1,
+   "bearish": 6,
+   "available": 10
   }
- ]
+ ],
+ "backtest_summary": {
+  "bands": {
+   "Favorable": {
+    "btc": {
+     "n": 364,
+     "avg_4wk_pct": 6.38,
+     "margin_pct": 4.83
+    },
+    "stocks": {
+     "n": 364,
+     "avg_4wk_pct": 2.03,
+     "margin_pct": 1.03
+    }
+   },
+   "Mixed": {
+    "btc": {
+     "n": 284,
+     "avg_4wk_pct": 2.97,
+     "margin_pct": 4.86
+    },
+    "stocks": {
+     "n": 284,
+     "avg_4wk_pct": 1.41,
+     "margin_pct": 1.17
+    }
+   },
+   "Unfavorable": {
+    "btc": {
+     "n": 25,
+     "avg_4wk_pct": -2.98,
+     "margin_pct": 13.31
+    },
+    "stocks": {
+     "n": 25,
+     "avg_4wk_pct": 1.1,
+     "margin_pct": 6.06
+    }
+   }
+  },
+  "all_weeks": {
+   "btc": {
+    "n": 673,
+    "avg_4wk_pct": 4.6,
+    "margin_pct": 3.37
+   },
+   "stocks": {
+    "n": 673,
+    "avg_4wk_pct": 1.73,
+    "margin_pct": 0.78
+   }
+  },
+  "from": "2014-01-05",
+  "to": "2026-11-22"
+ }
 }
