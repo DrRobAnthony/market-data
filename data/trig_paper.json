@@ -1354,61 +1354,6 @@
    "status": "open"
   },
   {
-   "symbol": "LINK",
-   "group": "crypto",
-   "date": "2026-12-07",
-   "trigger": "srsi_low_cross",
-   "entry": 7.41762,
-   "rvol": 1.1,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "DOT",
-   "group": "crypto",
-   "date": "2026-12-07",
-   "trigger": "srsi_low_cross",
-   "entry": 0.5274,
-   "rvol": 0.9,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "AAVE",
-   "group": "crypto",
-   "date": "2026-12-07",
-   "trigger": "macd_up_below0",
-   "entry": 84.98,
-   "rvol": 1.1,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-12-07",
-   "trigger": "srsi_low_cross",
-   "entry": 0.2751,
-   "rvol": 2.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
-   "symbol": "GRASS",
-   "group": "crypto",
-   "date": "2026-12-07",
-   "trigger": "rvol_up",
-   "entry": 0.2751,
-   "rvol": 2.3,
-   "fundamentals": "not_applicable",
-   "eligible": true,
-   "status": "open"
-  },
-  {
    "symbol": "SCHW",
    "group": "stock",
    "date": "2026-12-08",
@@ -8083,26 +8028,96 @@
    "exit_date": "2026-12-26",
    "ret_pct": -2.68,
    "group_avg_pct": 4.15
+  },
+  {
+   "symbol": "LINK",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 7.41762,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-27",
+   "ret_pct": 3.59,
+   "group_avg_pct": 4.65
+  },
+  {
+   "symbol": "DOT",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 0.5274,
+   "rvol": 0.9,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-27",
+   "ret_pct": 0.31,
+   "group_avg_pct": 4.65
+  },
+  {
+   "symbol": "AAVE",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "macd_up_below0",
+   "entry": 84.98,
+   "rvol": 1.1,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-27",
+   "ret_pct": 10.97,
+   "group_avg_pct": 4.65
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "srsi_low_cross",
+   "entry": 0.2751,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-27",
+   "ret_pct": 11.21,
+   "group_avg_pct": 4.65
+  },
+  {
+   "symbol": "GRASS",
+   "group": "crypto",
+   "date": "2026-12-07",
+   "trigger": "rvol_up",
+   "entry": 0.2751,
+   "rvol": 2.3,
+   "fundamentals": "not_applicable",
+   "eligible": true,
+   "status": "open",
+   "exit_date": "2026-12-27",
+   "ret_pct": 11.21,
+   "group_avg_pct": 4.65
   }
  ],
  "summary": {
   "macd_up_below0": {
-   "n": 9,
-   "avg_ret_pct": -9.6,
-   "group_avg_pct": -9.17,
-   "excess_pct": -0.43
+   "n": 10,
+   "avg_ret_pct": -7.54,
+   "group_avg_pct": -7.78,
+   "excess_pct": 0.24
   },
   "srsi_low_cross": {
-   "n": 2,
-   "avg_ret_pct": 20.69,
-   "group_avg_pct": 7.71,
-   "excess_pct": 12.98
+   "n": 5,
+   "avg_ret_pct": 11.3,
+   "group_avg_pct": 5.87,
+   "excess_pct": 5.42
   },
   "rvol_up": {
-   "n": 22,
-   "avg_ret_pct": 3.11,
-   "group_avg_pct": 2.66,
-   "excess_pct": 0.45
+   "n": 23,
+   "avg_ret_pct": 3.46,
+   "group_avg_pct": 2.74,
+   "excess_pct": 0.71
   },
   "vol_momentum": {
    "n": 2,
