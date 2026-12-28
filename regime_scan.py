@@ -18,7 +18,7 @@ FAVORABLE_NET = 0.40        # (bullish - bearish) / available checks
 UNFAVORABLE_NET = -0.40
 
 NAMES = {1: "BTC price vs its 20-week trend", 2: "Spot ETF flows", 3: "Stablecoin supply", 4: "10-year real yield",
-         5: "10-year and 30-year yields", 6: "High-yield credit spreads", 7: "Fed path pricing",
+         5: "10-year and 30-year yields", 6: "High-yield credit spreads (price-ratio proxy)", 7: "Fed path pricing",
          8: "Dollar (DXY)", 9: "2-year yield vs fed funds rate", 10: "Realized price / MVRV",
          11: "Net liquidity (Fed balance sheet - TGA - reverse repo)", 12: "Fed funds rate", 13: "Realized cap, 30-day change"}
 
@@ -42,10 +42,33 @@ def http(url, timeout=60, tries=2):
     raise RuntimeError(f"{url}: {last}")
 
 
-def fred(sid):
-    df = pd.read_csv(io.BytesIO(http(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=2010-01-01")), na_values=["."])
-    s = pd.Series(pd.to_numeric(df.iloc[:, 1], errors="coerce").values, index=pd.to_datetime(df.iloc[:, 0])).dropna()
-    return s
+def treasury(kind, col):
+    """US Treasury daily CSV (FRED is blocked from GitHub's servers). kind: nominal | real"""
+    typ = "daily_treasury_yield_curve" if kind == "nominal" else "daily_treasury_real_yield_curve"
+    parts = []
+    for y in range(2010, pd.Timestamp.utcnow().year + 1):
+        url = (f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all"
+               f"?type={typ}&field_tdr_date_value={y}&page&_format=csv")
+        try: df = pd.read_csv(io.BytesIO(http(url, timeout=40, tries=1)))
+        except Exception: continue
+        cols = {c.strip().upper(): c for c in df.columns}
+        if col.upper() not in cols: continue
+        parts.append(pd.Series(pd.to_numeric(df[cols[col.upper()]], errors="coerce").values,
+                               index=pd.to_datetime(df.iloc[:, 0], format="%m/%d/%Y")))
+    s = pd.concat(parts).dropna().sort_index()
+    return s[~s.index.duplicated()]
+
+
+def effr():
+    t1 = pd.Timestamp.utcnow().tz_localize(None).date()
+    js = json.loads(http(f"https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2016-04-01&endDate={t1}", timeout=60))
+    d = {pd.to_datetime(x["effectiveDate"]): float(x["percentRate"]) for x in js["refRates"]}
+    return pd.Series(d).sort_index()
+
+
+def yahoo(sym, rng="max"):
+    js = json.loads(http(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range={rng}&interval=1d"))["chart"]["result"][0]
+    return pd.Series(js["indicators"]["quote"][0]["close"], index=pd.to_datetime(js["timestamp"], unit="s").normalize()).dropna()
 
 
 def coinmetrics():
@@ -68,12 +91,7 @@ def stables():
 
 
 def dxy():
-    try:
-        js = json.loads(http("https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=max&interval=1d"))["chart"]["result"][0]
-        s = pd.Series(js["indicators"]["quote"][0]["close"], index=pd.to_datetime(js["timestamp"], unit="s").normalize()).dropna()
-        return s, "DX-Y.NYB (Yahoo)"
-    except Exception:
-        return fred("DTWEXBGS"), "broad dollar index (FRED proxy; report thresholds do not apply)"
+    return yahoo("DX-Y.NYB"), "DX-Y.NYB (Yahoo)"
 
 
 def at(s, t, back=0):
@@ -116,9 +134,9 @@ def check_states(t, S, detail=False):
         st = -1 if (v30 > 5.4 or c10 > 0.25) else (1 if (c10 < 0 and c30 < 0) else 0)
         return (st, f"10-year {v10:.2f}% ({c10:+.2f} in 4 weeks), 30-year {v30:.2f}% ({c30:+.2f})")
     def hy():
-        s = S["BAMLH0A0HYM2"]; v, c4 = at(s, t), at(s, t) - at(s, t, 28)
-        st = -1 if (v > 4.5 and c4 > 0.25) else (1 if (c4 < 0 and v < 4.5) else 0)
-        return (st, f"{v:.2f}%; 4-week change {c4:+.2f}")
+        r = S["hyratio"]; v = at(r, t); c4 = v / at(r, t, 28) - 1; ma = float(r[:t].iloc[-100:].mean())
+        st = 1 if (c4 > 0 and v > ma) else (-1 if (c4 < 0 and v < ma) else 0)
+        return (st, f"junk-bond/Treasury price ratio (HYG/IEF, proxy for credit spreads) 4-week change {100*c4:+.1f}%, {'above' if v > ma else 'below'} its 20-week average")
     def dollar():
         s = S["dxy"]; v = at(s, t); c4 = v / at(s, t, 28) - 1
         if S["dxy_proxy"]:
@@ -142,15 +160,20 @@ def check_states(t, S, detail=False):
         return (sgn(ch, lambda x: x > 0.002, lambda x: x < -0.002), f"30-day change {100*ch:+.1f}%")
     put(1, btc); o[2] = (None, "n/a (no free data feed)"); put(3, stable); put(4, real); put(5, yields); put(6, hy)
     o[7] = (None, "n/a (no free data feed; #9 is the closest stand-in)"); put(8, dollar); put(9, two); put(10, mvrv)
-    put(11, liq); put(12, ff); put(13, rcap)
+    o[11] = (None, "n/a (Fed balance-sheet data not reachable from the bot's servers)"); put(12, ff); put(13, rcap)
     return o
 
 
 def build_series():
     S = {}; notes = []
-    for sid in ("DFII10", "DGS10", "DGS30", "BAMLH0A0HYM2", "DGS2", "DFF", "WALCL", "WTREGEN", "RRPONTSYD"):
-        try: S[sid] = fred(sid)
-        except Exception as e: notes.append(f"{sid}: {e}")
+    def grab(key, fn):
+        try: S[key] = fn()
+        except Exception as e: notes.append(f"{key}: {e}")
+    grab("DFII10", lambda: treasury("real", "10 YR"))
+    grab("DGS2", lambda: treasury("nominal", "2 Yr"))
+    grab("DGS10", lambda: treasury("nominal", "10 Yr"))
+    grab("DGS30", lambda: treasury("nominal", "30 Yr"))
+    grab("DFF", effr)
     cm = {}
     try: cm = coinmetrics()
     except Exception as e: notes.append(f"coinmetrics: {e}")
@@ -159,14 +182,13 @@ def build_series():
         d = pd.read_csv(DATA / "BTC.csv"); S["btc"] = pd.Series(d.close.values, index=pd.to_datetime(d.date))
     if "CapMVRVCur" in cm: S["mvrv"] = cm["CapMVRVCur"]
     if "CapRealUSD" in cm: S["rcap"] = cm["CapRealUSD"]
-    try: S["stable"] = stables()
-    except Exception as e: notes.append(f"stablecoins: {e}")
-    try: S["dxy"], src = dxy(); S["dxy_proxy"] = "proxy" in src; notes.append("dollar source: " + src)
+    grab("stable", stables)
+    try: S["dxy"], src = dxy(); S["dxy_proxy"] = False
     except Exception as e: notes.append(f"dxy: {e}")
-    if all(k in S for k in ("WALCL", "WTREGEN", "RRPONTSYD")):
-        idx = pd.date_range(S["WALCL"].index.min(), S["WALCL"].index.max(), freq="D")
-        w = S["WALCL"].reindex(idx).ffill(); g = S["WTREGEN"].reindex(idx).ffill(); r = (S["RRPONTSYD"] * 1000).reindex(idx).ffill().fillna(0)
-        S["netliq"] = (w - g - r).dropna()    # millions of USD
+    try:
+        h, i = yahoo("HYG"), yahoo("IEF"); S["hyratio"] = (h / i).dropna()
+    except Exception as e: notes.append(f"hyratio: {e}")
+    notes.append("FRED is blocked from GitHub servers: yields/real yield from US Treasury, fed funds from NY Fed; #11 net liquidity and true credit spreads unavailable")
     return S, notes
 
 
