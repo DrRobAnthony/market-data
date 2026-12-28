@@ -71,6 +71,10 @@ ELIGIBLE_FUNDAMENTALS = {"pass"}
 #    this value / 0.5, so 5.0 -> no position above 10% of the account.
 MAX_LOSS_IF_HALVED_PCT = 5.0
 FUND_FILE = DATA / "fundamentals.json"
+# Breakout signals are still logged and scored, but no longer emailed: they
+# trailed random entries live (see ledger.json). pullback_scan.py replaces
+# them for stocks. Set True to email breakouts again.
+BREAKOUT_LIVE = False
 
 
 # ---------------- data fetching ----------------
@@ -449,8 +453,9 @@ def decorate_signal(sig, group, fund, p=PARAMS):
     """Add the growth-screen verdict and the position-size cap to a signal."""
     status = fundamentals_status(sig["symbol"], group, fund)
     sig["fundamentals"] = status
-    sig["eligible"] = status in ELIGIBLE_FUNDAMENTALS
-    sig["skip_reason"] = None if sig["eligible"] else SKIP_TEXT.get(status, status)
+    sig["eligible"] = BREAKOUT_LIVE and status in ELIGIBLE_FUNDAMENTALS
+    sig["skip_reason"] = (None if sig["eligible"] else SKIP_TEXT.get(status, status)
+                          if BREAKOUT_LIVE else "breakout rule retired (record only)")
     cap = round(MAX_LOSS_IF_HALVED_PCT / 0.5, 2)       # % of account
     sig["max_position_pct"] = cap
     sig["position_pct"] = round(min(100 / sig["risk_pct"], cap), 2)

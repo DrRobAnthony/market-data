@@ -39,11 +39,16 @@ MAX_PER_RUN = 70       # three nightly runs cover the whole list in one night
 
 def grower_status(revenue, net_income):
     """Both lists oldest -> newest, same fiscal years. Returns pass/fail/no_data."""
-    def clean(xs):
-        return [x for x in xs if x is not None and x == x]  # drop None / NaN
-    r, n = clean(revenue), clean(net_income)
-    if len(r) < MIN_YEARS or len(n) < MIN_YEARS or len(r) != len(revenue) \
-            or len(n) != len(net_income):
+    # Yahoo often pads the oldest (or newest) year with a blank: trim blank years
+    # at the ends. A gap in the MIDDLE still means no_data.
+    def ok(x):
+        return x is not None and x == x
+    good = [ok(a) and ok(b) for a, b in zip(revenue, net_income)]
+    if not any(good):
+        return "no_data"
+    lo, hi = good.index(True), len(good) - good[::-1].index(True)
+    r, n = revenue[lo:hi], net_income[lo:hi]
+    if not all(good[lo:hi]) or len(r) < MIN_YEARS:
         return "no_data"
     rising = all(b > a for a, b in zip(r, r[1:])) and \
         all(b > a for a, b in zip(n, n[1:]))
@@ -102,6 +107,9 @@ def main():
                               "detail": str(e)[:160]}
         done += 1
         time.sleep(1.5)
+    for e in cache.values():                 # re-judge cached statements with the current rule
+        if e.get("revenue"):
+            e["status"] = grower_status(e["revenue"], e["net_income"])
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(cache, indent=1, sort_keys=True))
     counts = {}

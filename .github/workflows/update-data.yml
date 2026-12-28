@@ -2,9 +2,11 @@ name: Update market data
 
 on:
   schedule:
-    # Three attempts nightly — GitHub's scheduler can run hours late or skip
-    # a slot entirely, so we give it three chances. Re-runs are harmless:
+    # Four attempts nightly — GitHub's scheduler can run hours late or skip
+    # a slot entirely, so we give it four chances. Re-runs are harmless:
     # the script is idempotent and the email step only sends new signals.
+    # GitHub has been starting these about 6 hours late, hence the 22:47 one.
+    - cron: "47 22 * * *"
     - cron: "47 0 * * *"
     - cron: "47 2 * * *"
     - cron: "47 4 * * *"
@@ -39,25 +41,17 @@ jobs:
       - name: Fetch market data and scan
         run: python fetch_data.py
 
-      - name: Relative-strength pings (paper mode)
+      - name: Rob's 55-day-low entry (paper mode)
         continue-on-error: true
-        run: python rs_scan.py
-
-      - name: Rob's rules pings and 50/200 average alerts (paper mode)
-        continue-on-error: true
-        run: python rob_scan.py
+        run: python pullback_scan.py
 
       - name: VIX fear alert (30-40 zone)
         continue-on-error: true
         run: python vix_scan.py
 
-      - name: Trigger scan - MACD, StochRSI, volume, Fibonacci, sweeps, breadth, fear/greed (paper mode)
+      - name: Market context - breadth, fear and greed, approaching 50/200 crosses
         continue-on-error: true
-        run: python trig_scan.py
-
-      - name: Flowchart entry (paper mode)
-        continue-on-error: true
-        run: python flow_scan.py
+        run: python context_scan.py
 
       - name: 50/200 golden and death cross alerts (all watchlist)
         continue-on-error: true
