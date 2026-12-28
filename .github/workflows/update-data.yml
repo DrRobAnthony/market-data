@@ -55,6 +55,14 @@ jobs:
         continue-on-error: true
         run: python trig_scan.py
 
+      - name: Flowchart entry (paper mode)
+        continue-on-error: true
+        run: python flow_scan.py
+
+      - name: 50/200 golden and death cross alerts (all watchlist)
+        continue-on-error: true
+        run: python cross_scan.py
+
       - name: Score signal ledger (live record vs backtest)
         continue-on-error: true
         run: python ledger.py

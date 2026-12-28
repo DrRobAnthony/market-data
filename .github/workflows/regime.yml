@@ -1,0 +1,38 @@
+name: Weekly regime dashboard
+on:
+  schedule:
+    - cron: "0 14 * * 0"      # Sunday 14:00 UTC = 8:00 AM Central (9:00 in summer time)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live or backtest"
+        default: "live"
+permissions:
+  contents: write
+concurrency:
+  group: regime
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy
+      - name: Run
+        run: |
+          if [ "${{ inputs.mode }}" = "backtest" ]; then python -u regime_scan.py backtest; else python -u regime_scan.py; fi
+      - name: Commit
+        run: |
+          git config user.name "data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git pull -q --rebase || true
+          git add data/regime.json data/regime_backtest.json 2>/dev/null || true
+          git diff --cached --quiet && echo "No changes." && exit 0
+          git commit -m "Regime dashboard $(date -u +%F)"
+          git push
