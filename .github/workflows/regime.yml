@@ -25,6 +25,8 @@ jobs:
           python-version: "3.12"
       - run: pip install pandas numpy
       - name: Run
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: |
           if [ "${{ inputs.mode }}" = "backtest" ]; then python -u regime_scan.py backtest; else python -u regime_scan.py; fi
       - name: Commit

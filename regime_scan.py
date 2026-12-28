@@ -7,7 +7,7 @@ report's own judgment calls and are UNTESTED unless regime_backtest.json says ot
   python regime_scan.py            live run  -> data/regime.json
   python regime_scan.py backtest   history test -> data/regime_backtest.json
 """
-import io, json, signal, sys, time, urllib.request
+import io, json, os, signal, sys, time, urllib.request
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -18,7 +18,7 @@ FAVORABLE_NET = 0.40        # (bullish - bearish) / available checks
 UNFAVORABLE_NET = -0.40
 
 NAMES = {1: "BTC price vs its 20-week trend", 2: "Spot ETF flows", 3: "Stablecoin supply", 4: "10-year real yield",
-         5: "10-year and 30-year yields", 6: "High-yield credit spreads (price-ratio proxy)", 7: "Fed path pricing",
+         5: "10-year and 30-year yields", 6: "High-yield credit spreads", 7: "Fed path pricing",
          8: "Dollar (DXY)", 9: "2-year yield vs fed funds rate", 10: "Realized price / MVRV",
          11: "Net liquidity (Fed balance sheet - TGA - reverse repo)", 12: "Fed funds rate", 13: "Realized cap, 30-day change"}
 
@@ -66,9 +66,18 @@ def effr():
     return pd.Series(d).sort_index()
 
 
-def yahoo(sym, rng="max"):
+def yahoo(sym, rng="max", adj=False):
     js = json.loads(http(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range={rng}&interval=1d"))["chart"]["result"][0]
-    return pd.Series(js["indicators"]["quote"][0]["close"], index=pd.to_datetime(js["timestamp"], unit="s").normalize()).dropna()
+    vals = js["indicators"]["adjclose"][0]["adjclose"] if adj else js["indicators"]["quote"][0]["close"]
+    return pd.Series(vals, index=pd.to_datetime(js["timestamp"], unit="s").normalize()).dropna()
+
+
+def fred_api(sid, key):
+    """Official FRED data service (the website is blocked from GitHub's servers; the API is not). Needs FRED_API_KEY."""
+    js = json.loads(http(f"https://api.stlouisfed.org/fred/series/observations?series_id={sid}&api_key={key}"
+                         f"&file_type=json&observation_start=2010-01-01", timeout=60))
+    d = {pd.to_datetime(o["date"]): float(o["value"]) for o in js["observations"] if o["value"] not in (".", "")}
+    return pd.Series(d).sort_index()
 
 
 def coinmetrics():
@@ -134,9 +143,13 @@ def check_states(t, S, detail=False):
         st = -1 if (v30 > 5.4 or c10 > 0.25) else (1 if (c10 < 0 and c30 < 0) else 0)
         return (st, f"10-year {v10:.2f}% ({c10:+.2f} in 4 weeks), 30-year {v30:.2f}% ({c30:+.2f})")
     def hy():
+        if "hyspread" in S:
+            sp = S["hyspread"]; v, c4 = at(sp, t), at(sp, t) - at(sp, t, 28)
+            st = -1 if (v > 4.5 and c4 > 0.25) else (1 if (c4 < 0 and v < 4.5) else 0)
+            return (st, f"{v:.2f}% (ICE BofA high-yield spread); 4-week change {c4:+.2f}")
         r = S["hyratio"]; v = at(r, t); c4 = v / at(r, t, 28) - 1; ma = float(r[:t].iloc[-100:].mean())
         st = 1 if (c4 > 0 and v > ma) else (-1 if (c4 < 0 and v < ma) else 0)
-        return (st, f"junk-bond/Treasury price ratio (HYG/IEF, proxy for credit spreads) 4-week change {100*c4:+.1f}%, {'above' if v > ma else 'below'} its 20-week average")
+        return (st, f"junk-bond/Treasury total-return ratio (HYG/IEF, dividend-adjusted proxy for credit spreads) 4-week change {100*c4:+.1f}%, {'above' if v > ma else 'below'} its 20-week average")
     def dollar():
         s = S["dxy"]; v = at(s, t); c4 = v / at(s, t, 28) - 1
         if S["dxy_proxy"]:
@@ -160,7 +173,9 @@ def check_states(t, S, detail=False):
         return (sgn(ch, lambda x: x > 0.002, lambda x: x < -0.002), f"30-day change {100*ch:+.1f}%")
     put(1, btc); o[2] = (None, "n/a (no free data feed)"); put(3, stable); put(4, real); put(5, yields); put(6, hy)
     o[7] = (None, "n/a (no free data feed; #9 is the closest stand-in)"); put(8, dollar); put(9, two); put(10, mvrv)
-    o[11] = (None, "n/a (Fed balance-sheet data not reachable from the bot's servers)"); put(12, ff); put(13, rcap)
+    if "netliq" in S: put(11, liq)
+    else: o[11] = (None, "n/a (needs a free FRED API key)")
+    put(12, ff); put(13, rcap)
     return o
 
 
@@ -186,9 +201,19 @@ def build_series():
     try: S["dxy"], src = dxy(); S["dxy_proxy"] = False
     except Exception as e: notes.append(f"dxy: {e}")
     try:
-        h, i = yahoo("HYG"), yahoo("IEF"); S["hyratio"] = (h / i).dropna()
+        h, i = yahoo("HYG", adj=True), yahoo("IEF", adj=True); S["hyratio"] = (h / i).dropna()
     except Exception as e: notes.append(f"hyratio: {e}")
-    notes.append("FRED is blocked from GitHub servers: yields/real yield from US Treasury, fed funds from NY Fed; #11 net liquidity and true credit spreads unavailable")
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        grab("hyspread", lambda: fred_api("BAMLH0A0HYM2", key))
+        try:
+            w, g, r = fred_api("WALCL", key), fred_api("WTREGEN", key), fred_api("RRPONTSYD", key)
+            idx = pd.date_range(w.index.min(), w.index.max(), freq="D")
+            S["netliq"] = (w.reindex(idx).ffill() - g.reindex(idx).ffill() - (r * 1000).reindex(idx).ffill().fillna(0)).dropna()   # millions USD
+        except Exception as e: notes.append(f"netliq: {e}")
+        notes.append("FRED API key in use: true high-yield spread and net liquidity enabled" if ("hyspread" in S or "netliq" in S) else "FRED key present but data fetch failed")
+    else:
+        notes.append("No FRED_API_KEY set: credit spreads use a dividend-adjusted HYG/IEF proxy and net liquidity (#11) is unavailable")
     return S, notes
 
 
