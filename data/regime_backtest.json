@@ -159,39 +159,31 @@
   "6": {
    "bullish": {
     "btc": {
-     "n": 104,
-     "avg_4wk_pct": 6.17,
-     "margin_pct": 5.68
+     "n": 87,
+     "avg_4wk_pct": 2.56,
+     "margin_pct": 6.52
     },
     "stocks": {
-     "n": 104,
-     "avg_4wk_pct": 2.97,
-     "margin_pct": 1.5
+     "n": 87,
+     "avg_4wk_pct": 2.74,
+     "margin_pct": 1.59
     }
    },
    "neutral": {
     "btc": {
-     "n": 337,
-     "avg_4wk_pct": 5.33,
-     "margin_pct": 4.55
+     "n": 61,
+     "avg_4wk_pct": -0.57,
+     "margin_pct": 6.87
     },
     "stocks": {
-     "n": 337,
-     "avg_4wk_pct": 2.27,
-     "margin_pct": 1.0
+     "n": 61,
+     "avg_4wk_pct": 2.22,
+     "margin_pct": 2.97
     }
    },
    "bearish": {
-    "btc": {
-     "n": 232,
-     "avg_4wk_pct": 2.82,
-     "margin_pct": 6.74
-    },
-    "stocks": {
-     "n": 232,
-     "avg_4wk_pct": 0.41,
-     "margin_pct": 1.52
-    }
+    "btc": null,
+    "stocks": null
    }
   },
   "7": "no usable history",
@@ -301,7 +293,44 @@
     "stocks": null
    }
   },
-  "11": "no usable history",
+  "11": {
+   "bullish": {
+    "btc": {
+     "n": 288,
+     "avg_4wk_pct": 5.97,
+     "margin_pct": 5.37
+    },
+    "stocks": {
+     "n": 288,
+     "avg_4wk_pct": 2.53,
+     "margin_pct": 1.17
+    }
+   },
+   "neutral": {
+    "btc": {
+     "n": 111,
+     "avg_4wk_pct": 2.64,
+     "margin_pct": 9.02
+    },
+    "stocks": {
+     "n": 111,
+     "avg_4wk_pct": 0.79,
+     "margin_pct": 2.06
+    }
+   },
+   "bearish": {
+    "btc": {
+     "n": 274,
+     "avg_4wk_pct": 3.94,
+     "margin_pct": 4.83
+    },
+    "stocks": {
+     "n": 274,
+     "avg_4wk_pct": 1.28,
+     "margin_pct": 1.17
+    }
+   }
+  },
   "12": {
    "bullish": {
     "btc": {
@@ -382,43 +411,43 @@
  "bands": {
   "Favorable": {
    "btc": {
-    "n": 364,
-    "avg_4wk_pct": 6.38,
-    "margin_pct": 4.83
+    "n": 377,
+    "avg_4wk_pct": 6.11,
+    "margin_pct": 4.73
    },
    "stocks": {
-    "n": 364,
-    "avg_4wk_pct": 2.03,
+    "n": 377,
+    "avg_4wk_pct": 2.04,
     "margin_pct": 1.03
    }
   },
   "Mixed": {
    "btc": {
-    "n": 284,
-    "avg_4wk_pct": 2.97,
-    "margin_pct": 4.86
+    "n": 272,
+    "avg_4wk_pct": 3.17,
+    "margin_pct": 4.98
    },
    "stocks": {
-    "n": 284,
-    "avg_4wk_pct": 1.41,
+    "n": 272,
+    "avg_4wk_pct": 1.29,
     "margin_pct": 1.17
    }
   },
   "Unfavorable": {
    "btc": {
-    "n": 25,
-    "avg_4wk_pct": -2.98,
-    "margin_pct": 13.31
+    "n": 24,
+    "avg_4wk_pct": -3.04,
+    "margin_pct": 13.05
    },
    "stocks": {
-    "n": 25,
-    "avg_4wk_pct": 1.1,
-    "margin_pct": 6.06
+    "n": 24,
+    "avg_4wk_pct": 1.94,
+    "margin_pct": 5.99
    }
   }
  },
  "notes": [
-  "FRED is blocked from GitHub servers: yields/real yield from US Treasury, fed funds from NY Fed; #11 net liquidity and true credit spreads unavailable"
+  "FRED API key in use: true high-yield spread and net liquidity enabled"
  ],
  "caveat": "Overlapping 4-week windows; stock index is today's watchlist (survivorship-biased); BTC history includes the 2014-15 and 2018, 2022 bear markets and 2020-21 bull run.",
  "all_weeks": {
@@ -437,38 +466,38 @@
   "bands": {
    "Favorable": {
     "btc": {
-     "n": 364,
-     "avg_4wk_pct": 6.38,
-     "margin_pct": 4.83
+     "n": 377,
+     "avg_4wk_pct": 6.11,
+     "margin_pct": 4.73
     },
     "stocks": {
-     "n": 364,
-     "avg_4wk_pct": 2.03,
+     "n": 377,
+     "avg_4wk_pct": 2.04,
      "margin_pct": 1.03
     }
    },
    "Mixed": {
     "btc": {
-     "n": 284,
-     "avg_4wk_pct": 2.97,
-     "margin_pct": 4.86
+     "n": 272,
+     "avg_4wk_pct": 3.17,
+     "margin_pct": 4.98
     },
     "stocks": {
-     "n": 284,
-     "avg_4wk_pct": 1.41,
+     "n": 272,
+     "avg_4wk_pct": 1.29,
      "margin_pct": 1.17
     }
    },
    "Unfavorable": {
     "btc": {
-     "n": 25,
-     "avg_4wk_pct": -2.98,
-     "margin_pct": 13.31
+     "n": 24,
+     "avg_4wk_pct": -3.04,
+     "margin_pct": 13.05
     },
     "stocks": {
-     "n": 25,
-     "avg_4wk_pct": 1.1,
-     "margin_pct": 6.06
+     "n": 24,
+     "avg_4wk_pct": 1.94,
+     "margin_pct": 5.99
     }
    }
   },
