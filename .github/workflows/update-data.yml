@@ -61,6 +61,10 @@ jobs:
         continue-on-error: true
         run: python cross_scan.py
 
+      - name: QQQ vs SPY relative strength (20-day leader)
+        continue-on-error: true
+        run: python relative_strength.py
+
       - name: Score signal ledger (live record vs backtest)
         continue-on-error: true
         run: python ledger.py
