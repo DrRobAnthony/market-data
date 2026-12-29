@@ -11,7 +11,7 @@ import csv, json, time
 from pathlib import Path
 
 DATA = Path("data")
-WINDOW, BUFFER, REPLAY = 20, 0.5, 400
+WINDOW, BUFFER, REPLAY = 20, 0.75, 400
 
 
 def load(sym):
