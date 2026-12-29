@@ -1,5 +1,5 @@
 {
- "as_of_utc": "2026-12-29 00:39:10",
+ "as_of_utc": "2026-12-29 08:22:24",
  "how_to_read": "avg_R_incl_open: 1R = distance to the stop; open positions marked to last completed close. Compare with backtest_ref.expectancy_R. Gross of costs.",
  "summary": {
   "all_signals": {
@@ -3027,7 +3027,7 @@
    "asset_class": "stock",
    "side": "long",
    "result": "SL",
-   "exit_date": "2026-10-26",
+   "exit_date": "2026-10-23",
    "R": -1.0,
    "settings": "SL1.5xATR/TP3.75xATR",
    "age_days": 68,
@@ -3417,7 +3417,7 @@
    "asset_class": "stock",
    "side": "long",
    "result": "SL",
-   "exit_date": "2026-11-19",
+   "exit_date": "2026-11-06",
    "R": -1.0,
    "settings": "SL1.5xATR/TP3.75xATR",
    "age_days": 61,
@@ -3552,7 +3552,7 @@
    "asset_class": "stock",
    "side": "long",
    "result": "SL",
-   "exit_date": "2026-11-06",
+   "exit_date": "2026-11-03",
    "R": -1.0,
    "settings": "SL1.5xATR/TP3.75xATR",
    "age_days": 60,
