@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "crypto_date": "2026-12-28",
+ "paper_mode": true,
+ "max_position_pct": 10.0,
+ "max_open": 5,
+ "stop_pct": 10.0,
+ "buys": [],
+ "sells": [],
+ "open_trades": [],
+ "crypto_watch_only": [],
+ "on_hold": [],
+ "no_slot": [],
+ "failed_growth_screen": [],
+ "history": "All watchlist stocks with the 10% stop, after 0.2% costs: 2012-21 60% wins, -0.16% per trade; 2022 to 20 Aug 2026 68% wins, +0.88%; 21 Aug to Dec 2026 67% wins, +0.13%. The earnings wait and the five-trade limit are not in those numbers. Today's watchlist was chosen with hindsight, so expect less. Paper mode until the live record proves it.",
+ "crypto_history": "Tested on under 2 years of crypto prices without the volume rule or a stop, after 0.4% costs: 44% wins and -2.64% per trade up to 20 Aug 2026, 62% wins and -0.62% since. Losing on average, so watch-only.",
+ "scoreboard": {
+  "all_stocks": {
+   "n": 0
+  },
+  "taken": {
+   "n": 0
+  },
+  "crypto_watch_only": {
+   "n": 0
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-28 14:22:21",
-  "ok": 183,
-  "total": 185,
+  "updated_utc": "2026-12-29 00:38:45",
+  "ok": 182,
+  "total": 184,
   "failed": [
     "KLED",
     "NEST"
@@ -10,12 +10,12 @@
     "KLED": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=KLED&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Unknown asset pair'] | ccxt: ccxt found nothing usable: binance: binance GET https://api.binance.com/ap",
     "NEST": "cryptocompare: GET failed after 3 tries: https://min-api.cryptocompare.com/data/v2/histoday?fsym=NEST&tsym=USD&allData=true&api_key= (HTTP Error 401: Unauthorized) | kraken: kraken error: ['EQuery:Invalid asset pair'] | ccxt: ccxt found nothing usable: binance: binance GET https://api.binance.com/ap"
   },
-  "signals_found": 9,
-  "signals_eligible": 2,
+  "signals_found": 1,
+  "signals_eligible": 0,
   "fundamentals": {
-    "pass": 10,
-    "fail": 23,
-    "no_data": 113,
+    "pass": 24,
+    "fail": 94,
+    "no_data": 27,
     "error": 0,
     "missing": 0
   }
