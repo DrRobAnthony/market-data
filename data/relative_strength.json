@@ -1,15 +1,15 @@
 {
  "ok": true,
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "window_days": 20,
  "buffer_pts": 0.75,
  "leader": "QQQ",
  "changed_date": "2026-12-15",
- "qqq_return_pct": 4.43,
- "spy_return_pct": 1.74,
- "gap_pts": 2.69,
+ "qqq_return_pct": 2.7,
+ "spy_return_pct": 0.78,
+ "gap_pts": 1.91,
  "flips_in_replay": 18,
  "note": "QQQ is ahead: tech and growth are leading.",
  "caveat": "Information only. A 20-day lead has not been tested as a trading signal.",
- "updated_utc": "2026-12-29T18:14:24Z"
+ "updated_utc": "2026-12-30T03:40:56Z"
 }

@@ -1,16 +1,6 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "events": [
-  {
-   "symbol": "NEAR",
-   "group": "crypto",
-   "type": "death",
-   "date": "2026-12-27",
-   "close": 2.1947,
-   "gap_pct": -0.66,
-   "held": true,
-   "history": "Crypto after a death cross did worse than average (about -16% over 60 days versus +1% for any day), but that is only 37 cases from about 2 years of mostly bear-market data, margin of error about 22%."
-  },
   {
    "symbol": "MCD",
    "group": "stock",
@@ -52,22 +42,22 @@
    "history": "After a golden cross, watchlist stocks gained slightly LESS than an ordinary day over the next 60 days (+3.5% in 2011-21 and +4.3% in 2022-26 versus +4.3-4.4% for any day; difference -0.8% and -0.1%, margin of error about 2%). So it has not worked as a buy signal for stocks."
   },
   {
-   "symbol": "INJ",
-   "group": "crypto",
-   "type": "death",
-   "date": "2026-12-27",
-   "close": 5.068,
-   "gap_pct": -0.53,
-   "held": false,
-   "history": "Crypto after a death cross did worse than average (about -16% over 60 days versus +1% for any day), but that is only 37 cases from about 2 years of mostly bear-market data, margin of error about 22%."
-  },
-  {
    "symbol": "JPM",
    "group": "stock",
    "type": "death",
    "date": "2026-12-28",
    "close": 311.42,
    "gap_pct": -0.14,
+   "held": false,
+   "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
+  },
+  {
+   "symbol": "NEM",
+   "group": "stock",
+   "type": "death",
+   "date": "2026-12-29",
+   "close": 106.37,
+   "gap_pct": -0.08,
    "held": false,
    "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
   }
