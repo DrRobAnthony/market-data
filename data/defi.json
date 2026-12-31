@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_utc": "2026-12-30T18:41:26Z",
+ "updated_utc": "2026-12-31T18:58:37Z",
  "errors": [
   "DOT chain series (Polkadot): list index out of range"
  ],
@@ -8,74 +8,74 @@
   "BTC": {
    "kind": "chain",
    "name": "Bitcoin",
-   "tvl_usd": 423564871,
-   "chg_7d_pct": -18.8,
-   "chg_30d_pct": -79.3,
+   "tvl_usd": 426339173,
+   "chg_7d_pct": -2.1,
+   "chg_30d_pct": -69.6,
    "note": "chain-level DeFi TVL, not the coin's price",
    "held": true
   },
   "ETH": {
    "kind": "chain",
    "name": "Ethereum",
-   "tvl_usd": 33052509635,
-   "chg_7d_pct": 1.2,
-   "chg_30d_pct": -8.8,
+   "tvl_usd": 33275815728,
+   "chg_7d_pct": 2.1,
+   "chg_30d_pct": -8.0,
    "held": true
   },
   "SOL": {
    "kind": "chain",
    "name": "Solana",
-   "tvl_usd": 4061046876,
-   "chg_7d_pct": 0.8,
-   "chg_30d_pct": -12.4,
+   "tvl_usd": 4087296725,
+   "chg_7d_pct": 1.7,
+   "chg_30d_pct": -12.8,
    "held": false
   },
   "XRP": {
    "kind": "chain",
    "name": "XRPL",
-   "tvl_usd": 24383256,
-   "chg_7d_pct": -3.2,
-   "chg_30d_pct": -18.7,
+   "tvl_usd": 24113604,
+   "chg_7d_pct": -3.5,
+   "chg_30d_pct": -6.6,
    "held": false
   },
   "DOGE": {
    "kind": "chain",
    "name": "Doge",
-   "tvl_usd": 1079931,
-   "chg_7d_pct": -2.0,
-   "chg_30d_pct": -18.0,
+   "tvl_usd": 1059170,
+   "chg_7d_pct": -2.6,
+   "chg_30d_pct": -21.4,
    "held": false
   },
   "AVAX": {
    "kind": "chain",
    "name": "Avalanche",
-   "tvl_usd": 411912595,
-   "chg_7d_pct": -0.4,
-   "chg_30d_pct": -2.9,
+   "tvl_usd": 404977354,
+   "chg_7d_pct": -2.9,
+   "chg_30d_pct": -6.1,
    "held": false
   },
   "BCH": {
    "kind": "chain",
    "name": "Bitcoincash",
-   "tvl_usd": 3971691,
-   "chg_7d_pct": -3.3,
-   "chg_30d_pct": -13.1,
+   "tvl_usd": 3933580,
+   "chg_7d_pct": -4.1,
+   "chg_30d_pct": -14.3,
    "held": false
   },
   "ATOM": {
    "kind": "chain",
    "name": "CosmosHub",
-   "tvl_usd": 86878,
-   "chg_7d_pct": 2.1,
-   "chg_30d_pct": -17.3,
+   "tvl_usd": 85522,
+   "chg_7d_pct": 1.2,
+   "chg_30d_pct": -19.9,
    "held": false
   },
   "UNI": {
    "kind": "protocol",
    "name": "Uniswap V3",
    "category": "Dexs",
-   "tvl_usd": 1134710087,
-   "chg_7d_pct": 2.7,
+   "tvl_usd": 1169047196,
+   "chg_7d_pct": 3.7,
    "chg_30d_pct": null,
    "held": false
   },
@@ -83,81 +83,81 @@
    "kind": "protocol",
    "name": "Aave V3",
    "category": "Lending",
-   "tvl_usd": 12796040729,
-   "chg_7d_pct": 2.7,
+   "tvl_usd": 12858094192,
+   "chg_7d_pct": -1.2,
    "chg_30d_pct": null,
    "held": false
   },
   "NEAR": {
    "kind": "chain",
    "name": "Near",
-   "tvl_usd": 114016346,
-   "chg_7d_pct": 7.8,
-   "chg_30d_pct": -15.6,
+   "tvl_usd": 119410605,
+   "chg_7d_pct": 13.7,
+   "chg_30d_pct": -15.3,
    "held": true
   },
   "FIL": {
    "kind": "chain",
    "name": "Filecoin",
-   "tvl_usd": 1443794,
-   "chg_7d_pct": -2.3,
-   "chg_30d_pct": -10.5,
+   "tvl_usd": 1463274,
+   "chg_7d_pct": 0.9,
+   "chg_30d_pct": -10.2,
    "held": false
   },
   "ALGO": {
    "kind": "chain",
    "name": "Algorand",
-   "tvl_usd": 34186104,
-   "chg_7d_pct": 7.3,
-   "chg_30d_pct": 38.9,
+   "tvl_usd": 31980082,
+   "chg_7d_pct": 1.1,
+   "chg_30d_pct": 29.1,
    "held": false
   },
   "ARB": {
    "kind": "chain",
    "name": "Arbitrum",
-   "tvl_usd": 1108565029,
-   "chg_7d_pct": 1.4,
-   "chg_30d_pct": -7.4,
+   "tvl_usd": 1098207645,
+   "chg_7d_pct": 1.2,
+   "chg_30d_pct": -8.3,
    "held": false
   },
   "OP": {
    "kind": "chain",
    "name": "OP Mainnet",
-   "tvl_usd": 400194890,
-   "chg_7d_pct": 6.8,
-   "chg_30d_pct": 3.0,
+   "tvl_usd": 404583297,
+   "chg_7d_pct": 5.6,
+   "chg_30d_pct": 2.9,
    "held": false
   },
   "INJ": {
    "kind": "chain",
    "name": "Injective",
-   "tvl_usd": 8666344,
-   "chg_7d_pct": 0.1,
-   "chg_30d_pct": -40.0,
+   "tvl_usd": 8625049,
+   "chg_7d_pct": -1.2,
+   "chg_30d_pct": -39.4,
    "held": false
   },
   "SUI": {
    "kind": "chain",
    "name": "Sui",
-   "tvl_usd": 385358414,
-   "chg_7d_pct": 10.5,
-   "chg_30d_pct": -0.0,
+   "tvl_usd": 379156199,
+   "chg_7d_pct": -1.8,
+   "chg_30d_pct": -7.0,
    "held": false
   },
   "HYPE": {
    "kind": "chain",
    "name": "Hyperliquid L1",
-   "tvl_usd": 2261442976,
-   "chg_7d_pct": -2.3,
-   "chg_30d_pct": -2.1,
+   "tvl_usd": 2345010606,
+   "chg_7d_pct": 1.5,
+   "chg_30d_pct": -0.9,
    "held": true
   },
   "ENA": {
    "kind": "protocol",
    "name": "Ethena USDe",
    "category": "Basis Trading",
-   "tvl_usd": 5082786234,
-   "chg_7d_pct": 1.6,
+   "tvl_usd": 5081709181,
+   "chg_7d_pct": 0.5,
    "chg_30d_pct": null,
    "held": false
   },
@@ -165,8 +165,8 @@
    "kind": "protocol",
    "name": "ether.fi Stake",
    "category": "Liquid Staking",
-   "tvl_usd": 3124862387,
-   "chg_7d_pct": 4.9,
+   "tvl_usd": 3165852607,
+   "chg_7d_pct": 1.2,
    "chg_30d_pct": null,
    "held": true
   },
@@ -174,8 +174,8 @@
    "kind": "protocol",
    "name": "Pendle V2",
    "category": "Yield",
-   "tvl_usd": 469790169,
-   "chg_7d_pct": 1.1,
+   "tvl_usd": 461541016,
+   "chg_7d_pct": 0.4,
    "chg_30d_pct": null,
    "held": false
   },
@@ -191,17 +191,17 @@
   "ZEC": {
    "kind": "chain",
    "name": "Zcash",
-   "tvl_usd": 2522548,
-   "chg_7d_pct": 20.8,
-   "chg_30d_pct": 22.0,
+   "tvl_usd": 2560080,
+   "chg_7d_pct": 32.1,
+   "chg_30d_pct": 15.9,
    "held": false
   },
   "JUP": {
    "kind": "protocol",
    "name": "Jupiter Lend",
    "category": "Lending",
-   "tvl_usd": 926973202,
-   "chg_7d_pct": 4.0,
+   "tvl_usd": 921788041,
+   "chg_7d_pct": 0.5,
    "chg_30d_pct": null,
    "held": false
   },
@@ -209,8 +209,8 @@
    "kind": "protocol",
    "name": "Aero Slipstream",
    "category": "Dexs",
-   "tvl_usd": 126874917,
-   "chg_7d_pct": 6.6,
+   "tvl_usd": 122102314,
+   "chg_7d_pct": -0.3,
    "chg_30d_pct": null,
    "held": false
   },
@@ -218,8 +218,8 @@
    "kind": "protocol",
    "name": "Jito Liquid Staking",
    "category": "Liquid Staking",
-   "tvl_usd": 577351350,
-   "chg_7d_pct": 0.2,
+   "tvl_usd": 575231056,
+   "chg_7d_pct": -4.5,
    "chg_30d_pct": null,
    "held": false
   },
@@ -227,13 +227,31 @@
    "kind": "protocol",
    "name": "Maple",
    "category": "Lending",
-   "tvl_usd": 1796507582,
-   "chg_7d_pct": 1.7,
+   "tvl_usd": 1802626377,
+   "chg_7d_pct": -0.4,
    "chg_30d_pct": null,
    "held": false
   }
  },
  "hacks_recent": [
+  {
+   "date": "2026-12-30",
+   "name": "Bittensor",
+   "amount_usd": 12360000,
+   "chains": [
+    "Bittensor"
+   ],
+   "technique": "Signature Verification Flaw",
+   "watchlist_coin": "TAO"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Pumper Launchpad",
+   "amount_usd": null,
+   "chains": [],
+   "technique": "Key Leaked via Infrastructure",
+   "watchlist_coin": null
+  },
   {
    "date": "2026-12-29",
    "name": "Brasil Bitcoin",
@@ -293,6 +311,26 @@
     "Cronos"
    ],
    "technique": "Caller Impersonation",
+   "watchlist_coin": null
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Parallel Lending",
+   "amount_usd": 10679,
+   "chains": [
+    "Ethereum"
+   ],
+   "technique": "Withdrawal Logic Flaw",
+   "watchlist_coin": null
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Nexion (LP Rewards)",
+   "amount_usd": 840,
+   "chains": [
+    "PulseChain"
+   ],
+   "technique": "Unknown",
    "watchlist_coin": null
   },
   {
@@ -424,6 +462,19 @@
     "Arbitrum"
    ],
    "technique": null,
+   "watchlist_coin": null
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Tizi",
+   "amount_usd": 224894,
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Sei",
+    "Plume"
+   ],
+   "technique": "Proxy Upgrade Hijack",
    "watchlist_coin": null
   },
   {
@@ -1100,35 +1151,15 @@
    ],
    "technique": "Swap Logic Flaw",
    "watchlist_coin": null
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Electrum-LTC",
-   "amount_usd": null,
-   "chains": [
-    "Litecoin"
-   ],
-   "technique": "Signature Verification Flaw",
-   "watchlist_coin": null
-  },
-  {
-   "date": "2026-12-01",
-   "name": "Unlock Protocol",
-   "amount_usd": 19196,
-   "chains": [
-    "Base"
-   ],
-   "technique": "Malicious Proposal",
-   "watchlist_coin": null
   }
  ],
  "stablecoins": {
-  "total_usd": 278680057980,
-  "chg_7d_pct": 0.1,
-  "chg_30d_pct": -0.6
+  "total_usd": 278623501771,
+  "chg_7d_pct": 0.2,
+  "chg_30d_pct": -0.3
  },
  "alerts": [
-  "BTC: Bitcoin chain TVL down -79.3% in 30 days",
+  "BTC: Bitcoin chain TVL down -69.6% in 30 days",
   "HACK: Brasil Bitcoin (2026-12-29, $6700000) matches BTC, which you hold"
  ],
  "note": "context and risk flags only; not shown to predict price",
