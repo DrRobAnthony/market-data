@@ -4011,5 +4011,61 @@
   "first_seen_utc": "2026-12-30 03:40:28",
   "fundamentals": "pass",
   "eligible": false
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-30",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 137.38,
+  "sl": 131.010122,
+  "tp": 153.304694,
+  "atr": 4.246585,
+  "rsi": 78.0,
+  "first_seen_utc": "2026-12-31 03:45:57",
+  "fundamentals": "fail",
+  "eligible": false
+ },
+ {
+  "symbol": "PANW",
+  "date": "2026-12-30",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 522.92,
+  "sl": 490.652453,
+  "tp": 603.588867,
+  "atr": 21.511698,
+  "rsi": 76.1,
+  "first_seen_utc": "2026-12-31 03:45:57",
+  "fundamentals": "fail",
+  "eligible": false
+ },
+ {
+  "symbol": "FTNT",
+  "date": "2026-12-30",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 214.82,
+  "sl": 201.950904,
+  "tp": 246.992741,
+  "atr": 8.579398,
+  "rsi": 77.7,
+  "first_seen_utc": "2026-12-31 03:45:57",
+  "fundamentals": "pass",
+  "eligible": false
+ },
+ {
+  "symbol": "NET",
+  "date": "2026-12-30",
+  "asset_class": "stock",
+  "side": "long",
+  "entry": 417.01,
+  "sl": 384.852967,
+  "tp": 497.402581,
+  "atr": 21.438022,
+  "rsi": 67.4,
+  "first_seen_utc": "2026-12-31 03:45:57",
+  "fundamentals": "fail",
+  "eligible": false
  }
 ]

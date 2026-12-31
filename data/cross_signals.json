@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "events": [
   {
    "symbol": "MCD",
@@ -9,36 +9,6 @@
    "close": 287.81,
    "gap_pct": 0.14,
    "held": true,
-   "history": "After a golden cross, watchlist stocks gained slightly LESS than an ordinary day over the next 60 days (+3.5% in 2011-21 and +4.3% in 2022-26 versus +4.3-4.4% for any day; difference -0.8% and -0.1%, margin of error about 2%). So it has not worked as a buy signal for stocks."
-  },
-  {
-   "symbol": "DELL",
-   "group": "stock",
-   "type": "death",
-   "date": "2026-12-24",
-   "close": 369.71,
-   "gap_pct": -0.49,
-   "held": false,
-   "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
-  },
-  {
-   "symbol": "GE",
-   "group": "stock",
-   "type": "golden",
-   "date": "2026-12-24",
-   "close": 359.65,
-   "gap_pct": 0.08,
-   "held": false,
-   "history": "After a golden cross, watchlist stocks gained slightly LESS than an ordinary day over the next 60 days (+3.5% in 2011-21 and +4.3% in 2022-26 versus +4.3-4.4% for any day; difference -0.8% and -0.1%, margin of error about 2%). So it has not worked as a buy signal for stocks."
-  },
-  {
-   "symbol": "CMCSA",
-   "group": "stock",
-   "type": "golden",
-   "date": "2026-12-24",
-   "close": 27.36,
-   "gap_pct": 0.11,
-   "held": false,
    "history": "After a golden cross, watchlist stocks gained slightly LESS than an ordinary day over the next 60 days (+3.5% in 2011-21 and +4.3% in 2022-26 versus +4.3-4.4% for any day; difference -0.8% and -0.1%, margin of error about 2%). So it has not worked as a buy signal for stocks."
   },
   {
@@ -58,6 +28,16 @@
    "date": "2026-12-29",
    "close": 106.37,
    "gap_pct": -0.08,
+   "held": false,
+   "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
+  },
+  {
+   "symbol": "UNH",
+   "group": "stock",
+   "type": "death",
+   "date": "2026-12-30",
+   "close": 349.5,
+   "gap_pct": -0.29,
    "held": false,
    "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
   }
