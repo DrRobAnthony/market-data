@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_utc": "2026-12-31T20:31:23Z",
+ "updated_utc": "2027-01-01T20:07:30Z",
  "checked": 143,
  "errors": 0,
  "flag_rule": "pre-market price at least 2.0% away from yesterday's close (volume not available from the free feed)",
@@ -79,17 +79,17 @@
    "flag": true
   },
   {
-   "symbol": "OXY",
-   "price": 53.96,
-   "move_pct": 2.12,
+   "symbol": "CCL",
+   "price": 29.57,
+   "move_pct": -2.18,
    "prev_day_rvol": 0.6,
    "premarket_volume_reported": 0,
    "flag": true
   },
   {
-   "symbol": "CCL",
-   "price": 29.61,
-   "move_pct": -2.05,
+   "symbol": "OXY",
+   "price": 53.96,
+   "move_pct": 2.12,
    "prev_day_rvol": 0.6,
    "premarket_volume_reported": 0,
    "flag": true
@@ -177,9 +177,9 @@
    "flag": true
   },
   {
-   "symbol": "OXY",
-   "price": 53.96,
-   "move_pct": 2.12,
+   "symbol": "CCL",
+   "price": 29.57,
+   "move_pct": -2.18,
    "prev_day_rvol": 0.6,
    "premarket_volume_reported": 0,
    "flag": true
