@@ -1,0 +1,3 @@
+bar_date,scan_date_utc,symbol,asset_class,status,close,atr,rsi,ema50,ema200,don_hi,trend,signal,fundamentals
+,2027-01-01,KLED,crypto,failed,,,,,,,,,not_applicable
+,2027-01-01,NEST,crypto,failed,,,,,,,,,not_applicable

@@ -1,26 +1,6 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "events": [
-  {
-   "symbol": "MCD",
-   "group": "stock",
-   "type": "golden",
-   "date": "2026-12-28",
-   "close": 287.81,
-   "gap_pct": 0.14,
-   "held": true,
-   "history": "After a golden cross, watchlist stocks gained slightly LESS than an ordinary day over the next 60 days (+3.5% in 2011-21 and +4.3% in 2022-26 versus +4.3-4.4% for any day; difference -0.8% and -0.1%, margin of error about 2%). So it has not worked as a buy signal for stocks."
-  },
-  {
-   "symbol": "JPM",
-   "group": "stock",
-   "type": "death",
-   "date": "2026-12-28",
-   "close": 311.42,
-   "gap_pct": -0.14,
-   "held": false,
-   "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
-  },
   {
    "symbol": "NEM",
    "group": "stock",
@@ -38,6 +18,26 @@
    "date": "2026-12-30",
    "close": 349.5,
    "gap_pct": -0.29,
+   "held": false,
+   "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
+  },
+  {
+   "symbol": "SPY",
+   "group": "stock",
+   "type": "death",
+   "date": "2026-12-31",
+   "close": 723.41,
+   "gap_pct": -0.07,
+   "held": false,
+   "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
+  },
+  {
+   "symbol": "CRM",
+   "group": "stock",
+   "type": "death",
+   "date": "2026-12-31",
+   "close": 152.53,
+   "gap_pct": -0.09,
    "held": false,
    "history": "After a death cross, watchlist stocks went on to gain MORE than an ordinary day over the next 60 days (+6.2% in 2011-21 and +5.4% in 2022-26 versus about +4.3-4.4% for any day; difference +1.9% and +1.0%, margin of error about 2%). So it has not worked as a sell signal for stocks."
   }
