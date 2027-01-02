@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
- "crypto_date": "2026-12-31",
+ "crypto_date": "2027-01-01",
  "breadth_above_200d_pct": 48.6,
  "breadth_above_50d_pct": 34.0,
  "vix": 17.69,
  "crypto_fear_greed": {
-  "value": 19,
+  "value": 12,
   "label": "Extreme Fear",
   "prev": 19
  },
